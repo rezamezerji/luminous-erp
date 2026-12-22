@@ -14,7 +14,7 @@ django-jalali-date==2.0.0
 django-old-new-history==1.0.3
 django-viewflow==2.4.0
 et_xmlfile==2.0.0
-idna==3.20
+idna==3.22
 jalali_core==1.0.0
 jdatetime==6.1.1
 openpyxl==3.1.5
