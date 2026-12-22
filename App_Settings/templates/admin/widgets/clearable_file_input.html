@@ -1,0 +1,57 @@
+{% load admin_list %}
+
+{% if widget.is_initial %}
+<p class="file-upload">
+
+<!--
+-{{ widget.template_name }}<br/>
+-{{ widget.value }}<br/>
+-{{ widget.name }}<br/>
+
+-{{ widget.label }}<br/>
+-{{ widget.help_text }}<br/>
+
+-{{ widget.path }}<br/>
+-{{ widget.size }}<br/>
+-{{ widget.url }}<br/>
+
+-{{ widget.id }}<br/>
+-{{ widget.html_name }}<br/>
+-{{ widget.file_extension }}<br/>
+-{{ widget.widget  }}<br/>
+<br/>
+-->
+
+<!--{{ widget.initial_text }}: <a href="{{ widget.value.url }}">{{ widget.value }}</a>-->
+
+{% if 'Image' in widget.name %}
+<!--<a href="{{ widget.value.url }}" target="_blank"><img src="{{ widget.value.url }}" height="150"></a>-->
+<img src="{{ widget.value.url }}" height="150">
+{% else %}
+<a href="{{ widget.value.url }}" target="_blank">دانلود</a>
+{% endif %}
+
+<br/><br/>
+
+<!-- ---------------------------------------------------------------------------------------------------------------------------- -->
+{% if not widget.required %}
+<span class="clearable-file-input">
+
+<!--<label for="{{ widget.checkbox_id }}">{{ widget.clear_checkbox_label }}: </label>-->
+<label for="{{ widget.checkbox_id }}">حذف: </label>
+
+<input type="checkbox" name="{{ widget.checkbox_name }}" id="{{ widget.checkbox_id }}"{% if widget.attrs.disabled %} disabled{% endif %}{% if widget.attrs.checked %} checked{% endif %}>
+
+</span>
+{% endif %}
+
+ /   
+
+<!-- ---------------------------------------------------------------------------------------------------------------------------- -->
+{{ widget.input_text }}: <!-- تغییر --> 
+{% endif %}
+<input type="{{ widget.type }}" name="{{ widget.name }}"{% include "django/forms/widgets/attrs.html" %}>
+{% if widget.is_initial %}
+
+</p>
+{% endif %}

@@ -1,0 +1,46 @@
+# ─── Python ───────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# ─── Django ───────────────────────────────────────────────
+*.log
+*.pot
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+logs/
+.env
+.env.*
+!.env.example
+media/Attachments/                                       
+
+# ─── Virtualenv ───────────────────────────────────────────
+venv/
+env/
+.venv/
+
+# ─── IDE / OS / Project markers ───────────────────────────
+.idea/
+.vscode/
+.proj/                                                  
+.shortcuts/                                              
+*.swp
+.DS_Store
+Thumbs.db
+
+# ─── Test / coverage ──────────────────────────────────────
+.coverage
+htmlcov/
+.pytest_cache/
+
+# ─── Tools / binaries ─────────────────────────────────────
+*.exe
+
+# ─── Compiled translation catalogs (regenerate with manage.py compilemessages) ───
+*.mo

@@ -1,0 +1,333 @@
+/*
+    inline-styles.css
+    DJANGO Admin Inline styles by TechExpert.ir
+*/
+
+/* ---------------------------------------------------------
+   INLINE CONTAINER
+--------------------------------------------------------- */
+
+.inline-group {
+  margin: 0 0 10px 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-spacing: 0;
+  box-sizing: border-box;
+}
+
+/* ---------------------------------------------------------
+   INLINE FIELDSET
+   Match the same border used by normal Admin fieldsets
+--------------------------------------------------------- */
+
+.inline-group fieldset.module,
+.inline-group .inline-related > fieldset.module {
+  margin: 0 !important;
+  padding: 0 !important;
+
+  border: 1px solid var(--border-color) !important;
+  border-radius: 0 !important;
+
+  background: var(--body-bg);
+  box-shadow: none !important;
+
+  box-sizing: border-box;
+}
+
+/* ---------------------------------------------------------
+   INLINE HEADER
+--------------------------------------------------------- */
+
+.inline-group fieldset.module > h2,
+.inline-group .module > h2 {
+  margin: 0 !important;
+  padding: 8px 12px !important;
+
+  background: var(--primary);
+  color: var(--header-link-color);
+
+  font-size: 0.8125rem;
+  font-weight: 400;
+
+  text-align: right;
+
+  box-sizing: border-box;
+}
+
+.inline-group .tabular {
+  width: 100% !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  border: 0 !important;
+  border-radius: 0 !important;
+
+  background: transparent;
+
+  box-sizing: border-box;
+
+  overflow-x: auto;
+}
+
+/* ---------------------------------------------------------
+   INLINE TABLE
+--------------------------------------------------------- */
+
+.inline-group .tabular table {
+  width: 100% !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  border: 0 !important;
+  border-collapse: collapse;
+
+  table-layout: fixed;
+
+  box-sizing: border-box;
+}
+
+/* ---------------------------------------------------------
+   TABLE HEADER
+--------------------------------------------------------- */
+
+.inline-group .tabular thead th {
+  padding: 8px 12px;
+
+  white-space: nowrap;
+
+  font-size: 12px;
+  font-weight: 400;
+
+  text-align: right;
+
+  background-color: var(--primary);
+  color: white;
+
+  /*border: 0 !important;*/
+  border-width: 2px 0px 0px 0px;
+  border-style: solid;
+  border-color: var(--border-color) !important;
+
+  box-sizing: border-box;
+}
+
+/* ---------------------------------------------------------
+   TABLE CELLS
+--------------------------------------------------------- */
+
+.inline-group .tabular tbody td {
+  padding: 4px 8px;
+
+  vertical-align: middle;
+
+  border: 0 !important;
+
+  box-sizing: border-box;
+}
+
+/* ---------------------------------------------------------
+   INLINE ROWS
+--------------------------------------------------------- */
+
+.inline-group .tabular tbody tr {
+  background: var(--body-bg);
+
+  border-bottom: 1px solid var(--hairline-color) !important;
+}
+
+.inline-group .tabular tbody tr:last-child {
+  border-bottom: 0 !important;
+}
+
+/* ---------------------------------------------------------
+   FORM ELEMENTS
+--------------------------------------------------------- */
+
+.inline-group .tabular td input,
+.inline-group .tabular td select,
+.inline-group .tabular td textarea {
+  width: 100%;
+
+  min-width: 0;
+
+  box-sizing: border-box;
+
+  font-size: 13px;
+}
+
+/* ---------------------------------------------------------
+   TEXT INPUTS
+--------------------------------------------------------- */
+
+.inline-group .tabular td input[type="text"] {
+  width: 120px;
+}
+
+/* ---------------------------------------------------------
+   NUMBER INPUTS
+--------------------------------------------------------- */
+
+.inline-group .tabular td input[type="number"] {
+  width: 80px;
+}
+
+/* ---------------------------------------------------------
+   SELECT
+--------------------------------------------------------- */
+
+.inline-group .tabular td select {
+  max-width: 180px;
+}
+
+/* ---------------------------------------------------------
+   DELETE COLUMN
+--------------------------------------------------------- */
+
+.inline-group .tabular td.delete {
+  width: 40px;
+
+  text-align: center;
+}
+
+/* ---------------------------------------------------------
+   ADD ROW
+--------------------------------------------------------- */
+
+.inline-group .tabular .add-row {
+  padding: 8px 12px;
+
+  background: var(--darkened-bg);
+
+  border-top: 1px solid var(--hairline-color);
+}
+
+/* ---------------------------------------------------------
+   ADD ANOTHER BUTTON
+--------------------------------------------------------- */
+
+/*.inline-group .tabular .add-row a {
+  display: inline-block;
+
+  padding: 4px 12px;
+
+  background: var(--primary);
+  color: white;
+
+  border-radius: 4px;
+
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.inline-group .tabular .add-row a:hover {
+  background: var(--secondary);
+}*/
+
+/* ---------------------------------------------------------
+   INLINE SPACING
+--------------------------------------------------------- */
+
+.inline-group h2 {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+.inline-group .inline-related {
+  margin: 0 !important;
+}
+
+/* ---------------------------------------------------------
+   MAIN FORM SPACING
+--------------------------------------------------------- */
+
+#content-main {
+  margin: 0;
+  padding-bottom: 0;
+}
+
+#content-main form {
+  margin-bottom: 0;
+}
+
+#content-main form > p {
+  margin: 0 !important;
+}
+
+/* ---------------------------------------------------------
+   PREVENT EXTRA BORDER FROM GENERIC FIELDSET RULE
+--------------------------------------------------------- */
+
+.inline-group fieldset {
+  border-top: 3px solid var(--border-color) !important;
+}
+
+/* ---------------------------------------------------------
+   Remove large vertical space/gap after main form 
+--------------------------------------------------------- */
+
+#content-main {
+  margin: 0;
+  padding-bottom: 0;
+}
+
+#content-main form {
+  margin-bottom: 0;
+}
+
+/* Tighten spacing around the inline group */
+.inline-group {
+  margin: 0 !important;
+  padding: 0 !important;
+  border-spacing: 0;
+}
+
+/* Remove margins from inline headers */
+.inline-group h2 {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+/* Remove empty paragraph gaps */
+#content-main form > p {
+  margin: 0 !important;
+}
+
+/* ---------------------------------------------------------
+   RESPONSIVE
+--------------------------------------------------------- */
+
+@media (max-width: 1024px) {
+  .inline-group .tabular td select {
+    max-width: 120px;
+  }
+
+  .inline-group .tabular td input[type="text"] {
+    width: 80px;
+  }
+}
+
+@media (max-width: 768px) {
+  .inline-group .tabular table {
+    font-size: 12px;
+  }
+
+  .inline-group .tabular thead th {
+    padding: 4px 6px;
+    font-size: 10px;
+  }
+
+  .inline-group .tabular tbody td {
+    padding: 2px 4px;
+  }
+
+  .inline-group .tabular td select {
+    max-width: 80px;
+    font-size: 11px;
+  }
+
+  .inline-group .tabular td input {
+    font-size: 11px;
+  }
+}

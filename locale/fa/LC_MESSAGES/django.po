@@ -1,0 +1,1538 @@
+# This file is distributed under the same license as the Django package.
+#
+# Translators:
+# Reza Mezerji <reza.mezerji@yahoo.com>, 2025
+msgid ""
+msgstr ""
+"Project-Id-Version: django\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-08-02 15:46+0330\n"
+"PO-Revision-Date: 2022-05-25 07:05+0000\n"
+"Last-Translator: Aly Ahmady <better.aly.ahmady@gmail.com>, 2022\n"
+"Language-Team: Persian (http://www.transifex.com/django/django/language/"
+"fa/)\n"
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "- Select an option -"
+msgstr "---"
+
+msgid "Object saved successfully."
+msgstr "فرم با موفقیت ذخیره شد. "
+
+msgid "Darkhast saved successfully."
+msgstr "درخواست با موفقیت ثبت شد. "
+
+msgid "Yesterday"
+msgstr "دیروز"
+
+msgid "Import"
+msgstr "ورود از اکسل"
+
+msgid "Export"
+msgstr "خروجی به اکسل"
+
+msgid "This exporter will export the following fields: "
+msgstr "تعیین فیلد ها:"
+
+msgid "This importer will import the following fields: "
+msgstr "ستون های رو به رو باید در فایل اکسل وجود داشته باشند:"
+
+#: .\App_HR\templates\admin\App_HR\ParvandehPersoneli\detail.html:7
+#: .\templates\admin\500.html:6 .\templates\admin\app_index.html:10
+#: .\templates\admin\auth\user\change_password.html:10
+#: .\templates\admin\base.html:78 .\templates\admin\change_form.html:18
+#: .\templates\admin\change_list.html:32
+#: .\templates\admin\delete_confirmation.html:14
+#: .\templates\admin\delete_selected_confirmation.html:14
+#: .\templates\admin\invalid_setup.html:6
+#: .\templates\admin\object_history.html:6
+#: .\templates\registration\logged_out.html:4
+#: .\templates\registration\password_change_done.html:13
+#: .\templates\registration\password_change_form.html:14
+#: .\templates\registration\password_reset_complete.html:6
+#: .\templates\registration\password_reset_confirm.html:7
+#: .\templates\registration\password_reset_done.html:6
+#: .\templates\registration\password_reset_form.html:7
+msgid "Home"
+msgstr "صفحه نخست"
+
+msgid "Authentication and Authorization"
+msgstr "کاربران و گروه های کاربری"
+
+#: .\templates\admin\404.html:4 .\templates\admin\404.html:8
+msgid "Page not found"
+msgstr "صفحه یافت نشد"
+
+#: .\templates\admin\404.html:10
+msgid "We’re sorry, but the requested page could not be found."
+msgstr "صفحه مورد نظر یافت نشد."
+
+#: .\templates\admin\500.html:7
+msgid "Server error"
+msgstr "خطای سرور"
+
+#: .\templates\admin\500.html:11
+msgid "Server error (500)"
+msgstr "خطای سرور (500)"
+
+#: .\templates\admin\500.html:14
+msgid "Server Error <em>(500)</em>"
+msgstr "خطای سرور <em>(500)</em>"
+
+#: .\templates\admin\500.html:15
+msgid ""
+"There’s been an error. It’s been reported to the site administrators via "
+"email and should be fixed shortly. Thanks for your patience."
+msgstr ""
+"مشکلی پیش آمده. این مشکل از طریق ایمیل به مدیران وب‌گاه اطلاع داده شد و به "
+"زودی اصلاح می‌گردد. از صبر شما متشکریم."
+
+#: .\templates\admin\actions.html:8
+msgid "Run the selected action"
+msgstr "اجرای حرکت انتخاب شده"
+
+#: .\templates\admin\actions.html:8
+msgid "Go"
+msgstr "اعمال"
+
+#: .\templates\admin\actions.html:16
+msgid "Click here to select the objects across all pages"
+msgstr "برای انتخاب موجودیت‌ها در تمام صفحات اینجا را کلیک کنید"
+
+#: .\templates\admin\actions.html:16
+#, python-format
+msgid "Select all %(total_count)s %(module_name)s"
+msgstr "انتخاب تمامی %(total_count)s %(module_name)s"
+
+#: .\templates\admin\actions.html:18
+msgid "Clear selection"
+msgstr "لغو انتخاب‌ها"
+
+#: .\templates\admin\app_index.html:8 .\templates\admin\base.html:75
+msgid "Breadcrumbs"
+msgstr ""
+
+#: .\templates\admin\app_list.html:8
+#, python-format
+msgid "Models in the %(name)s application"
+msgstr "مدلها در برنامه %(name)s "
+
+#: .\templates\admin\app_list.html:19
+#: .\templates\admin\widgets\related_widget_wrapper.html:20
+msgid "Add"
+msgstr "اضافه کردن"
+
+#: .\templates\admin\app_list.html:26
+#: .\templates\admin\edit_inline\stacked.html:16
+#: .\templates\admin\edit_inline\tabular.html:36
+#: .\templates\admin\widgets\related_widget_wrapper.html:35
+msgid "View"
+msgstr "مشاهده"
+
+#: .\templates\admin\app_list.html:28
+#: .\templates\admin\edit_inline\stacked.html:16
+#: .\templates\admin\edit_inline\tabular.html:36
+#: .\templates\admin\widgets\related_widget_wrapper.html:12
+msgid "Change"
+msgstr "تغییر"
+
+#: .\templates\admin\app_list.html:39
+msgid "You don’t have permission to view or edit anything."
+msgstr "شما مجوز مشاهده یا ویرایش ندارید."
+
+#: .\templates\admin\auth\user\add_form.html:6
+msgid ""
+"First, enter a username and password. Then, you’ll be able to edit more user "
+"options."
+msgstr ""
+"ابتدا یک نام کاربری و گذرواژه وارد کنید. سپس می توانید مشخصات دیگر کاربر را "
+"ویرایش کنید."
+
+#: .\templates\admin\auth\user\add_form.html:8
+msgid "Enter a username and password."
+msgstr "یک نام کاربری و رمز عبور را وارد کنید."
+
+#: .\templates\admin\auth\user\change_password.html:14
+#: .\templates\admin\auth\user\change_password.html:52
+#: .\templates\admin\base.html:59
+#: .\templates\registration\password_change_done.html:4
+#: .\templates\registration\password_change_form.html:5
+msgid "Change password"
+msgstr "تغییر گذرواژه"
+
+#: .\templates\admin\auth\user\change_password.html:25
+#: .\templates\admin\change_form.html:47 .\templates\admin\change_list.html:52
+#: .\templates\admin\login.html:27
+#: .\templates\registration\password_change_form.html:25
+#, fuzzy
+msgid "Please correct the error below."
+msgstr "لطفاً خطای زیر را تصحیح کنید."
+
+#: .\templates\admin\auth\user\change_password.html:29
+#, python-format
+msgid "Enter a new password for the user <strong>%(username)s</strong>."
+msgstr "برای کابر <strong>%(username)s</strong> یک گذرنامهٔ جدید وارد کنید."
+
+#: .\templates\admin\base.html:29
+#, fuzzy
+#| msgid "Unknown content"
+msgid "Skip to main content"
+msgstr "محتوا ناشناخته"
+
+#: .\templates\admin\base.html:45
+msgid "Welcome,"
+msgstr " "
+
+#: .\templates\admin\base.html:50
+msgid "View site"
+msgstr "نمایش سامانه"
+
+#: .\templates\admin\base.html:55
+#: .\templates\registration\password_change_done.html:4
+#: .\templates\registration\password_change_form.html:5
+msgid "Documentation"
+msgstr "مستندات"
+
+#: .\templates\admin\base.html:63
+#: .\templates\registration\password_change_done.html:7
+#: .\templates\registration\password_change_form.html:8
+msgid "Log out"
+msgstr "خروج"
+
+#: .\templates\admin\base_site.html:3
+msgid "Django site admin"
+msgstr "مدیریت وب‌گاه Django"
+
+#: .\templates\admin\base_site.html:6
+msgid "Django administration"
+msgstr "مدیریت Django"
+
+#: .\templates\admin\change_form.html:23
+#: .\templates\admin\change_list_object_tools.html:8
+#, python-format
+msgid "Add %(name)s"
+msgstr "اضافه‌کردن %(name)s"
+
+#: .\templates\admin\change_form_object_tools.html:5
+#: .\templates\admin\object_history.html:10
+msgid "History"
+msgstr "سابقه تغییرات"
+
+#: .\templates\admin\change_form_object_tools.html:7
+#: .\templates\admin\edit_inline\stacked.html:18
+#: .\templates\admin\edit_inline\tabular.html:38
+msgid "View on site"
+msgstr "مشاهده در وب‌گاه"
+
+#: .\templates\admin\change_list.html:77
+msgid "Filter"
+msgstr "فیلتر"
+
+#: .\templates\admin\change_list.html:79
+msgid "Clear all filters"
+msgstr "پاک کردن همه فیلترها"
+
+#: .\templates\admin\change_list_results.html:16
+msgid "Remove from sorting"
+msgstr "حذف از مرتب سازی"
+
+#: .\templates\admin\change_list_results.html:17
+#, python-format
+msgid "Sorting priority: %(priority_number)s"
+msgstr "اولویت مرتب‌سازی: %(priority_number)s"
+
+#: .\templates\admin\change_list_results.html:18
+msgid "Toggle sorting"
+msgstr "تعویض مرتب سازی"
+
+#: .\templates\admin\color_theme_toggle.html:3
+msgid "Toggle theme (current theme: auto)"
+msgstr ""
+
+#: .\templates\admin\color_theme_toggle.html:4
+msgid "Toggle theme (current theme: light)"
+msgstr ""
+
+#: .\templates\admin\color_theme_toggle.html:5
+msgid "Toggle theme (current theme: dark)"
+msgstr ""
+
+#: .\templates\admin\delete_confirmation.html:18
+#: .\templates\admin\submit_line.html:14
+#: .\templates\admin\widgets\related_widget_wrapper.html:28
+msgid "Delete"
+msgstr "حذف"
+
+#: .\templates\admin\delete_confirmation.html:25
+#, python-format
+msgid ""
+"Deleting the %(object_name)s '%(escaped_object)s' would result in deleting "
+"related objects, but your account doesn't have permission to delete the "
+"following types of objects:"
+msgstr ""
+"حذف %(object_name)s·'%(escaped_object)s' می تواند باعث حذف اشیاء مرتبط شود. "
+"اما حساب شما دسترسی لازم برای حذف اشیای از انواع زیر را ندارد:"
+
+#: .\templates\admin\delete_confirmation.html:30
+#, python-format
+msgid ""
+"Deleting the %(object_name)s '%(escaped_object)s' would require deleting the "
+"following protected related objects:"
+msgstr ""
+"حذف %(object_name)s '%(escaped_object)s' نیاز به حذف موجودیت‌های مرتبط محافظت "
+"شده ذیل دارد:"
+
+#: .\templates\admin\delete_confirmation.html:35
+#, python-format
+msgid ""
+"Are you sure you want to delete the %(object_name)s \"%(escaped_object)s\"? "
+"All of the following related items will be deleted:"
+msgstr ""
+"آیا مطمئنید که می‌خواهید %(object_name)s·\"%(escaped_object)s\" را حذف کنید؟ "
+"کلیهٔ اشیای مرتبط زیر حذف خواهند شد:"
+
+#: .\templates\admin\delete_confirmation.html:37
+#: .\templates\admin\delete_selected_confirmation.html:31
+msgid "Objects"
+msgstr "اشیاء"
+
+#: .\templates\admin\delete_confirmation.html:44
+#: .\templates\admin\delete_selected_confirmation.html:42
+msgid "Yes, I’m sure"
+msgstr "بله، مطمئن هستم."
+
+#: .\templates\admin\delete_confirmation.html:45
+#: .\templates\admin\delete_selected_confirmation.html:43
+msgid "No, take me back"
+msgstr "خیر، بازگشت"
+
+#: .\templates\admin\delete_selected_confirmation.html:17
+msgid "Delete multiple objects"
+msgstr "حذف اشیاء متعدد"
+
+#: .\templates\admin\delete_selected_confirmation.html:23
+#, python-format
+msgid ""
+"Deleting the selected %(objects_name)s would result in deleting related "
+"objects, but your account doesn't have permission to delete the following "
+"types of objects:"
+msgstr ""
+"حذف %(objects_name)s انتخاب شده منجر به حذف موجودیت‌های مرتبط خواهد شد، ولی "
+"شناسه شما اجازه حذف اینگونه از موجودیت‌های ذیل را ندارد:"
+
+#: .\templates\admin\delete_selected_confirmation.html:26
+#, python-format
+msgid ""
+"Deleting the selected %(objects_name)s would require deleting the following "
+"protected related objects:"
+msgstr ""
+"حذف %(objects_name)s انتخاب شده نیاز به حذف موجودیت‌های مرتبط محافظت شده ذیل "
+"دارد:"
+
+#: .\templates\admin\delete_selected_confirmation.html:29
+#, python-format
+msgid ""
+"Are you sure you want to delete the selected %(objects_name)s? All of the "
+"following objects and their related items will be deleted:"
+msgstr ""
+"آیا در خصوص حذف %(objects_name)s انتخاب شده اطمینان دارید؟ تمام موجودیت‌های "
+"ذیل به همراه موارد مرتبط با آنها حذف خواهند شد:"
+
+#: .\templates\admin\edit_inline\tabular.html:22
+msgid "Delete?"
+msgstr "حذف؟"
+
+#: .\templates\admin\filter.html:4
+#, python-format
+msgid " By %(filter_title)s "
+msgstr "براساس %(filter_title)s "
+
+#: .\templates\admin\includes\object_delete_summary.html:2
+msgid "Summary"
+msgstr "خلاصه"
+
+#: .\templates\admin\index.html:23
+msgid "Recent actions"
+msgstr "فعالیت های اخیر"
+
+#: .\templates\admin\index.html:24
+msgid "My actions"
+msgstr "فعالیت های من"
+
+#: .\templates\admin\index.html:28
+msgid "None available"
+msgstr "چیزی در دسترس نیست"
+
+#: .\templates\admin\index.html:42
+msgid "Unknown content"
+msgstr "محتوا ناشناخته"
+
+#: .\templates\admin\invalid_setup.html:12
+msgid ""
+"Something’s wrong with your database installation. Make sure the appropriate "
+"database tables have been created, and make sure the database is readable by "
+"the appropriate user."
+msgstr ""
+"در نصب بانک اطلاعاتی شما مشکلی وجود دارد. مطمئن شوید که جداول مربوطه به "
+"درستی ایجاد شده‌اند و اطمینان حاصل کنید که بانک اطلاعاتی توسط کاربر مربوطه "
+"قابل خواندن می باشد."
+
+#: .\templates\admin\login.html:43
+#, python-format
+msgid ""
+"You are authenticated as %(username)s, but are not authorized to access this "
+"page. Would you like to login to a different account?"
+msgstr ""
+"شما به عنوان %(username)sوارد شده اید. ولی اجازه مشاهده صفحه فوق را نداریدو "
+"آیا مایلید با کاربر دیگری وارد شوید؟"
+
+#: .\templates\admin\login.html:63
+msgid "Forgotten your password or username?"
+msgstr "گذرواژه یا نام کاربری خود را فراموش کرده‌اید؟"
+
+#: .\templates\admin\login.html:67
+#: .\templates\registration\password_reset_complete.html:15
+msgid "Log in"
+msgstr "ورود"
+
+#: .\templates\admin\nav_sidebar.html:2
+msgid "Toggle navigation"
+msgstr "تعویض جهت یابی"
+
+#: .\templates\admin\nav_sidebar.html:3
+msgid "Sidebar"
+msgstr ""
+
+#: .\templates\admin\nav_sidebar.html:5
+msgid "Start typing to filter…"
+msgstr "جست و جو ..."
+
+#: .\templates\admin\nav_sidebar.html:6
+msgid "Filter navigation items"
+msgstr "فیلتر کردن آیتم های مسیریابی"
+
+#: .\templates\admin\object_history.html:22
+msgid "Date/time"
+msgstr "تاریخ/ساعت"
+
+#: .\templates\admin\object_history.html:23
+msgid "User"
+msgstr "کاربر"
+
+#: .\templates\admin\object_history.html:24
+msgid "Action"
+msgstr "عمل"
+
+#: .\templates\admin\object_history.html:49
+msgid "رکورد"
+msgid_plural "رکورد"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\templates\admin\object_history.html:52
+msgid ""
+"This object doesn’t have a change history. It probably wasn’t added via this "
+"admin site."
+msgstr ""
+"این رکورد "
+"سابقه تغییرات ندارد. "
+
+#: .\templates\admin\pagination.html:10 .\templates\admin\search_form.html:9
+msgid "Show all"
+msgstr "نمایش همه"
+
+#: .\templates\admin\pagination.html:11 .\templates\admin\submit_line.html:4
+msgid "Save"
+msgstr "ذخیره"
+
+#: .\templates\admin\popup_response.html:3
+msgid "Popup closing…"
+msgstr "در حال بستن پنجره..."
+
+#: .\templates\admin\search_form.html:7
+msgid "Search"
+msgstr "جستجو"
+
+#: .\templates\admin\search_form.html:9
+#, python-format
+msgid "%(counter)s result"
+msgid_plural "%(counter)s results"
+msgstr[0] "%(counter)s نتیجه"
+msgstr[1] "%(counter)s نتیجه"
+
+#: .\templates\admin\search_form.html:9
+#, python-format
+msgid "%(full_result_count)s total"
+msgstr "در مجموع %(full_result_count)s تا"
+
+#: .\templates\admin\submit_line.html:5
+msgid "Save as new"
+msgstr "ذخیره به عنوان جدید"
+
+#: .\templates\admin\submit_line.html:6
+msgid "Save and add another"
+msgstr "ذخیره و ایجاد یکی دیگر"
+
+#: .\templates\admin\submit_line.html:7
+msgid "Save and continue editing"
+msgstr "ذخیره و ادامهٔ ویرایش"
+
+#: .\templates\admin\submit_line.html:7
+msgid "Save and view"
+msgstr "ذخیره و نمایش"
+
+#: .\templates\admin\submit_line.html:10
+msgid "Close"
+msgstr "بستن"
+
+#: .\templates\admin\widgets\related_widget_wrapper.html:11
+#, python-format
+msgid "Change selected %(model)s"
+msgstr "تغییر دادن %(model)s انتخاب شده"
+
+#: .\templates\admin\widgets\related_widget_wrapper.html:19
+#, python-format
+msgid "Add another %(model)s"
+msgstr "افزدون %(model)s دیگر"
+
+#: .\templates\admin\widgets\related_widget_wrapper.html:27
+#, python-format
+msgid "Delete selected %(model)s"
+msgstr "حذف کردن %(model)s انتخاب شده"
+
+#: .\templates\admin\widgets\related_widget_wrapper.html:34
+#, python-format
+msgid "View selected %(model)s"
+msgstr "نمایش %(model)sهای انتخاب شده"
+
+#: .\templates\registration\logged_out.html:10
+msgid "Thanks for spending some quality time with the web site today."
+msgstr "حساب کاربری شما با موفقیت از سامانه خارج شد. "
+
+#: .\templates\registration\logged_out.html:12
+msgid "Log in again"
+msgstr "ورود مجدد"
+
+#: .\templates\registration\password_change_done.html:14
+#: .\templates\registration\password_change_form.html:15
+msgid "Password change"
+msgstr "تغییر گذرواژه"
+
+#: .\templates\registration\password_change_done.html:19
+msgid "Your password was changed."
+msgstr "گذرواژهٔ شما تغییر یافت."
+
+#: .\templates\registration\password_change_form.html:30
+msgid ""
+"Please enter your old password, for security’s sake, and then enter your new "
+"password twice so we can verify you typed it in correctly."
+msgstr ""
+"برای امنیت بیشتر٬ لطفا گذرواژه قدیمی خود را وارد کنید٬ سپس گذرواژه جدیدتان "
+"را دوبار وارد کنید تا ما بتوانیم بررسی کنیم که به درستی تایپ کرده‌اید. "
+
+#: .\templates\registration\password_change_form.html:58
+#: .\templates\registration\password_reset_confirm.html:31
+msgid "Change my password"
+msgstr "تغییر گذرواژهٔ"
+
+#: .\templates\registration\password_reset_complete.html:7
+#: .\templates\registration\password_reset_done.html:7
+#: .\templates\registration\password_reset_form.html:8
+msgid "Password reset"
+msgstr "ایجاد گذرواژهٔ جدید"
+
+#: .\templates\registration\password_reset_complete.html:13
+msgid "Your password has been set.  You may go ahead and log in now."
+msgstr "گذرواژهٔ جدیدتان تنظیم شد. اکنون می‌توانید وارد وب‌گاه شوید."
+
+#: .\templates\registration\password_reset_confirm.html:8
+msgid "Password reset confirmation"
+msgstr "تأیید گذرواژهٔ جدید"
+
+#: .\templates\registration\password_reset_confirm.html:16
+msgid ""
+"Please enter your new password twice so we can verify you typed it in "
+"correctly."
+msgstr ""
+"گذرواژهٔ جدیدتان را دوبار وارد کنید تا ما بتوانیم چک کنیم که به درستی تایپ "
+"کرده‌اید."
+
+#: .\templates\registration\password_reset_confirm.html:23
+msgid "New password:"
+msgstr "گذرواژهٔ جدید:"
+
+#: .\templates\registration\password_reset_confirm.html:28
+msgid "Confirm password:"
+msgstr "تکرار گذرواژه:"
+
+#: .\templates\registration\password_reset_confirm.html:37
+msgid ""
+"The password reset link was invalid, possibly because it has already been "
+"used.  Please request a new password reset."
+msgstr ""
+"پیوند ایجاد گذرواژهٔ جدید نامعتبر بود، احتمالاً به این علت که قبلاً از آن "
+"استفاده شده است. لطفاً برای یک گذرواژهٔ جدید درخواست دهید."
+
+#: .\templates\registration\password_reset_done.html:13
+msgid ""
+"We’ve emailed you instructions for setting your password, if an account "
+"exists with the email you entered. You should receive them shortly."
+msgstr ""
+"دستورالعمل تنظیم گذرواژه را برایتان ایمیل کردیم. اگر با ایمیلی که وارد کردید "
+"اکانتی وجود داشته باشد باید به زودی این دستورالعمل‌ها  را دریافت کنید."
+
+#: .\templates\registration\password_reset_done.html:15
+msgid ""
+"If you don’t receive an email, please make sure you’ve entered the address "
+"you registered with, and check your spam folder."
+msgstr ""
+"اگر ایمیلی دریافت نمی‌کنید، لطفاً بررسی کنید که آدرسی که وارد کرده‌اید همان است "
+"که با آن ثبت نام کرده‌اید، و پوشهٔ اسپم خود را نیز چک کنید."
+
+#: .\templates\registration\password_reset_email.html:2
+#, python-format
+msgid ""
+"You're receiving this email because you requested a password reset for your "
+"user account at %(site_name)s."
+msgstr ""
+"شما این ایمیل را بخاطر تقاضای تغییر رمز حساب در  %(site_name)s. دریافت کرده "
+"اید."
+
+#: .\templates\registration\password_reset_email.html:4
+msgid "Please go to the following page and choose a new password:"
+msgstr "لطفاً به صفحهٔ زیر بروید و یک گذرواژهٔ جدید انتخاب کنید:"
+
+#: .\templates\registration\password_reset_email.html:8
+msgid "Your username, in case you’ve forgotten:"
+msgstr "نام کاربری‌تان، چنانچه احیاناً یادتان رفته است:"
+
+#: .\templates\registration\password_reset_email.html:10
+msgid "Thanks for using our site!"
+msgstr "ممنون از استفادهٔ شما از وب‌گاه ما"
+
+#: .\templates\registration\password_reset_email.html:12
+#, python-format
+msgid "The %(site_name)s team"
+msgstr "گروه %(site_name)s"
+
+#: .\templates\registration\password_reset_form.html:14
+msgid ""
+"Forgotten your password? Enter your email address below, and we’ll email "
+"instructions for setting a new one."
+msgstr ""
+"گذرواژه خود را فراموش کرده اید؟ آدرس ایمیل خود را وارد کنید و ما مراحل تعیین "
+"کلمه عبور جدید را برای شما ایمیل می‌کنیم."
+
+#: .\templates\registration\password_reset_form.html:20
+msgid "Email address:"
+msgstr "آدرس ایمیل:"
+
+#: .\templates\registration\password_reset_form.html:23
+msgid "Reset my password"
+msgstr "ایجاد گذرواژهٔ جدید"
+
+msgid "Please fill out this field."
+msgstr "این فیلد اجباری است! "
+
+#, fuzzy
+#~| msgid "log entry"
+#~ msgid "entry"
+#~ msgid_plural "entries"
+#~ msgstr[0] "مورد اتفاقات"
+#~ msgstr[1] "مورد اتفاقات"
+
+#, python-format
+msgid "Delete selected %(verbose_name_plural)s"
+msgstr "حذف  رکورد های انتخاب شده از موجودیت: %(verbose_name_plural)s"
+
+#, python-format
+#~ msgid "Successfully deleted %(count)d %(items)s."
+#~ msgstr "%(count)d تا %(items)s با موفقیت حذف شدند."
+
+#, python-format
+#~ msgid "Cannot delete %(name)s"
+#~ msgstr "امکان حذف %(name)s نیست."
+
+#~ msgid "Are you sure?"
+#~ msgstr "آیا مطمئن هستید؟"
+
+#~ msgid "Administration"
+#~ msgstr "مدیریت"
+
+#~ msgid "All"
+#~ msgstr "همه"
+
+msgid "Yes"
+msgstr "فعال"
+msgid "No"
+msgstr "غیر فعال"
+
+#~ msgid "Unknown"
+#~ msgstr "ناشناخته"
+
+#~ msgid "Any date"
+#~ msgstr "هر تاریخی"
+
+#~ msgid "Today"
+#~ msgstr "امروز"
+
+#~ msgid "Past 7 days"
+#~ msgstr "۷ روز اخیر"
+
+#~ msgid "This month"
+#~ msgstr "این ماه"
+
+#~ msgid "This year"
+#~ msgstr "امسال"
+
+#~ msgid "No date"
+#~ msgstr "بدون تاریخ"
+
+#~ msgid "Has date"
+#~ msgstr "دارای تاریخ"
+
+#~ msgid "Empty"
+#~ msgstr "خالی"
+
+#~ msgid "Not empty"
+#~ msgstr "غیر خالی"
+
+#, python-format
+msgid ""
+"Please enter the correct %(username)s and password for a staff account. "
+"Note that both fields may be case-sensitive."
+msgstr ""
+"%(username)s یا کلمه عبور صحیح نیست.\n"
+"لطفا مجددا تلاش نمایید و یا با پشتیبانی در ارتباط باشید. "
+
+#~ msgid "Action:"
+#~ msgstr "اقدام:"
+
+#, python-format
+#~ msgid "Add another %(verbose_name)s"
+#~ msgstr "افزودن یک %(verbose_name)s دیگر"
+
+#~ msgid "Remove"
+#~ msgstr "حذف"
+
+#~ msgid "Addition"
+#~ msgstr "افزودن"
+
+#~ msgid "Deletion"
+#~ msgstr "کاستن"
+
+#~ msgid "action time"
+#~ msgstr "زمان اقدام"
+
+#~ msgid "user"
+#~ msgstr "کاربر"
+
+#~ msgid "content type"
+#~ msgstr "نوع محتوی"
+
+#~ msgid "object id"
+#~ msgstr "شناسهٔ شیء"
+
+#~ msgid "object repr"
+#~ msgstr "صورت شیء"
+
+#~ msgid "action flag"
+#~ msgstr "نشانه عمل"
+
+#~ msgid "change message"
+#~ msgstr "پیغام تغییر"
+
+#~ msgid "log entries"
+#~ msgstr "موارد اتفاقات"
+
+#, python-format
+#~ msgid "Added “%(object)s”."
+#~ msgstr "\"%(object)s\" افروده شد."
+
+#, python-format
+#~ msgid "Changed “%(object)s” — %(changes)s"
+#~ msgstr "تغییر یافت \"%(object)s\" - %(changes)s"
+
+#, python-format
+#~ msgid "Deleted “%(object)s.”"
+#~ msgstr "\"%(object)s\" حدف شد."
+
+#~ msgid "LogEntry Object"
+#~ msgstr "شئ LogEntry"
+
+#, python-brace-format
+#~ msgid "Added {name} “{object}”."
+#~ msgstr "{name} \"{object}\" اضافه شد."
+
+#~ msgid "Added."
+#~ msgstr "اضافه شد"
+
+#~ msgid "and"
+#~ msgstr "و"
+
+#, python-brace-format
+#~ msgid "Changed {fields} for {name} “{object}”."
+#~ msgstr "{fields} برای {name} \"{object}\" تغییر یافتند."
+
+#, python-brace-format
+#~ msgid "Changed {fields}."
+#~ msgstr "{fields} تغییر یافتند."
+
+#, python-brace-format
+#~ msgid "Deleted {name} “{object}”."
+#~ msgstr "{name} \"{object}\" حذف شد."
+
+#~ msgid "No fields changed."
+#~ msgstr "فیلدی تغییر نیافته است."
+
+#~ msgid "None"
+#~ msgstr "هیچ"
+
+msgid "Hold down “Control”, or “Command” on a Mac, to select more than one."
+msgstr " "
+#msgstr "برای انتخاب بیش از یکی، کلید \"Control\"، یا \"Command\" روی Mac، را نگه دارید...."
+
+#, python-brace-format
+#~ msgid "The {name} “{obj}” was added successfully."
+#~ msgstr "{name} \"{obj}\" با موفقیت اضافه شد."
+
+#~ msgid "You may edit it again below."
+#~ msgstr "می‌توانید مجدداً ویرایش کنید."
+
+#, python-brace-format
+#~ msgid ""
+#~ "The {name} “{obj}” was added successfully. You may add another {name} "
+#~ "below."
+#~ msgstr ""
+#~ "{name} \"{obj}\" با موفقیت اضافه شد. شما میتوانید {name} دیگری در قسمت "
+#~ "پایین اضافه کنید."
+
+#, python-brace-format
+#~ msgid ""
+#~ "The {name} “{obj}” was changed successfully. You may edit it again below."
+#~ msgstr ""
+#~ "{name} \"{obj}\" با موفقیت تغییر یافت. شما میتوانید دوباره آنرا در قسمت "
+#~ "پایین ویرایش کنید."
+
+#, python-brace-format
+#~ msgid ""
+#~ "The {name} “{obj}” was added successfully. You may edit it again below."
+#~ msgstr ""
+#~ " {name} \"{obj}\" به موفقیت اضافه شد. شما میتوانید در قسمت پایین، دوباره "
+#~ "آن را ویرایش کنید."
+
+#, python-brace-format
+#~ msgid ""
+#~ "The {name} “{obj}” was changed successfully. You may add another {name} "
+#~ "below."
+#~ msgstr ""
+#~ "{name} \"{obj}\" با موفقیت تغییر یافت. شما میتوانید {name} دیگری در قسمت "
+#~ "پایین اضافه کنید."
+
+#, python-brace-format
+#~ msgid "The {name} “{obj}” was changed successfully."
+#~ msgstr "{name} \"{obj}\" با موفقیت تغییر یافت."
+
+msgid "Items must be selected in order to perform actions on them. No items have been changed."
+msgstr "هیچ رکوردی انتخاب نشده است! "
+
+msgid "No action selected."
+msgstr "هیچ اقدامی انتخاب نشده است! "
+
+#, python-format
+#~ msgid "The %(name)s “%(obj)s” was deleted successfully."
+#~ msgstr "%(name)s·\"%(obj)s\" با موفقیت حذف شد."
+
+#, python-format
+#~ msgid "%(name)s with ID “%(key)s” doesn’t exist. Perhaps it was deleted?"
+#~ msgstr "%(name)s با کلید «%(key)s» وجود ندارد. ممکن است حذف شده باشد."
+
+#, python-format
+#~ msgid "Add %s"
+#~ msgstr "اضافه کردن %s"
+
+#, python-format
+#~ msgid "Change %s"
+#~ msgstr "تغییر %s"
+
+#, python-format
+#~ msgid "View %s"
+#~ msgstr "مشاهده %s"
+
+#~ msgid "Database error"
+#~ msgstr "خطا در بانک اطلاعاتی"
+
+#, python-format
+#~ msgid "%(count)s %(name)s was changed successfully."
+#~ msgid_plural "%(count)s %(name)s were changed successfully."
+#~ msgstr[0] "%(count)s %(name)s با موفقیت تغییر کرد."
+#~ msgstr[1] "%(count)s %(name)s با موفقیت تغییر کرد."
+
+#, python-format
+#~ msgid "%(total_count)s selected"
+#~ msgid_plural "All %(total_count)s selected"
+#~ msgstr[0] "همه موارد %(total_count)s انتخاب شده"
+#~ msgstr[1] "همه موارد %(total_count)s انتخاب شده"
+
+#, python-format
+#~ msgid "0 of %(cnt)s selected"
+#~ msgstr "0 از %(cnt)s انتخاب شده‌اند"
+
+#, python-format
+#~ msgid "Change history: %s"
+#~ msgstr "تاریخچهٔ تغییر: %s"
+
+#, python-format
+#~ msgid "%(class_name)s %(instance)s"
+#~ msgstr "%(class_name)s %(instance)s"
+
+#, python-format
+#~ msgid ""
+#~ "Deleting %(class_name)s %(instance)s would require deleting the following "
+#~ "protected related objects: %(related_objects)s"
+#~ msgstr ""
+#~ "برای حذف %(class_name)s %(instance)s لازم است اشیای حفاظت شدهٔ زیر هم حذف "
+#~ "شوند: %(related_objects)s"
+
+#~ msgid "Site administration"
+#~ msgstr "مدیریت وب‌گاه"
+
+#, python-format
+msgid "%(app)s administration"
+msgstr "‎%(app)s‎"
+
+#~ msgid "Please correct the errors below."
+#~ msgstr "لطفاً خطاهای زیر را تصحیح کنید."
+
+#~ msgid "entries"
+#~ msgstr "ورودی ها"
+
+#~ msgid "All dates"
+#~ msgstr "همهٔ تاریخ‌ها"
+
+#, python-format
+#~ msgid "Select %s"
+#~ msgstr "%s انتخاب کنید"
+
+#, python-format
+msgid "Select %s to change"
+msgstr "%s"
+
+#, python-format
+msgid "Select %s to view"
+msgstr "%s"
+
+#~ msgid "Date:"
+#~ msgstr "تاریخ:"
+
+#~ msgid "Time:"
+#~ msgstr "زمان:"
+
+#~ msgid "Lookup"
+#~ msgstr "جستجو"
+
+#~ msgid "Currently:"
+#~ msgstr "در حال حاضر:"
+
+#~ msgid "Change:"
+#~ msgstr "تغییر یافته:"
+
+
+#----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+#: contrib/auth.py:350
+msgid "Fantastic!"
+msgstr ""
+
+#: contrib/auth.py:351
+msgid "That looks awesome!"
+msgstr ""
+
+#: contrib/auth.py:352
+msgid "You are looking very well today!"
+msgstr ""
+
+#: contrib/auth.py:353
+msgid "I totally admire your spontaneity."
+msgstr ""
+
+#: contrib/auth.py:354
+msgid "I like your new haircut."
+msgstr ""
+
+#: contrib/auth.py:355
+msgid "What a beautiful costume!"
+msgstr ""
+
+#: contrib/auth.py:356
+msgid "You look very good in that suit"
+msgstr ""
+
+#: contrib/auth.py:357
+msgid "I love your style."
+msgstr ""
+
+#: contrib/auth.py:358
+msgid "I love your hair today"
+msgstr ""
+
+#: contrib/auth.py:359
+msgid "That color looks great on you!"
+msgstr ""
+
+#: contrib/import_export/views.py:11
+msgid "Format"
+msgstr ""
+
+#: forms/renderers.py:183 forms/renderers.py:229
+msgid "YYYY"
+msgstr ""
+
+#: forms/renderers.py:184 forms/renderers.py:230 forms/renderers.py:233
+#: forms/renderers.py:299
+msgid "MM"
+msgstr ""
+
+#: forms/renderers.py:185 forms/renderers.py:231
+msgid "DD"
+msgstr ""
+
+#: forms/renderers.py:232 forms/renderers.py:298 forms/renderers.py:301
+msgid "HH"
+msgstr ""
+
+#: forms/renderers.py:234 forms/renderers.py:300
+msgid "SS"
+msgstr ""
+
+#: forms/renderers.py:302
+msgid "AM/PM"
+msgstr ""
+
+#: fsm/admin.py:167 fsm/rest.py:158 fsm/viewset.py:87
+msgid "Transition is not allowed"
+msgstr ""
+
+#: fsm/admin.py:212
+#, python-format
+msgid "%(label)s %(name)s"
+msgstr ""
+
+#: fsm/rest.py:152
+msgid "Invalid transition"
+msgstr ""
+
+#: templates/400.html:4 templates/400.html:6
+msgid "Bad Request"
+msgstr ""
+
+#: templates/403.html:4 templates/403.html:6
+msgid "Access Forbidden"
+msgstr "دسترسی غیر مجاز"
+
+#: templates/403.html:11
+msgid "You are not logged in"
+msgstr "ورود به حساب کاربری"
+
+#: templates/403.html:16
+#, python-format
+msgid "%(user)s have no rights to access this page"
+msgstr "دسترسی غیر مجاز برای حساب کاربری %(user)s"
+
+#: templates/403.html:29
+msgid "Log in as another user"
+msgstr "ورود به سامانه با حساب کاربری دیگر"
+
+#: templates/404.html:10
+msgid "We're sorry, but the requested page could not be found."
+msgstr ""
+
+#: templates/500.html:11
+msgid ""
+"There's been an error. It's been reported to the site administrators via "
+"email and should be fixed shortly. Thanks for your patience."
+msgstr ""
+"Il y a eu une erreur. Elle a été signalée aux administrateurs du site par "
+"email et devrait être corrigé sous peu. Merci de votre patience."
+
+#: templates/admin/fsm_change_list.html:10
+#, python-format
+msgid "Recover deleted %(name)s"
+msgstr ""
+
+#: templates/admin/fsm_change_list.html:20
+msgid "Graph"
+msgstr ""
+
+#: templates/formtools/wizard/wizard_form.html:19
+msgid "first step"
+msgstr ""
+
+#: templates/formtools/wizard/wizard_form.html:20
+msgid "prev step"
+msgstr ""
+
+#: templates/registration/logged_out.html:4
+msgid "Logout"
+msgstr "خروج"
+
+#: templates/registration/logged_out.html:10
+msgid "Thanks for spending some quality time with the Web site today."
+msgstr ""
+
+#: templates/registration/login.html:11
+msgid "Viewflow Demo suite"
+msgstr "نرم افزار یکپارچه مدیریت اطلاعات"
+
+#: templates/registration/login.html:25
+msgid "Reset password"
+msgstr ""
+
+#: templates/registration/password_change_done.html:5
+#: templates/registration/password_change_done.html:17
+#: templates/registration/password_change_form.html:6
+#: templates/registration/password_change_form.html:19
+#: templates/registration/profile.html:4 templates/registration/profile.html:11
+#: templates/registration/profile.html:25 templates/viewflow/base_page.html:54
+msgid "Profile"
+msgstr "حساب کاربری"
+
+#: templates/registration/password_reset_form.html:16
+#: templates/viewflow/workflow/process_cancel.html:16
+#: templates/viewflow/workflow/process_cancel.html:86
+#: templates/viewflow/workflow/process_detail.html:59
+#: templates/viewflow/workflow/task_cancel.html:6
+#: templates/viewflow/workflow/task_cancel.html:17
+msgid "Cancel"
+msgstr "انصراف"
+
+#: templates/registration/password_reset_form.html:17
+msgid "Reset"
+msgstr ""
+
+#: templates/registration/profile.html:59
+msgid "Edit"
+msgstr ""
+
+#: templates/registration/profile.html:82
+msgid "Submit"
+msgstr ""
+
+#: templates/viewflow/base_page.html:91
+msgid "Login"
+msgstr ""
+
+#: templates/viewflow/contrib/import_export/export_action.html:23
+#, python-format
+msgid ""
+"\n"
+"                        Export the %(name)s\n"
+"                      "
+msgid_plural ""
+"\n"
+"                        Export the %(objects_count)s %(plural_name)s\n"
+"                      "
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/viewflow/contrib/import_export/export_action.html:29
+#, python-format
+msgid ""
+"\n"
+"                        Export all %(plural_name)s\n"
+"                      "
+msgstr ""
+
+#: templates/viewflow/contrib/import_export/export_action.html:39
+#: templates/viewflow/includes/app_menu.html:10
+#: templates/viewflow/includes/site_menu.html:14
+#: templates/viewflow/views/delete_action.html:45
+#: templates/viewflow/workflow/tasks_assign.html:46
+#: templates/viewflow/workflow/tasks_unassign.html:46
+msgid "Back"
+msgstr "بازگشت"
+
+#: templates/viewflow/includes/list_bulk_actions.html:12
+msgid "Pick an action"
+msgstr ""
+
+#: templates/viewflow/includes/site_menu.html:8
+msgid "Applications"
+msgstr "سامانه ها"
+
+#: templates/viewflow/views/confirm_delete.html:32
+#, python-format
+msgid ""
+"\"%(escaped_object)s\" and all of the following related items will be deleted"
+msgstr ""
+
+#: templates/viewflow/views/delete_action.html:25
+#, python-format
+msgid ""
+"\n"
+"                        Are you sure you want to delete the %(name)s and "
+"related items?\n"
+"                      "
+msgid_plural ""
+"\n"
+"                        Are you sure you want to delete the "
+"%(objects_count)s %(plural_name)s and related items?\n"
+"                      "
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/viewflow/views/delete_action.html:31
+#, python-format
+msgid ""
+"\n"
+"                        Are you sure you want to delete all %(plural_name)s "
+"and related items?\n"
+"                      "
+msgstr ""
+
+#: templates/viewflow/views/form.html:21
+msgid "New"
+msgstr "جدید"
+
+#: templates/viewflow/views/transition.html:36
+msgid "Confirm"
+msgstr "تایید"
+
+#: templates/viewflow/workflow/flow_menu.html:7
+msgid "Dashboard"
+msgstr "کارتابل فرآیند"
+
+#: templates/viewflow/workflow/flow_menu.html:11
+#: templates/viewflow/workflow/tasks_unassign.html:13
+#: templates/viewflow/workflow/workflow_menu.html:7
+#: workflow/flow/views/list.py:22 workflow/flow/views/list.py:159
+#: workflow/rest/filters.py:57
+msgid "Inbox"
+msgstr "در صف انجام"
+
+#: templates/viewflow/workflow/flow_menu.html:16
+#: templates/viewflow/workflow/tasks_assign.html:13
+#: templates/viewflow/workflow/workflow_menu.html:12
+#: workflow/flow/views/list.py:60 workflow/flow/views/list.py:178
+#: workflow/rest/filters.py:58
+msgid "Queue"
+msgstr "در صف بررسی"
+
+#: templates/viewflow/workflow/flow_menu.html:21
+#: templates/viewflow/workflow/workflow_menu.html:17
+#: workflow/flow/views/list.py:95 workflow/flow/views/list.py:190
+#: workflow/rest/filters.py:59
+msgid "Archive"
+msgstr "انجام شده"
+
+#: templates/viewflow/workflow/process_dashboard.html:32
+msgid "No rights to execute"
+msgstr ""
+
+#: templates/viewflow/workflow/process_dashboard.html:61
+#: templates/viewflow/workflow/process_dashboard.html:118
+#: templates/viewflow/workflow/tasks_assign.html:29
+#: templates/viewflow/workflow/tasks_unassign.html:29 workflow/models.py:29
+#: workflow/models.py:91
+msgid "Created"
+msgstr "زمان شروع"
+
+#: templates/viewflow/workflow/process_dashboard.html:66 workflow/models.py:92
+msgid "Assigned"
+msgstr "کاربر فرآیند"
+
+#: templates/viewflow/workflow/process_dashboard.html:74
+#: templates/viewflow/workflow/task.html:25
+#: templates/viewflow/workflow/task.html:49
+msgid "Execute"
+msgstr "انجام"
+
+#: templates/viewflow/workflow/process_dashboard.html:79
+#: templates/viewflow/workflow/task_assign.html:6
+#: templates/viewflow/workflow/task_assign.html:23
+#: templates/viewflow/workflow/tasks_assign.html:14
+msgid "Assign"
+msgstr "بررسی"
+
+#: templates/viewflow/workflow/process_dashboard.html:102
+#: templates/viewflow/workflow/process_detail.html:27 workflow/models.py:30
+#: workflow/models.py:94
+msgid "Finished"
+msgstr "زمان پایان"
+
+#: templates/viewflow/workflow/process_dashboard.html:138
+#: templates/viewflow/workflow/process_list.html:8
+#: templates/viewflow/workflow/task_list.html:8 workflow/models.py:251
+msgid "Process list"
+msgstr "اجرای فرآیند ها"
+
+#: templates/viewflow/workflow/process_detail.html:23
+#: workflow/flow/views/dashboard.py:110 workflow/flow/views/list.py:31
+#: workflow/flow/views/list.py:66 workflow/flow/views/list.py:101
+#: workflow/flow/views/list.py:132
+msgid "#"
+msgstr ""
+
+#: templates/viewflow/workflow/process_detail.html:24
+msgid "Description"
+msgstr "شرح"
+
+#: templates/viewflow/workflow/process_detail.html:25 workflow/models.py:120
+msgid "Owner"
+msgstr "کاربر فرآیند"
+
+#: templates/viewflow/workflow/process_detail.html:26 workflow/models.py:93
+msgid "Started"
+msgstr "زمان شروع"
+
+#: templates/viewflow/workflow/process_detail.html:28 workflow/models.py:23
+#: workflow/models.py:84
+msgid "Status"
+msgstr "وضعیت"
+
+#: templates/viewflow/workflow/start.html:21
+#: templates/viewflow/workflow/start.html:45
+#: templates/viewflow/workflow/workflow_tasks_list.html:8
+msgid "Start"
+msgstr "ثبت"
+
+#: templates/viewflow/workflow/start.html:39
+msgid "Start and continue"
+msgstr "ثبت و ادامه"
+
+#: templates/viewflow/workflow/task.html:43
+msgid "Execute and continue"
+msgstr "انجام و ادامه"
+
+#: templates/viewflow/workflow/task_assign.html:17
+msgid "Assign and continue"
+msgstr "بررسی و ادامه"
+
+#: templates/viewflow/workflow/task_detail.html:21
+msgid "Previous tasks"
+msgstr "مرحله قبلی"
+
+#: templates/viewflow/workflow/task_detail.html:26
+msgid "No previous tasks"
+msgstr "-"
+
+#: templates/viewflow/workflow/task_detail.html:31
+msgid "Next tasks"
+msgstr "مرحله بعدی"
+
+#: templates/viewflow/workflow/task_detail.html:36
+msgid "No next tasks"
+msgstr "-"
+
+#: templates/viewflow/workflow/task_revive.html:6
+#: templates/viewflow/workflow/task_revive.html:17
+msgid "Revive"
+msgstr "اجرای مجدد"
+
+#: templates/viewflow/workflow/task_unassign.html:6
+#: templates/viewflow/workflow/task_unassign.html:17
+#: templates/viewflow/workflow/tasks_unassign.html:14
+msgid "Unassign"
+msgstr ""
+
+#: templates/viewflow/workflow/task_undo.html:6
+#: templates/viewflow/workflow/task_undo.html:17
+msgid "Undo"
+msgstr "لغو اجرا"
+
+#: templates/viewflow/workflow/tasks_assign.html:11
+#: workflow/flow/views/list.py:177
+msgid "Assign selected tasks"
+msgstr ""
+
+#: templates/viewflow/workflow/tasks_assign.html:26
+#: templates/viewflow/workflow/tasks_unassign.html:26
+#: workflow/flow/views/list.py:137 workflow/models.py:81 workflow/models.py:282
+msgid "Task"
+msgstr "اقدام"
+
+#: templates/viewflow/workflow/tasks_assign.html:27
+#: templates/viewflow/workflow/tasks_unassign.html:27
+msgid "Brief"
+msgstr "شرح"
+
+#: templates/viewflow/workflow/tasks_assign.html:28
+#: templates/viewflow/workflow/tasks_unassign.html:28
+msgid "Process brief"
+msgstr "شرح فرآیند"
+
+#: templates/viewflow/workflow/tasks_assign.html:47
+#: templates/viewflow/workflow/tasks_unassign.html:47
+msgid "confirm"
+msgstr "تایید"
+
+#: templates/viewflow/workflow/tasks_unassign.html:11
+#: workflow/flow/views/list.py:157
+msgid "Unassign selected tasks"
+msgstr ""
+
+#: templates/viewflow/workflow/workflow_tasks_list.html:20
+msgid "New process"
+msgstr ""
+
+#: views/create.py:53
+#, python-brace-format
+msgid "The {obj} was added successfully. {link}"
+msgstr ""
+
+#: views/delete.py:83
+#, python-brace-format
+msgid "The {obj} was deleted successfully."
+msgstr ""
+
+#: views/update.py:63
+#, python-brace-format
+msgid "The {obj} was changed successfully. {link}"
+msgstr ""
+
+#: workflow/apps.py:11
+msgid "Workflow"
+msgstr "فرآیند"
+
+#: workflow/flow/views/actions.py:29
+#, python-brace-format
+msgid "Task {task} has been assigned."
+msgstr "مرحله {task} بررسی شد. "
+
+#: workflow/flow/views/actions.py:51
+#, python-brace-format
+msgid "Task {task} has been unassigned."
+msgstr "وضعیت مرحله {task} به در حال بررسی تغییر یافت. "
+
+#: workflow/flow/views/actions.py:73
+#, python-brace-format
+msgid "Task {task} has been canceled."
+msgstr "وضعیت مرحله {task} به انصراف تغییر یافت. "
+
+#: workflow/flow/views/actions.py:95
+#, python-brace-format
+msgid "Task {task} has been undone."
+msgstr "اجرای مرحله {task} لغو شد. "
+
+#: workflow/flow/views/actions.py:117
+#, python-brace-format
+msgid "Task {task} has been revived."
+msgstr "مرحله {task} مجددا اجرا شد. "
+
+#: workflow/flow/views/actions.py:159
+#, python-brace-format
+msgid "Process #{self.object.pk} can not be canceled."
+msgstr ""
+
+#: workflow/flow/views/actions.py:168
+#, python-brace-format
+msgid "Process #{self.object.pk} has been canceled."
+msgstr ""
+
+#: workflow/flow/views/create.py:18
+#, python-brace-format
+msgid "Process {process} has been started."
+msgstr ""
+
+#: workflow/flow/views/detail.py:40
+msgid "You have no rights to view this task"
+msgstr ""
+
+#: workflow/flow/views/update.py:17 workflow/flow/views/update.py:38
+#, python-brace-format
+msgid "Task {task} has been completed."
+msgstr "مرحله {task} به پایان رسید. "
+
+#: workflow/flow/viewset.py:402
+msgid "Processes"
+msgstr "اجراهای فرآیند"
+
+#: workflow/models.py:21
+msgid "Flow"
+msgstr "فرآیند"
+
+#: workflow/models.py:82
+msgid "Type"
+msgstr ""
+
+#: workflow/models.py:97 workflow/models.py:110
+msgid "Previous"
+msgstr "قبلی"
+
+#: workflow/models.py:99
+msgid "Token"
+msgstr "توکن"
+
+#: workflow/models.py:106
+msgid "External Task ID"
+msgstr ""
+
+#: workflow/models.py:127
+msgid "Permission"
+msgstr "دسترسی"
+
+#: workflow/models.py:250 workflow/models.py:263
+msgid "Process"
+msgstr "فرآیند"
+
+#: workflow/models.py:283
+msgid "Tasks"
+msgstr "جزئیات اجرای فرآیند ها"
+
+#: workflow/rest/filters.py:32 workflow/rest/filters.py:60
+msgid "Active"
+msgstr "فعال"
+
+#: workflow/rest/filters.py:33
+msgid "Canceled"
+msgstr "منصرف"
+
+#: workflow/rest/filters.py:34
+msgid "Completed"
+msgstr "تکمیل"
+
+#: workflow/status.py:6 workflow/status.py:13
+msgctxt "STATUS"
+msgid "Canceled"
+msgstr "منصرف"
+
+#: workflow/status.py:7 workflow/status.py:14
+msgctxt "STATUS"
+msgid "Done"
+msgstr "انجام شده"
+
+#: workflow/status.py:8 workflow/status.py:16
+msgctxt "STATUS"
+msgid "New"
+msgstr "جدید"
+
+#: workflow/status.py:12
+msgctxt "STATUS"
+msgid "Assigned"
+msgstr "محول شده"
+
+#: workflow/status.py:15
+msgctxt "STATUS"
+msgid "Error"
+msgstr "خطا"
+
+#: workflow/status.py:17
+msgctxt "STATUS"
+msgid "Revived"
+msgstr "اجرای مجدد"
+
+#: workflow/status.py:18
+msgctxt "STATUS"
+msgid "Scheduled"
+msgstr "زمانبندی شده"
+
+#: workflow/status.py:19
+msgctxt "STATUS"
+msgid "Started"
+msgstr "شروع شده"
+
+#----------------------------------------------------------------------------------------------------------------------------------------------------------------------

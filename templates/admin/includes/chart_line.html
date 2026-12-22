@@ -1,0 +1,25 @@
+{% if daily_data %}
+{% with daily_data|max_count as max_val %}
+<svg class="mini-chart" viewBox="0 0 100 34" preserveAspectRatio="none">
+  <polyline
+    points="{% for d in daily_data %}{% widthratio forloop.counter0 6 90 %},{% if max_val > 0 %}{% widthratio d.1 max_val 30 %}{% else %}30{% endif %} {% endfor %}"
+  />
+  {% for d in daily_data %}
+    {% if d.1 > 0 %}
+    <circle
+      class="chart-point"
+      cx="{% widthratio forloop.counter0 6 90 %}"
+      cy="{% if max_val > 0 %}{% widthratio d.1 max_val 30 %}%{% else %}30{% endif %}"
+      r="1.5"
+    />
+    {% endif %}
+  {% endfor %}
+  {% for d in daily_data %}
+    <text
+      x="{% widthratio forloop.counter0 6 90 %}"
+      y="33"
+    >{{ d.0 }}</text>
+  {% endfor %}
+</svg>
+{% endwith %}
+{% endif %}

@@ -1,0 +1,28 @@
+{% extends "master.html" %}
+
+{% block title %}
+{% endblock %}
+
+{% load jalali_tags %}
+
+{% block content %}
+  <div class="main">
+  
+	<br/><br/><br/>
+    <h3>نرم افزار یکپارچه مدیریت اطلاعات</h3>
+	<br/>
+	طراحی و توسعه: گروه نرم افزاری خبره فناوری 
+	<br/>
+	<br/><a href="http://www.TechExpert.ir" title="وبسایت گروه نرم افزاری خبره فناوری: www.TechExpert.ir" target="_blank">www.TechExpert.ir</a>
+	<br/><a href="mailto:info@TechExpert.ir" title="ایمیل گروه نرم افزاری خبره فناوری: info@TechExpert.ir" target="_blank">info@TechExpert.ir</a>
+	
+	<br/><br/><br/>
+	
+	امروز {% now "l " %} {{ current_time|to_jalali:"%d %b(%m) %Y" }} معادل {% now "d M(m) Y" %} ساعت {% now " H:i:s" %}
+	<br/>
+	
+	<br/>
+	
+	
+  </div>
+{% endblock %}

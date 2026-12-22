@@ -1,0 +1,405 @@
+/*
+    Inline.css
+    DJANGO Admin styles by TechExpert.ir
+*/
+/* ===== Dashboard Card Base ===== */
+.dash-card {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+  padding: 1.4rem 1.2rem 2.2rem 1.2rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  color: inherit;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+  flex-wrap: nowrap;
+  position: relative;
+}
+.dash-card:hover {
+  transform: translateY(-3px);
+  box-shadow:
+    0 14px 30px rgba(0, 0, 0, 0.08),
+    0 4px 12px rgba(0, 0, 0, 0.04);
+  border-color: #94a3b8;
+}
+
+/* invisible main link covers whole card */
+.dash-card .card-main-link {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1;
+}
+
+/* icon & text – click passes through to main link */
+.dash-card .card-icon,
+.dash-card .card-content,
+.dash-card .card-content * {
+  pointer-events: none;
+}
+
+.dash-card .card-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: #fff;
+  font-size: 1.8rem;
+  position: relative;
+  z-index: 2;
+}
+
+.dash-card .card-content {
+  flex: 1;
+  min-width: 0;
+  position: relative;
+  z-index: 2;
+}
+.dash-card .card-content h3 {
+  margin: 0 0 0.3rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #1e293b;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Icon gradients */
+.icon-users {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+.icon-groups {
+  background: linear-gradient(135deg, #f093fb, #f5576c);
+}
+.icon-permissions {
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+}
+.icon-logs {
+  background: linear-gradient(135deg, #43e97b, #38f9d7);
+}
+.icon-default {
+  background: linear-gradient(135deg, #94a3b8, #64748b);
+}
+
+/* ===== Stats row ===== */
+.card-stats {
+  display: flex;
+  gap: 0.3rem;
+  flex-wrap: wrap;
+  margin-top: 0.4rem;
+}
+.card-stats .stat {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #475569;
+  background: #f1f5f9;
+  padding: 0.15rem 0.6rem;
+  border-radius: 12px;
+  white-space: nowrap;
+}
+.card-stats .stat.time {
+  background: transparent;
+  color: #64748b;
+  font-style: italic;
+}
+
+/* ===== Quick Add button ===== */
+.add-link {
+  position: absolute;
+  bottom: 16px;
+  right: 16px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #3b82f6;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  font-weight: 700;
+  text-decoration: none;
+  line-height: 1;
+  transition:
+    background 0.2s,
+    transform 0.2s;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  z-index: 3;
+  pointer-events: auto;
+}
+.add-link:hover {
+  background: #2563eb;
+  transform: scale(1.1);
+}
+.add-link::after {
+  content: attr(title);
+  position: absolute;
+  bottom: 36px;
+  right: 0;
+  background: #1e293b;
+  color: #fff;
+  font-size: 0.7rem;
+  padding: 2px 6px;
+  border-radius: 4px;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s;
+}
+.add-link:hover::after {
+  opacity: 1;
+}
+
+/* ===== Line chart SVG ===== */
+.mini-chart {
+  width: 100%;
+  height: 40px;
+  margin-top: 0.5rem;
+}
+.mini-chart polyline {
+  fill: none;
+  stroke: #3b82f6;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.mini-chart circle.chart-point {
+  fill: #3b82f6;
+  r: 2;
+}
+.mini-chart text {
+  font-size: 0.55rem;
+  fill: #64748b;
+  text-anchor: middle;
+}
+
+.chart-label {
+  font-size: 5px;
+  fill: #64748b;
+  text-anchor: end;
+  font-family: inherit;
+}
+
+.mini-chart {
+  height: 48px;
+  margin-top: 0.6rem;
+}
+
+.chart-labels {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 2px;
+  padding: 0 2px;
+}
+.chart-labels .chart-label {
+  font-size: 0.6rem;
+  color: #64748b;
+  text-align: center;
+  flex: 1;
+}
+
+/* ===== Top Contributors Card ===== */
+.contributor-card {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+  padding: 1.2rem 1.4rem;
+}
+.contributor-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.contributor-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.4rem 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+.contributor-list li:last-child {
+  border-bottom: none;
+}
+.contributor-name {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #334155;
+}
+.contributor-count {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #3b82f6;
+  background: #eff6ff;
+  padding: 0.15rem 0.6rem;
+  border-radius: 20px;
+}
+
+/* ===== Dashboard Grid ===== */
+.dashboard-overview {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.2rem;
+  margin-bottom: 2rem;
+}
+.grid-full-width {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 600px) {
+  .dashboard-overview {
+    grid-template-columns: 1fr;
+    gap: 0.9rem;
+  }
+  .dash-card {
+    flex-direction: column;
+    align-items: flex-start;
+    padding-bottom: 2.8rem;
+  }
+  .dash-card .card-icon {
+    margin-bottom: 0.5rem;
+  }
+  .add-link {
+    bottom: 10px;
+    right: 10px;
+  }
+}
+
+.model-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.2rem;
+  grid-column: 1 / -1; /* full width inside dashboard-overview */
+}
+
+/* When there's only one model card, make it span all columns */
+.model-cards-grid > .dash-card:only-child {
+  grid-column: 1 / -1;
+}
+
+/* ===== Dark mode ===== */
+html[data-theme="dark"] .dash-card,
+.dj-admin-dark-mode .dash-card {
+  background: #1e293b;
+  border-color: #334155;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+html[data-theme="dark"] .dash-card h3,
+.dj-admin-dark-mode .dash-card h3 {
+  color: #f1f5f9;
+}
+html[data-theme="dark"] .card-stats .stat,
+.dj-admin-dark-mode .card-stats .stat {
+  background: #334155;
+  color: #cbd5e1;
+}
+html[data-theme="dark"] .add-link {
+  background: #3b82f6;
+}
+html[data-theme="dark"] .add-link:hover {
+  background: #60a5fa;
+}
+html[data-theme="dark"] .add-link::after {
+  background: #f1f5f9;
+  color: #0f172a;
+}
+html[data-theme="dark"] .mini-chart polyline {
+  stroke: #60a5fa;
+}
+html[data-theme="dark"] .mini-chart circle.chart-point {
+  fill: #60a5fa;
+}
+html[data-theme="dark"] .mini-chart text {
+  fill: #94a3b8;
+}
+html[data-theme="dark"] .contributor-card {
+  background: #1e293b;
+  border-color: #334155;
+}
+html[data-theme="dark"] .contributor-card h3 {
+  color: #f1f5f9;
+}
+html[data-theme="dark"] .contributor-name {
+  color: #cbd5e1;
+}
+html[data-theme="dark"] .contributor-count {
+  background: #1e3a5f;
+  color: #93c5fd;
+}
+html[data-theme="dark"] .contributor-list li {
+  border-bottom-color: #334155;
+}
+
+/* Automatic dark mode (system preference) */
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme="light"]) .dash-card {
+    background: #1e293b;
+    border-color: #334155;
+  }
+  html:not([data-theme="light"]) .dash-card h3 {
+    color: #f1f5f9;
+  }
+  html:not([data-theme="light"]) .card-stats .stat {
+    background: #334155;
+    color: #cbd5e1;
+  }
+  html:not([data-theme="light"]) .add-link {
+    background: #3b82f6;
+  }
+  html:not([data-theme="light"]) .add-link:hover {
+    background: #60a5fa;
+  }
+  html:not([data-theme="light"]) .add-link::after {
+    background: #f1f5f9;
+    color: #0f172a;
+  }
+  html:not([data-theme="light"]) .mini-chart polyline {
+    stroke: #60a5fa;
+  }
+  html:not([data-theme="light"]) .mini-chart circle.chart-point {
+    fill: #60a5fa;
+  }
+  html:not([data-theme="light"]) .mini-chart text {
+    fill: #94a3b8;
+  }
+  html:not([data-theme="light"]) .contributor-card {
+    background: #1e293b;
+    border-color: #334155;
+  }
+  html:not([data-theme="light"]) .contributor-card h3 {
+    color: #f1f5f9;
+  }
+  html:not([data-theme="light"]) .contributor-name {
+    color: #cbd5e1;
+  }
+  html:not([data-theme="light"]) .contributor-count {
+    background: #1e3a5f;
+    color: #93c5fd;
+  }
+  html:not([data-theme="light"]) .contributor-list li {
+    border-bottom-color: #334155;
+  }
+}
+
+/* ===== Remove square bullets from Recent Actions ===== */
+#recent-actions-module ul,
+#recent-actions-module ul.actionlist,
+#recent-actions-module .actionlist {
+  list-style: none !important;
+  padding: 0 !important;
+}
+
+#recent-actions-module ul li,
+#recent-actions-module .actionlist li {
+  list-style: none !important;
+}

@@ -1,0 +1,170 @@
+
+@font-face {
+  font-family: 'BYekan';
+  font-weight: normal;
+  src: url('../font/BYekan.eot?#') format('eot'),  /* IE6?8 */
+     url('../font/BYekan.woff') format('woff'),  /* FF3.6+, IE9, Chrome6+, Saf5.1+*/
+     url('../font/BYekan.ttf') format('truetype');  /* Saf3?5, Chrome4+, FF3.5, Opera 10+ */
+}
+
+@font-face {
+  font-family: 'Vazir';
+  font-weight: normal;
+  src: url('../font/Vazir.eot?#') format('eot'),  /* IE6?8 */
+     url('../font/Vazir.woff') format('woff'),  /* FF3.6+, IE9, Chrome6+, Saf5.1+*/
+     url('../font/Vazir.ttf') format('truetype');  /* Saf3?5, Chrome4+, FF3.5, Opera 10+ */
+}
+
+@font-face {
+  font-family: 'irsans';
+  font-weight: normal;
+  src: url('../font/irsans.eot?#') format('eot'),  /* IE6?8 */
+     url('../font/irsans.woff') format('woff'),  /* FF3.6+, IE9, Chrome6+, Saf5.1+*/
+     url('../font/irsans.ttf') format('truetype');  /* Saf3?5, Chrome4+, FF3.5, Opera 10+ */
+}
+
+/* ------------------------------------------------------------------------------------------- */
+
+body {
+  margin:0;
+  font: 600 15px Vazir;
+  font-family: Vazir;
+  letter-spacing: 0.64px;
+  color: #585d74;
+  direction: rtl;
+}
+
+a:link, a:visited {
+  text-decoration: none;
+  color: #0b590a; 
+}
+
+a:hover {
+  text-decoration: none;
+  color: #052d05; 
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  background-color: #ffffff;
+  background-image: linear-gradient(to right, #073907, #267100); 
+  background-size: 50px 60px;
+  background-repeat: no-repeat;
+  cursor: pointer;
+  transition: transform .25s;
+  border-radius: 5px;
+  box-shadow: 0 5px 7px -1px rgba(51, 51, 51, 0.23);
+  padding: 15px;
+  padding-left: 70px;
+  margin-top: 5px;
+}
+
+li:hover {
+  transform: scale(1.1);
+}
+
+/* ------------------------------------------------------------------------------------------- */
+
+.main, .main h1 {
+  text-align:center;
+  color:#0b590a;
+}
+
+/* ------------------------------------------------------------------------------------------- */
+
+.topnav {
+  background-color:#073907;
+  color:#ffffff;
+  padding:20px;
+}
+
+.topnav a:link, .topnav a:visited {
+  text-decoration: none;
+  color: #ffffff; 
+}
+
+.topnav a:hover, .topnav a:active {
+  text-decoration: none;
+  color: #fcff7a; 
+}
+
+.topnavTitle {
+color: #fcff7a; 
+}
+
+.topnavTitleFirstLetter {
+color: #f9ff00; 
+}
+
+/* ------------------------------------------------------------------------------------------- */
+
+.LinksPanel {
+    position: absolute;
+	bottom: 0;
+    width: 100%;
+    z-index: -1;
+}
+
+.LinksPanel .LinksPanelDefault{
+    opacity: initial; 
+	visibility: visible; 
+	position: relative; 
+	display: block;
+	font-size: 13px; 
+	vertical-align: middle;
+	height: 27px;
+	background-color: #073907;
+}
+
+.LinksPanel .LinksPanelDefault .LinksPanleChild{
+    opacity: initial; 
+	visibility: visible; 
+	position: relative; 
+	height: 27px;
+	display: table;
+	margin: auto;
+}
+
+.LinksPanel .LinksPanelDefault .LinksPanleChild span{
+    color: #ffffff;
+	display: table-cell;
+	vertical-align: middle;
+}
+
+.LinksPanel .LinksPanelDefault .LinksPanleChild a {
+    color: #ffffff;
+	text-decoration: none; 
+}
+
+.LinksPanel .LinksPanelDefault .LinksPanleChild a:hover{
+    color: #fcff7a;
+	text-decoration: none; 
+}
+
+/* ------------------------------------------------------------------------------------------- */
+
+.mycard {
+  background-color: #f1f1f1;
+  background-image: linear-gradient(to bottom, #073907, #267100); 
+  background-size: 100% 120px;
+  background-repeat: no-repeat;
+  margin: 40px auto;
+  width: 350px;
+  border-radius: 5px;
+  box-shadow: 0 5px 7px -1px rgba(51, 51, 51, 0.23); 
+  padding: 20px;
+}
+
+.mycard h1 {
+  text-align: center;
+  color:#ffffff;
+  margin:20px 0 60px 0;
+}
+
+/* ------------------------------------------------------------------------------------------- */
+

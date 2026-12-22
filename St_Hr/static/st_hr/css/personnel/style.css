@@ -1,0 +1,159 @@
+/* =========================================================
+   1. Status badge — shared base
+   ========================================================= */
+
+.status-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 4px;
+  color: #fff;
+  font-size: 12px;
+  line-height: 1.4;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+
+/* Code == "1" — active, green */
+.status-badge[data-employment-code="1"] {
+  background-color: #2e7d32;
+}
+
+/* Code != "1" — inactive, red (very distinct from green) */
+.status-badge[data-employment-code]:not([data-employment-code="1"]) {
+  background-color: #c62828;
+}
+
+/* =========================================================
+   2. Row highlight — only inactive rows
+   Code == "1" rows are NOT touched: they keep the theme's
+   default background, stripes, and hover behaviour.
+   Code != "1" rows get a clearly distinct background.
+   ========================================================= */
+
+/* Light theme (default) */
+#result_list
+  tbody
+  tr:has([data-employment-code]:not([data-employment-code="1"]))
+  td,
+#result_list
+  tbody
+  tr:has([data-employment-code]:not([data-employment-code="1"]))
+  th {
+  background-color: #e0e0e0 !important;
+}
+
+#result_list
+  tbody
+  tr:has([data-employment-code]:not([data-employment-code="1"])):hover
+  td,
+#result_list
+  tbody
+  tr:has([data-employment-code]:not([data-employment-code="1"])):hover
+  th {
+  background-color: #d0d0d0 !important;
+}
+
+/* Preserve the "row is selected" blue so the user knows
+   which rows will be affected by the bulk action. */
+#result_list
+  tbody
+  tr.selected:has([data-employment-code]:not([data-employment-code="1"]))
+  td,
+#result_list
+  tbody
+  tr.selected:has([data-employment-code]:not([data-employment-code="1"]))
+  th {
+  background-color: #b8daff !important;
+}
+
+/* =========================================================
+   3. Dark theme — system preference AND manual toggle
+   (Django 6.1 admin supports both, so both must be covered)
+   ========================================================= */
+
+@media (prefers-color-scheme: dark) {
+  .status-badge[data-employment-code]:not([data-employment-code="1"]) {
+    background-color: #ef5350;
+  }
+
+  #result_list
+    tbody
+    tr:has([data-employment-code]:not([data-employment-code="1"]))
+    td,
+  #result_list
+    tbody
+    tr:has([data-employment-code]:not([data-employment-code="1"]))
+    th {
+    background-color: #3d3d3d !important;
+    color: #f0f0f0 !important;
+  }
+
+  #result_list
+    tbody
+    tr:has([data-employment-code]:not([data-employment-code="1"])):hover
+    td,
+  #result_list
+    tbody
+    tr:has([data-employment-code]:not([data-employment-code="1"])):hover
+    th {
+    background-color: #4a4a4a !important;
+  }
+
+  #result_list
+    tbody
+    tr.selected:has([data-employment-code]:not([data-employment-code="1"]))
+    td,
+  #result_list
+    tbody
+    tr.selected:has([data-employment-code]:not([data-employment-code="1"]))
+    th {
+    background-color: #0d3f6e !important;
+    color: #f0f0f0 !important;
+  }
+}
+
+html[data-theme="dark"]
+  .status-badge[data-employment-code]:not([data-employment-code="1"]) {
+  background-color: #ef5350;
+}
+
+html[data-theme="dark"]
+  #result_list
+  tbody
+  tr:has([data-employment-code]:not([data-employment-code="1"]))
+  td,
+html[data-theme="dark"]
+  #result_list
+  tbody
+  tr:has([data-employment-code]:not([data-employment-code="1"]))
+  th {
+  background-color: #3d3d3d !important;
+  color: #f0f0f0 !important;
+}
+
+html[data-theme="dark"]
+  #result_list
+  tbody
+  tr:has([data-employment-code]:not([data-employment-code="1"])):hover
+  td,
+html[data-theme="dark"]
+  #result_list
+  tbody
+  tr:has([data-employment-code]:not([data-employment-code="1"])):hover
+  th {
+  background-color: #4a4a4a !important;
+}
+
+html[data-theme="dark"]
+  #result_list
+  tbody
+  tr.selected:has([data-employment-code]:not([data-employment-code="1"]))
+  td,
+html[data-theme="dark"]
+  #result_list
+  tbody
+  tr.selected:has([data-employment-code]:not([data-employment-code="1"]))
+  th {
+  background-color: #0d3f6e !important;
+  color: #f0f0f0 !important;
+}

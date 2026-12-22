@@ -1,0 +1,74 @@
+@media (min-width: 590px) and (max-width: 1200px) {
+  .temp-container {
+    width: 95%;
+  }
+
+  .temp-about-container-title {
+    font-size: 1.5rem;
+  }
+
+  .temp-about-container-moarefi {
+    font-size: 1rem;
+  }
+
+  .temp-services-container-title {
+    margin: unset;
+    font-size: 1.75rem;
+  }
+
+  .temp-services-container-slide i {
+    font-size: 2rem;
+  }
+
+  .temp-services-container-slide h3 {
+    font-size: 0.9rem;
+  }
+
+  .temp-services-container-slide p {
+    font-size: 0.8rem;
+  }
+
+  .temp-folio-container-filter {
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+  }
+
+  .temp-folio-container-masonry-container {
+    grid-template-columns: auto auto;
+  }
+
+  .temp-services-container-thumbnails {
+    margin: 2.5% 0 0 0;
+    padding: 1% 0 0 1%;
+    width: 100%;
+    grid-template-columns: 48% 48%;
+    gap: 1rem;
+  }
+
+  .temp-services-container-slide {
+    width: unset;
+    height: max-content;
+    margin: unset;
+    padding: 0.5rem;
+  }
+
+  .temp-services-container-slide i {
+    font-size: 4.5rem;
+    height: 7.5vh;
+    margin: 1.5% 0;
+  }
+
+  .temp-services-container-slide h3 {
+    height: 4vh;
+    text-align: center;
+    font-size: 1.25rem;
+    margin: 1.5% 0;
+  }
+
+  .temp-services-container-slide p {
+    margin: auto;
+    font-size: 1rem;
+    height: 13vh;
+    padding: 1rem;
+  }
+}

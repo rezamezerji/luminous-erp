@@ -1,0 +1,2511 @@
+/*
+    CustomBase.css
+    Django Admin styles — refactored by TechExpert.ir
+*/
+
+@font-face {
+  font-family: "BYekan";
+  font-style: normal;
+  font-weight: normal;
+  font-display: swap;
+  src:
+    url("../font/BYekan.woff") format("woff"),
+    url("../font/BYekan.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Vazir";
+  font-style: normal;
+  font-weight: normal;
+  font-display: swap;
+  src:
+    url("../font/Vazir.woff") format("woff"),
+    url("../font/Vazir.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "irsans";
+  font-style: normal;
+  font-weight: normal;
+  font-display: swap;
+  src:
+    url("../font/irsans.woff") format("woff"),
+    url("../font/irsans.ttf") format("truetype");
+}
+
+/* ================================================================
+   THEME TOKENS
+================================================================ */
+html[data-theme="light"],
+:root {
+  --primary: #79aec8;
+  --secondary: #417690;
+  --accent: #f5dd5d;
+  --primary-fg: #fff;
+
+  --body-fg: #333;
+  --body-bg: #fff;
+  --body-quiet-color: #666;
+  --body-loud-color: #000;
+
+  --header-color: #ffc;
+  --header-branding-color: var(--accent);
+  --header-bg: var(--secondary);
+  --header-link-color: var(--primary-fg);
+
+  --breadcrumbs-fg: #c4dce8;
+  --breadcrumbs-link-fg: var(--body-bg);
+  --breadcrumbs-bg: var(--primary);
+
+  --link-fg: #417893;
+  --link-hover-color: #036;
+  --link-selected-fg: #5b80b2;
+
+  --hairline-color: #e8e8e8;
+  --border-color: #ccc;
+
+  --error-fg: #ba2121;
+
+  --message-success-bg: #dfd;
+  --message-warning-bg: #ffc;
+  --message-error-bg: #ffefef;
+
+  --darkened-bg: #f8f8f8;
+  --selected-bg: #e4e4e4;
+  --selected-row: #ffc;
+
+  --button-fg: #fff;
+  --button-bg: var(--primary);
+  --button-hover-bg: #609ab6;
+  --default-button-bg: var(--secondary);
+  --default-button-hover-bg: #205067;
+  --close-button-bg: #747474;
+  --close-button-hover-bg: #333;
+  --delete-button-bg: #ba2121;
+  --delete-button-hover-bg: #a41515;
+
+  --object-tools-fg: var(--button-fg);
+  --object-tools-bg: var(--close-button-bg);
+  --object-tools-hover-bg: var(--close-button-hover-bg);
+
+  --font-family-primary:
+    Vazir, -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, Roboto,
+    "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji",
+    "Segoe UI Symbol", "Noto Color Emoji";
+
+  --font-family-monospace:
+    BYekan, ui-monospace, Menlo, Monaco, "Cascadia Mono", "Segoe UI Mono",
+    "Roboto Mono", "Oxygen Mono", "Ubuntu Monospace", "Source Code Pro",
+    "Fira Mono", "Droid Sans Mono", "Courier New", monospace,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+button,
+input,
+optgroup,
+select,
+textarea {
+  font-family: inherit;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-size: 0.875rem;
+  font-family: var(--font-family-primary);
+  color: var(--body-fg);
+  background: var(--body-bg);
+}
+
+/* ================================================================
+   LINKS
+================================================================ */
+a:link,
+a:visited {
+  color: var(--link-fg);
+  text-decoration: none;
+  transition:
+    color 0.15s,
+    background 0.15s;
+}
+
+a:focus,
+a:hover {
+  color: var(--link-hover-color);
+}
+
+a:focus {
+  text-decoration: underline;
+}
+
+a img {
+  border: none;
+}
+
+a.section:link,
+a.section:visited {
+  color: var(--header-link-color);
+  text-decoration: none;
+}
+
+a.section:focus,
+a.section:hover {
+  text-decoration: underline;
+}
+
+/* ================================================================
+   GLOBAL DEFAULTS
+================================================================ */
+p,
+ol,
+ul,
+dl {
+  margin: 0.2em 0 0.8em 0;
+}
+
+p {
+  padding: 0;
+  line-height: 140%;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+  font-weight: bold;
+}
+
+h1 {
+  margin: 0 0 20px;
+  font-weight: 300;
+  font-size: 1.25rem;
+  color: var(--body-quiet-color);
+}
+
+h2 {
+  font-size: 1rem;
+  margin: 1em 0 0.5em 0;
+}
+
+h2.subhead {
+  font-weight: normal;
+  margin-top: 0;
+}
+
+h3 {
+  font-size: 0.875rem;
+  margin: 0.8em 0 0.3em 0;
+  color: var(--body-quiet-color);
+  font-weight: bold;
+}
+
+h4 {
+  font-size: 0.75rem;
+  margin: 1em 0 0.8em 0;
+  padding-bottom: 3px;
+}
+
+h5 {
+  font-size: 0.625rem;
+  margin: 1.5em 0 0.5em 0;
+  color: var(--body-quiet-color);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+ul > li {
+  list-style-type: square;
+  padding: 1px 0;
+}
+
+li ul {
+  margin-bottom: 0;
+}
+
+li,
+dt,
+dd {
+  font-size: 0.8125rem;
+  line-height: 1.25rem;
+}
+
+dt {
+  font-weight: bold;
+  margin-top: 4px;
+}
+
+dd {
+  margin-left: 0;
+}
+
+form {
+  margin: 0;
+  padding: 0;
+}
+
+fieldset {
+  width: 100%;
+  margin: 0;
+  min-width: 0;
+  padding: 0;
+  border: none;
+  border-top: 1px solid var(--hairline-color);
+}
+
+blockquote {
+  font-size: 0.6875rem;
+  color: #777;
+  margin-left: 2px;
+  padding-left: 10px;
+  border-left: 5px solid #ddd;
+}
+
+code,
+pre {
+  font-family: var(--font-family-monospace);
+  color: var(--body-quiet-color);
+  font-size: 0.75rem;
+  overflow-x: auto;
+}
+
+pre.literal-block {
+  margin: 10px;
+  background: var(--darkened-bg);
+  padding: 6px 8px;
+}
+
+code strong {
+  color: #930;
+}
+
+hr {
+  clear: both;
+  color: var(--hairline-color);
+  background-color: var(--hairline-color);
+  height: 1px;
+  border: none;
+  margin: 0;
+  padding: 0;
+  line-height: 1px;
+}
+
+/* ================================================================
+   TEXT STYLES & MODIFIERS
+================================================================ */
+.small {
+  font-size: 0.6875rem;
+}
+.mini {
+  font-size: 0.625rem;
+}
+
+.help,
+p.help,
+form p.help,
+div.help,
+form div.help,
+div.help li {
+  font-size: 0.6875rem;
+  color: var(--body-quiet-color);
+}
+
+div.help ul {
+  margin-bottom: 0;
+}
+.help-tooltip {
+  cursor: help;
+}
+
+p img,
+h1 img,
+h2 img,
+h3 img,
+h4 img,
+td img {
+  vertical-align: middle;
+}
+
+.quiet,
+a.quiet:link,
+a.quiet:visited {
+  color: var(--body-quiet-color);
+  font-weight: normal;
+}
+
+.clear {
+  clear: both;
+}
+.nowrap {
+  white-space: nowrap;
+}
+.hidden {
+  display: none !important;
+}
+
+/* ================================================================
+   TABLES
+================================================================ */
+table {
+  border-collapse: collapse;
+  border-color: var(--border-color);
+}
+
+td,
+th {
+  font-size: 0.8125rem;
+  line-height: 1rem;
+  border-bottom: 1px solid var(--hairline-color);
+  vertical-align: top;
+  padding: 8px;
+}
+
+th {
+  font-weight: 600;
+  text-align: left;
+}
+
+thead th,
+tfoot td {
+  color: var(--body-quiet-color);
+  padding: 5px 10px;
+  font-size: 0.6875rem;
+  background: var(--body-bg);
+  border: none;
+  border-top: 1px solid var(--hairline-color);
+  border-bottom: 1px solid var(--hairline-color);
+}
+
+tfoot td {
+  border-bottom: none;
+  border-top: 1px solid var(--hairline-color);
+}
+
+thead th.required {
+  color: var(--body-loud-color);
+}
+
+tr.alt {
+  background: var(--darkened-bg);
+}
+
+tr:nth-child(odd),
+.row-form-errors {
+  background: var(--body-bg);
+}
+
+tr:nth-child(even),
+tr:nth-child(even) .errorlist,
+tr:nth-child(odd) + .row-form-errors,
+tr:nth-child(odd) + .row-form-errors .errorlist {
+  background: var(--darkened-bg);
+}
+
+/* SORTABLE TABLES */
+thead th {
+  padding: 5px 10px;
+  line-height: normal;
+  text-transform: uppercase;
+  background: var(--darkened-bg);
+}
+
+thead th a:link,
+thead th a:visited {
+  color: var(--body-quiet-color);
+}
+
+thead th.sorted {
+  background: var(--selected-bg);
+}
+
+thead th.sorted .text {
+  padding-right: 42px;
+}
+
+table thead th .text span {
+  padding: 8px 10px;
+  display: block;
+}
+
+table thead th .text a {
+  display: block;
+  cursor: pointer;
+  padding: 8px 10px;
+}
+
+table thead th .text a:focus,
+table thead th .text a:hover {
+  background: var(--selected-bg);
+}
+
+thead th.sorted a.sortremove {
+  visibility: hidden;
+}
+table thead th.sorted:hover a.sortremove {
+  visibility: visible;
+}
+
+table thead th.sorted .sortoptions {
+  display: block;
+  padding: 9px 5px 0 5px;
+  float: right;
+  text-align: right;
+}
+
+table thead th.sorted .sortpriority {
+  font-size: 0.8em;
+  min-width: 12px;
+  text-align: center;
+  vertical-align: 3px;
+  margin-left: 2px;
+  margin-right: 2px;
+}
+
+table thead th.sorted .sortoptions a {
+  position: relative;
+  width: 14px;
+  height: 14px;
+  display: inline-block;
+  background: url(../img/sorting-icons.svg) 0 0 no-repeat;
+  background-size: 14px auto;
+}
+
+table thead th.sorted .sortoptions a.sortremove {
+  background-position: 0 0;
+}
+
+table thead th.sorted .sortoptions a.sortremove::after {
+  content: "\\";
+  position: absolute;
+  top: -6px;
+  left: 3px;
+  font-weight: 200;
+  font-size: 1.125rem;
+  color: var(--body-quiet-color);
+}
+
+table thead th.sorted .sortoptions a.sortremove:focus::after,
+table thead th.sorted .sortoptions a.sortremove:hover::after {
+  color: var(--link-fg);
+}
+
+table thead th.sorted .sortoptions a.sortremove:focus,
+table thead th.sorted .sortoptions a.sortremove:hover {
+  background-position: 0 -14px;
+}
+
+table thead th.sorted .sortoptions a.ascending {
+  background-position: 0 -28px;
+}
+table thead th.sorted .sortoptions a.ascending:focus,
+table thead th.sorted .sortoptions a.ascending:hover {
+  background-position: 0 -42px;
+}
+
+table thead th.sorted .sortoptions a.descending {
+  top: 1px;
+  background-position: 0 -56px;
+}
+table thead th.sorted .sortoptions a.descending:focus,
+table thead th.sorted .sortoptions a.descending:hover {
+  background-position: 0 -70px;
+}
+
+/* ================================================================
+   FORM DEFAULTS
+================================================================ */
+input,
+textarea,
+select,
+.form-row p,
+form .button {
+  margin: 2px 0;
+  padding: 2px 3px;
+  vertical-align: middle;
+  font-family: var(--font-family-primary);
+  font-weight: normal;
+  font-size: 0.8125rem;
+}
+
+.form-row div.help {
+  padding: 2px 3px;
+}
+textarea {
+  vertical-align: top;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="url"],
+input[type="number"],
+input[type="tel"],
+textarea,
+select,
+.vTextField {
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  padding: 5px 6px;
+  margin-top: 0;
+  color: var(--body-fg);
+  background-color: var(--body-bg);
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus,
+input[type="email"]:focus,
+input[type="url"]:focus,
+input[type="number"]:focus,
+input[type="tel"]:focus,
+textarea:focus,
+select:focus,
+.vTextField:focus {
+  border-color: var(--body-quiet-color);
+}
+
+select {
+  height: 1.875rem;
+}
+select[multiple] {
+  height: auto;
+  min-height: 150px;
+}
+
+/* FORM BUTTONS */
+.button,
+input[type="submit"],
+input[type="button"],
+.submit-row input,
+a.button {
+  background: var(--button-bg);
+  padding: 10px 15px;
+  border: none;
+  border-radius: 4px;
+  color: var(--button-fg);
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+a.button {
+  padding: 4px 5px;
+}
+
+.button:active,
+input[type="submit"]:active,
+input[type="button"]:active,
+.button:focus,
+input[type="submit"]:focus,
+input[type="button"]:focus,
+.button:hover,
+input[type="submit"]:hover,
+input[type="button"]:hover {
+  background: var(--button-hover-bg);
+}
+
+.button[disabled],
+input[type="submit"][disabled],
+input[type="button"][disabled] {
+  opacity: 0.4;
+}
+
+.button.default,
+input[type="submit"].default,
+.submit-row input.default {
+  border: none;
+  font-weight: 400;
+  background: var(--default-button-bg);
+}
+
+.button.default:active,
+input[type="submit"].default:active,
+.button.default:focus,
+input[type="submit"].default:focus,
+.button.default:hover,
+input[type="submit"].default:hover {
+  background: var(--default-button-hover-bg);
+}
+
+.button[disabled].default,
+input[type="submit"][disabled].default,
+input[type="button"][disabled].default {
+  opacity: 0.4;
+}
+
+/* ================================================================
+   MODULES
+================================================================ */
+.module {
+  border: none;
+  margin-bottom: 30px;
+  background: var(--body-bg);
+}
+
+.module p,
+.module ul,
+.module h3,
+.module h4,
+.module dl,
+.module pre {
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+.module blockquote {
+  margin-left: 12px;
+}
+.module ul,
+.module ol {
+  margin-left: 1.5em;
+}
+.module h3 {
+  margin-top: 0.6em;
+}
+
+.module h2,
+.module caption,
+.inline-group h2 {
+  margin: 0;
+  padding: 8px;
+  font-weight: 400;
+  font-size: 0.8125rem;
+  text-align: left;
+  background: var(--primary);
+  color: var(--header-link-color);
+}
+
+.module caption,
+.inline-group h2 {
+  font-size: 0.75rem;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.module table {
+  border-collapse: collapse;
+}
+
+/* ================================================================
+   MESSAGES & ERRORS
+================================================================ */
+ul.messagelist {
+  padding: 0;
+  margin: 0;
+}
+
+ul.messagelist li {
+  display: block;
+  font-weight: 400;
+  font-size: 0.8125rem;
+  padding: 10px 10px 10px 65px;
+  margin: 0 0 10px 0;
+  background: var(--message-success-bg) url(../img/icon-yes.svg) 40px 12px
+    no-repeat;
+  background-size: 16px auto;
+  color: var(--body-fg);
+  word-break: break-word;
+}
+
+ul.messagelist li.warning {
+  background: var(--message-warning-bg) url(../img/icon-alert.svg) 40px 14px
+    no-repeat;
+  background-size: 14px auto;
+}
+
+ul.messagelist li.error {
+  background: var(--message-error-bg) url(../img/icon-no.svg) 40px 12px
+    no-repeat;
+  background-size: 16px auto;
+}
+
+.errornote {
+  font-size: 0.875rem;
+  font-weight: 700;
+  display: block;
+  padding: 10px 12px;
+  margin: 0 0 10px 0;
+  color: var(--error-fg);
+  border: 1px solid var(--error-fg);
+  border-radius: 4px;
+  background-color: var(--body-bg);
+  background-position: 5px 12px;
+  overflow-wrap: break-word;
+}
+
+ul.errorlist {
+  margin: 0 0 4px;
+  padding: 0;
+  color: var(--error-fg);
+  background: var(--body-bg);
+}
+
+ul.errorlist li {
+  font-size: 0.8125rem;
+  display: block;
+  margin-bottom: 4px;
+  overflow-wrap: break-word;
+}
+
+ul.errorlist li:first-child {
+  margin-top: 0;
+}
+ul.errorlist li a {
+  color: inherit;
+  text-decoration: underline;
+}
+
+td ul.errorlist {
+  margin: 0;
+  padding: 0;
+}
+td ul.errorlist li {
+  margin: 0;
+}
+
+.form-row.errors {
+  margin: 0;
+  border: none;
+  border-bottom: 1px solid var(--hairline-color);
+  background: none;
+}
+
+.form-row.errors ul.errorlist li {
+  padding-left: 0;
+}
+
+.errors input,
+.errors select,
+.errors textarea,
+td ul.errorlist + input,
+td ul.errorlist + select,
+td ul.errorlist + textarea {
+  border: 1px solid var(--error-fg);
+}
+
+.description {
+  font-size: 0.75rem;
+  padding: 5px 0 0 12px;
+}
+
+/* ================================================================
+   BREADCRUMBS
+================================================================ */
+div.breadcrumbs {
+  background: var(--breadcrumbs-bg);
+  padding: 10px 40px;
+  border: none;
+  color: var(--breadcrumbs-fg);
+  text-align: left;
+}
+
+div.breadcrumbs a {
+  color: var(--breadcrumbs-link-fg);
+}
+div.breadcrumbs a:focus,
+div.breadcrumbs a:hover {
+  color: var(--breadcrumbs-fg);
+}
+
+/* ================================================================
+   ACTION ICONS
+================================================================ */
+.viewlink,
+.inlineviewlink {
+  padding-left: 16px;
+  background: url(../img/icon-viewlink.svg) 0 1px no-repeat;
+}
+
+.addlink {
+  padding-left: 16px;
+  background: url(../img/icon-addlink.svg) 0 1px no-repeat;
+}
+
+.changelink,
+.inlinechangelink {
+  padding-left: 16px;
+  background: url(../img/icon-changelink.svg) 0 1px no-repeat;
+}
+
+.deletelink {
+  padding-left: 16px;
+  background: url(../img/icon-deletelink.svg) 0 1px no-repeat;
+}
+
+a.deletelink:link,
+a.deletelink:visited {
+  color: #cc3434;
+}
+
+a.deletelink:focus,
+a.deletelink:hover {
+  color: #993333;
+  text-decoration: none;
+}
+
+/* ================================================================
+   OBJECT TOOLS
+================================================================ */
+.object-tools {
+  font-size: 0.625rem;
+  font-weight: bold;
+  padding-left: 0;
+  float: right;
+  position: relative;
+  margin-top: -48px;
+}
+
+.object-tools li {
+  display: block;
+  float: left;
+  margin-left: 5px;
+  height: 1rem;
+}
+
+.object-tools a {
+  border-radius: 15px;
+}
+
+.object-tools a:link,
+.object-tools a:visited {
+  display: block;
+  float: left;
+  padding: 3px 12px;
+  background: var(--object-tools-bg);
+  color: var(--object-tools-fg);
+  font-weight: 400;
+  font-size: 0.6875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.object-tools a:focus,
+.object-tools a:hover {
+  background-color: var(--object-tools-hover-bg);
+}
+
+.object-tools a:focus {
+  text-decoration: none;
+}
+
+.object-tools a.viewsitelink,
+.object-tools a.addlink {
+  background-repeat: no-repeat;
+  background-position: right 7px center;
+  padding-right: 26px;
+}
+
+.object-tools a.viewsitelink {
+  background-image: url(../img/tooltag-arrowright.svg);
+}
+.object-tools a.addlink {
+  background-image: url(../img/tooltag-add.svg);
+}
+
+/* ================================================================
+   OBJECT HISTORY
+================================================================ */
+#change-history table {
+  width: 100%;
+}
+#change-history table tbody th {
+  width: 16em;
+}
+
+#change-history .paginator {
+  color: var(--body-quiet-color);
+  border-bottom: 1px solid var(--hairline-color);
+  background: var(--body-bg);
+  overflow: hidden;
+}
+
+/* ================================================================
+   PAGE STRUCTURE
+================================================================ */
+#container {
+  position: relative;
+  width: 100%;
+  min-width: 980px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+#container > div {
+  flex-shrink: 0;
+}
+#container > .main {
+  display: flex;
+  flex: 1 0 auto;
+}
+.main > .content {
+  flex: 1 0;
+  max-width: 100%;
+}
+
+.skip-to-content-link {
+  position: absolute;
+  top: -999px;
+  margin: 5px;
+  padding: 5px;
+  background: var(--body-bg);
+  z-index: 1;
+}
+
+.skip-to-content-link:focus {
+  left: 0;
+  top: 0;
+}
+
+#content {
+  padding: 20px 40px;
+}
+.dashboard #content {
+  width: 600px;
+}
+
+#content-main {
+  float: left;
+  width: 100%;
+}
+
+#content-related {
+  float: right;
+  width: 260px;
+  position: relative;
+  margin-right: -300px;
+}
+
+#footer {
+  clear: both;
+  padding: 10px;
+}
+
+/* COLUMN TYPES */
+.colMS {
+  margin-right: 300px;
+}
+.colSM {
+  margin-left: 300px;
+}
+.colSM #content-related {
+  float: left;
+  margin-right: 0;
+  margin-left: -300px;
+}
+.colSM #content-main {
+  float: right;
+}
+.popup .colM {
+  width: auto;
+}
+
+/* ================================================================
+   HEADER
+================================================================ */
+#header {
+  width: auto;
+  height: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 40px;
+  background: var(--header-bg);
+  color: var(--header-color);
+  overflow: hidden;
+}
+
+#header a:link,
+#header a:visited,
+#logout-form button {
+  color: var(--header-link-color);
+}
+
+#header a:focus,
+#header a:hover {
+  text-decoration: underline;
+}
+
+#branding {
+  display: flex;
+}
+
+#branding h1 {
+  padding: 0;
+  margin: 0;
+  margin-inline-end: 20px;
+  font-weight: 300;
+  font-size: 1.5rem;
+  color: var(--header-branding-color);
+}
+
+#branding h1 a:link,
+#branding h1 a:visited {
+  color: var(--accent);
+}
+
+#branding h2 {
+  padding: 0 10px;
+  font-size: 0.875rem;
+  margin: -8px 0 8px 0;
+  font-weight: normal;
+  color: var(--header-color);
+}
+
+#branding a:hover {
+  text-decoration: none;
+}
+
+#logout-form {
+  display: inline;
+}
+
+#logout-form button {
+  background: none;
+  border: 0;
+  cursor: pointer;
+  font-family: var(--font-family-primary);
+}
+
+#user-tools {
+  float: right;
+  margin: 0 0 0 20px;
+  text-align: right;
+}
+
+#user-tools,
+#logout-form button {
+  padding: 0;
+  font-weight: 300;
+  font-size: 0.6875rem;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+#user-tools a,
+#logout-form button {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+#user-tools a:focus,
+#user-tools a:hover,
+#logout-form button:active,
+#logout-form button:hover {
+  text-decoration: none;
+  border-bottom: 0;
+}
+
+#logout-form button:active,
+#logout-form button:hover {
+  margin-bottom: 1px;
+}
+
+/* ================================================================
+   SIDEBAR
+================================================================ */
+#content-related {
+  background: var(--darkened-bg);
+}
+#content-related .module {
+  background: none;
+}
+
+#content-related h3 {
+  color: var(--body-quiet-color);
+  padding: 0 16px;
+  margin: 0 0 16px;
+}
+
+#content-related h4 {
+  font-size: 0.8125rem;
+}
+#content-related p {
+  padding-left: 16px;
+  padding-right: 16px;
+}
+#content-related .actionlist {
+  padding: 0;
+  margin: 16px;
+}
+
+#content-related .actionlist li {
+  line-height: 1.2;
+  margin-bottom: 10px;
+  padding-left: 18px;
+}
+
+#content-related .module h2 {
+  background: none;
+  padding: 16px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--hairline-color);
+  font-size: 1.125rem;
+  color: var(--body-fg);
+}
+
+.delete-confirmation form input[type="submit"] {
+  background: var(--delete-button-bg);
+  border-radius: 4px;
+  padding: 10px 15px;
+  color: var(--button-fg);
+}
+
+.delete-confirmation form input[type="submit"]:active,
+.delete-confirmation form input[type="submit"]:focus,
+.delete-confirmation form input[type="submit"]:hover {
+  background: var(--delete-button-hover-bg);
+}
+
+.delete-confirmation form .cancel-link {
+  display: inline-block;
+  vertical-align: middle;
+  height: 0.9375rem;
+  line-height: 0.9375rem;
+  border-radius: 4px;
+  padding: 10px 15px;
+  color: var(--button-fg);
+  background: var(--close-button-bg);
+  margin: 0 0 0 10px;
+}
+
+.delete-confirmation form .cancel-link:active,
+.delete-confirmation form .cancel-link:focus,
+.delete-confirmation form .cancel-link:hover {
+  background: var(--close-button-hover-bg);
+}
+
+/* ================================================================
+   POPUP
+================================================================ */
+.popup #content {
+  padding: 20px;
+}
+.popup #container {
+  min-width: 0;
+}
+.popup #header {
+  padding: 10px 20px;
+}
+
+/* ================================================================
+   PAGINATOR
+================================================================ */
+.paginator {
+  font-size: 0.8125rem;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  line-height: 22px;
+  margin: 0;
+  border-top: 1px solid var(--hairline-color);
+  width: 100%;
+}
+
+.paginator a:link,
+.paginator a:visited {
+  padding: 2px 6px;
+  background: var(--button-bg);
+  text-decoration: none;
+  color: var(--button-fg);
+}
+
+.paginator a.showall {
+  border: none;
+  background: none;
+  color: var(--link-fg);
+}
+
+.paginator a.showall:focus,
+.paginator a.showall:hover {
+  background: none;
+  color: var(--link-hover-color);
+}
+
+.paginator .end {
+  margin-right: 6px;
+}
+
+.paginator .this-page {
+  padding: 2px 6px;
+  font-weight: bold;
+  font-size: 0.8125rem;
+  vertical-align: top;
+}
+
+.paginator a:focus,
+.paginator a:hover {
+  color: white;
+  background: var(--link-hover-color);
+}
+
+.base-svgs {
+  display: none;
+}
+
+/* ================================================================
+   NOSCRIPT
+================================================================ */
+html.no-js body {
+  display: none;
+}
+
+.noscript-message {
+  position: fixed;
+  inset: 0;
+  background: #ffe0e0;
+  color: #333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 30px;
+  box-sizing: border-box;
+  z-index: 9999;
+}
+
+.noscript-message h2 {
+  margin-top: 0;
+}
+.noscript-help {
+  direction: ltr;
+}
+
+/* ================================================================
+   Modal / Toast
+================================================================ */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 0.3s ease,
+    visibility 0.3s ease;
+}
+
+.modal-overlay.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.modal {
+  background: #1e1e1e;
+  border-radius: 16px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+  width: 90%;
+  max-width: 500px;
+  transform: translateY(50px);
+  transition: transform 0.4s ease;
+  overflow: hidden;
+}
+
+.modal-overlay.active .modal {
+  transform: translateY(0);
+}
+
+.modal-header {
+  padding: 10px;
+  background: #2a2a2a;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #333;
+}
+
+.modal-title {
+  font-size: 1rem;
+  color: #bb86fc;
+}
+
+.modal-close {
+  background: none;
+  border: none;
+  color: #ff7597;
+  font-size: 2rem;
+  cursor: pointer;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition:
+    background 0.3s,
+    transform 0.3s;
+}
+
+.modal-close:hover {
+  background: rgba(255, 117, 151, 0.1);
+  transform: rotate(90deg);
+}
+
+.modal-body {
+  padding: 30px 20px;
+  font-size: 0.8125rem;
+  line-height: 1.8;
+  color: #e0e0e0;
+}
+
+.modal-footer {
+  padding: 10px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+  background: #2a2a2a;
+  border-top: 1px solid #333;
+}
+
+.modal-btn {
+  padding: 10px 25px;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.8125rem;
+  cursor: pointer;
+  transition: filter 0.3s;
+}
+
+.modal-btn-ok {
+  background: linear-gradient(135deg, #03dac6, #018786);
+  color: white;
+}
+.modal-btn-cancel {
+  background: linear-gradient(135deg, #ff7597, #ff0266);
+  color: white;
+}
+
+.toast-container {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  z-index: 2000;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  cursor: pointer;
+}
+
+.toast {
+  background: #2a2a2a;
+  color: #e0e0e0;
+  border-radius: 10px;
+  padding: 20px 25px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  transform: translateX(100%);
+  opacity: 0;
+  transition:
+    transform 0.4s ease,
+    opacity 0.4s ease;
+  max-width: 400px;
+}
+
+.toast.show {
+  transform: translateX(0);
+  opacity: 1;
+}
+
+.toast-success {
+  border-right: 5px solid #03dac6;
+}
+.toast-error {
+  border-right: 5px solid #ff7597;
+}
+.toast-info {
+  border-right: 5px solid #64b5f6;
+}
+
+.toast-icon {
+  font-size: 1.5rem;
+}
+.toast-success .toast-icon {
+  color: #03dac6;
+}
+.toast-error .toast-icon {
+  color: #ff7597;
+}
+.toast-info .toast-icon {
+  color: #64b5f6;
+}
+
+.toast-content {
+  flex: 1;
+  text-align: right;
+}
+.toast-title {
+  font-weight: bold;
+  margin-bottom: 5px;
+  font-size: 1rem;
+}
+.toast-message {
+  font-size: 0.8125rem;
+  color: #b0b0b0;
+}
+
+.toast-close {
+  background: none;
+  border: none;
+  color: #888;
+  cursor: pointer;
+  font-size: 1.4rem;
+  transition: color 0.3s;
+}
+
+.toast-close:hover {
+  color: #fff;
+}
+
+@media (max-width: 600px) {
+  h1 {
+    font-size: 2rem;
+  }
+  .actions {
+    flex-direction: column;
+    width: 100%;
+  }
+  .btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* ================================================================
+   Collapsible modules / inlines
+================================================================ */
+caption {
+  user-select: none;
+}
+
+#nav-sidebar > .module > table > caption {
+  cursor: pointer;
+}
+
+#nav-sidebar > .module > table > tbody {
+  user-select: none;
+  display: none;
+}
+
+#nav-sidebar > .module > table > tbody.collapse {
+  display: table-row-group;
+}
+
+#content-main > .module > table {
+  width: 100%;
+}
+#content-main > .module > table > caption {
+  cursor: pointer;
+}
+#content-main > .module > table > tbody {
+  display: none;
+}
+#content-main > .module > table > tbody.collapse {
+  display: table-row-group;
+}
+
+.module {
+  margin: -1px;
+}
+
+#change-history > table > tbody {
+  display: table-row-group !important;
+}
+
+.module > h2 {
+  cursor: pointer;
+  user-select: none;
+}
+
+.module.admin-all-columns > .form-row {
+  display: block !important;
+}
+.module > .form-row.collapse {
+  display: none !important;
+}
+
+div#content.colMS div#content-main div.module,
+.admin-all-columns,
+fieldset.module.aligned,
+div#container div#main.main.shifted nav#nav-sidebar.sticky div.module,
+.change-form
+  div#container
+  div#main.main.shifted
+  nav#nav-sidebar.sticky
+  div.module.current-app,
+.change-form
+  div#container
+  div#main.main.shifted
+  nav#nav-sidebar.sticky
+  div.module,
+.change-list
+  div#container
+  div#main.main.shifted
+  nav#nav-sidebar.sticky
+  div.module {
+  border: 3px solid var(--border-color);
+  border-bottom: 0;
+}
+
+nav#nav-sidebar.sticky {
+  overflow-x: hidden;
+}
+
+span.arrow:nth-child(1) {
+  display: none;
+}
+
+#changelist {
+  width: 100%;
+}
+
+.inline-related > fieldset > table {
+  display: inline-table !important;
+}
+.inline-related > fieldset > table > tr {
+  width: 100%;
+}
+.inline-related > fieldset > table.collapse {
+  display: none !important;
+}
+
+.table {
+  display: inline-table !important;
+}
+.table.collapse {
+  display: none !important;
+}
+
+/* ================================================================
+   Admin multi-column form layout
+================================================================ */
+.admin-one-column {
+  display: grid;
+  grid-template-columns: 1fr;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.admin-two-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.admin-three-columns {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.admin-four-columns {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.admin-all-columns h2 {
+  grid-column: 1 / -1;
+}
+.field-ManyToManyField {
+  grid-column: 1 / -1;
+}
+
+/* ================================================================
+   Custom button
+================================================================ */
+.nima_btn {
+  cursor: pointer;
+  background-color: #205067;
+  border-radius: 5px;
+  border: none;
+  margin: 10px;
+  font-family: "Vazir";
+  color: white;
+  padding: 5px 10px;
+  transition:
+    background-color 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+  gap: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.nima_btn:hover {
+  background-color: #3f7994;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+.nima_btn:active {
+  transform: translateY(0);
+}
+
+/* ================================================================
+   Submit row (sticky bottom bar)
+================================================================ */
+.submit-row {
+  position: sticky;
+  bottom: 0;
+}
+
+#submit-row-btn {
+  font-family: var(--font-family-primary);
+  background-color: var(--button-bg);
+  padding: 5px 15px;
+  border: none;
+  border-radius: 4px;
+  color: var(--button-fg);
+  cursor: pointer;
+  font-weight: normal;
+  font-size: 0.8125rem;
+  vertical-align: middle;
+}
+
+#submit-row-btn:hover {
+  background-color: var(--button-hover-bg);
+}
+
+/* ================================================================
+   CRUD button visibility
+================================================================ */
+div.tabular a.related-widget-wrapper-link,
+.related-widget-wrapper-link.view-related,
+.related-widget-wrapper-link.delete-related,
+.related-widget-wrapper-link.add-related,
+.related-widget-wrapper-link.change-related {
+  display: none;
+}
+
+.field-ManyToManyField .related-widget-wrapper img,
+.field-ManyToManyField .related-widget-wrapper a {
+  display: inline-block;
+}
+
+/* ================================================================
+   Custom inline with combobox filter
+================================================================ */
+.table_inline {
+  width: 100%;
+  margin: 0 auto 15px;
+}
+.td_inline_1 {
+  width: 33%;
+}
+
+.h2_inline {
+  margin: 0;
+  padding: 8px;
+  font-weight: 400;
+  background-color: var(--primary);
+  color: rgb(247, 247, 247);
+  cursor: pointer;
+  font-family: Vazir;
+  font-size: 13px;
+  grid-column: 1 / -1;
+  text-align: right;
+  user-select: none;
+}
+
+#AppSample_SampleMainEntity_InlineFormsetTemplate {
+  width: 100%;
+}
+.tabular {
+  width: 100%;
+}
+
+div.js-inline-admin-formset.inline-group
+  div.tabular.inline-related.last-related
+  fieldset.module
+  table {
+  width: 100%;
+}
+
+/* ================================================================
+   Combobox font override
+================================================================ */
+select,
+option,
+select option {
+  font-family: Vazir !important;
+}
+
+/* ================================================================
+   set-today-date helper button
+================================================================ */
+.set-today-date {
+  cursor: pointer;
+  color: rgb(129, 212, 250);
+  color-scheme: dark;
+  font-family: Vazir;
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 20px;
+  overflow-wrap: break-word;
+  text-decoration: none;
+  white-space: nowrap;
+  transition:
+    color 0.15s ease,
+    background 0.15s ease;
+}
+
+/* ================================================================
+   jDate datepicker
+================================================================ */
+.ui-state-active {
+  background: rgb(235, 140, 140) !important;
+  color: rgb(38, 0, 255) !important;
+  font-size: 13px !important;
+  font-weight: bolder !important;
+}
+
+.ui-datepicker-month {
+  font-size: 13px !important;
+}
+
+/* ================================================================
+   File input styling
+================================================================ */
+input[type="file"]::-webkit-file-upload-button {
+  visibility: hidden;
+}
+
+input[type="file"]::before {
+  content: "انتخاب";
+  display: inline-block;
+  cursor: pointer;
+  background-color: rgb(32, 80, 103);
+  border-radius: 5px;
+  border: none;
+  font-family: "Vazir";
+  color: rgb(255, 255, 255);
+  margin: 5px;
+  padding: 5px;
+  transition:
+    background-color 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+  gap: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+input[type="file"]:hover::before {
+  background-color: #3f7994;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+input[type="file"]:active::before {
+  transform: translateY(0);
+}
+
+/* ================================================================
+   Stimulsoft reports viewer
+================================================================ */
+div.stiJsViewerToolBar:nth-child(2) td,
+td.stiJsViewerClearAllStyles {
+  background-color: white !important;
+}
+
+.stiJsViewerToolBarSeparator {
+  display: none !important;
+}
+
+.stiJsViewerPage {
+  border: 0 !important;
+  outline: 0 !important;
+  padding: 0 !important;
+  font-family: Vazir !important;
+}
+
+/* ================================================================
+   Row hover / focus highlight
+================================================================ */
+.module table tbody tr:hover,
+.module table tbody tr:focus {
+  background-color: var(--selected-row);
+}
+
+td.original > p {
+  display: none;
+}
+
+/* ================================================================
+   DJANGO 6.1 — CHANGELIST LAYOUT OVERRIDES
+================================================================ */
+.titles-and-tools {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  width: 100%;
+  min-width: 0;
+}
+
+.titles {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.titles-and-tools .object-tools {
+  float: none;
+  position: static;
+  margin: 0 0 15px;
+  padding: 0;
+  flex: 0 0 auto;
+}
+
+.titles-and-tools .object-tools li {
+  display: block;
+  float: none;
+  height: auto;
+  margin-left: 0;
+}
+
+.titles-and-tools .object-tools li + li {
+  margin-left: 15px;
+}
+
+.titles-and-tools .object-tools a,
+.titles-and-tools .object-tools a:link,
+.titles-and-tools .object-tools a:visited {
+  display: block;
+  float: none;
+}
+
+#changelist {
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+#changelist .changelist-form-container {
+  display: block !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  box-sizing: border-box;
+}
+
+#changelist .changelist-form-container > #toolbar,
+#changelist .changelist-form-container > form#changelist-form,
+#changelist .changelist-form-container > .toplinks,
+#changelist .changelist-form-container > .paginator,
+#changelist .changelist-form-container > .xfull {
+  display: block;
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0 !important;
+  float: none !important;
+  clear: both;
+  box-sizing: border-box;
+}
+
+#changelist .changelist-form-container > #toolbar {
+  flex: none !important;
+  margin: 0 0 10px !important;
+}
+
+#changelist .changelist-form-container > form#changelist-form {
+  margin: 0 !important;
+}
+
+#changelist-search {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+#changelist-search > div {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  width: 100%;
+  max-width: none;
+  box-sizing: border-box;
+}
+
+#toolbar form {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+}
+
+#toolbar form #searchbar {
+  flex: 1 1 auto;
+  width: auto;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+#toolbar form input[type="submit"] {
+  flex: 0 0 auto;
+}
+
+#changelist-form .results,
+#changelist-form .results table,
+#changelist-form .actions,
+#changelist-form .paginator {
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+#changelist-form .results {
+  overflow-x: auto;
+}
+#changelist-form .actions {
+  display: block;
+}
+
+#changelist {
+  display: block !important;
+}
+
+#changelist:has(> #changelist-filter) {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) 240px;
+  column-gap: 30px;
+  align-items: start;
+}
+
+#changelist:has(> #changelist-filter) > .changelist-form-container {
+  grid-column: 1;
+  grid-row: 1;
+  min-width: 0;
+  width: 100% !important;
+}
+
+#changelist:has(> #changelist-filter) > #changelist-filter {
+  grid-column: 2;
+  grid-row: 1;
+  width: 240px !important;
+  max-width: 240px !important;
+  min-width: 0;
+  margin: 0 !important;
+  box-sizing: border-box;
+}
+
+#changelist .changelist-form-container:has(> #changelist-filter) {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) 240px;
+  column-gap: 30px;
+  align-items: start;
+}
+
+#changelist .changelist-form-container:has(> #changelist-filter) > #toolbar,
+#changelist
+  .changelist-form-container:has(> #changelist-filter)
+  > form#changelist-form,
+#changelist .changelist-form-container:has(> #changelist-filter) > .toplinks,
+#changelist .changelist-form-container:has(> #changelist-filter) > .xfull,
+#changelist .changelist-form-container:has(> #changelist-filter) > .paginator {
+  grid-column: 1;
+}
+
+#changelist
+  .changelist-form-container:has(> #changelist-filter)
+  > #changelist-filter {
+  grid-column: 2;
+  grid-row: 1 / span 20;
+  width: 240px !important;
+  max-width: 240px !important;
+  min-width: 0;
+  margin: 0 !important;
+}
+
+#changelist-filter {
+  flex: 0 0 240px;
+  order: 1;
+  box-sizing: border-box;
+  max-width: 240px;
+  overflow-wrap: anywhere;
+}
+
+.change-list #content-main > .object-tools {
+  float: none !important;
+  position: static !important;
+  margin: 0 0 15px !important;
+  padding: 0 !important;
+  width: 100%;
+  clear: both;
+}
+
+.change-list #changelist.module,
+.change-list #changelist .module {
+  margin: 0;
+}
+
+@media (max-width: 1024px) {
+  #changelist:has(> #changelist-filter) {
+    grid-template-columns: minmax(0, 1fr) 220px;
+    column-gap: 20px;
+  }
+  #changelist:has(> #changelist-filter) > #changelist-filter {
+    width: 220px !important;
+    max-width: 220px !important;
+  }
+  #changelist .changelist-form-container:has(> #changelist-filter) {
+    grid-template-columns: minmax(0, 1fr) 220px;
+    column-gap: 20px;
+  }
+  #changelist
+    .changelist-form-container:has(> #changelist-filter)
+    > #changelist-filter {
+    width: 220px !important;
+    max-width: 220px !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .titles-and-tools {
+    flex-wrap: wrap;
+  }
+
+  #changelist:has(> #changelist-filter) {
+    display: block !important;
+  }
+  #changelist:has(> #changelist-filter) > #changelist-filter {
+    width: 100% !important;
+    max-width: none !important;
+    margin-top: 20px !important;
+  }
+  #changelist .changelist-form-container:has(> #changelist-filter) {
+    display: block !important;
+  }
+  #changelist
+    .changelist-form-container:has(> #changelist-filter)
+    > #changelist-filter {
+    width: 100% !important;
+    max-width: none !important;
+    margin-top: 20px !important;
+  }
+
+  #changelist-search > div {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  #toolbar form #searchbar {
+    min-width: 120px;
+  }
+}
+
+@supports selector(body:has(#changelist-filter)) {
+  body.change-list:has(#changelist-filter) .titles-and-tools {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) 240px;
+    column-gap: 30px;
+    align-items: end;
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+
+  body.change-list:has(#changelist-filter) .titles-and-tools > .titles {
+    grid-column: 1 / -1;
+    grid-row: 1;
+    min-width: 0;
+  }
+
+  body.change-list:has(#changelist-filter) .titles-and-tools > .object-tools {
+    grid-column: 2;
+    grid-row: 2;
+    justify-self: stretch;
+    align-self: end;
+    width: 240px !important;
+    max-width: 240px !important;
+    min-width: 0;
+    margin: 0 0 10px !important;
+    padding: 0 !important;
+    float: none !important;
+    position: static !important;
+    z-index: 5;
+    box-sizing: border-box;
+  }
+
+  body.change-list:has(#changelist-filter)
+    .titles-and-tools
+    > .object-tools
+    > li {
+    display: block;
+    float: none !important;
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    margin: 0 !important;
+    box-sizing: border-box;
+  }
+
+  body.change-list:has(#changelist-filter)
+    .titles-and-tools
+    > .object-tools
+    > li
+    + li {
+    margin-top: 5px !important;
+  }
+
+  body.change-list:has(#changelist-filter) .titles-and-tools > .object-tools a,
+  body.change-list:has(#changelist-filter)
+    .titles-and-tools
+    > .object-tools
+    a:link,
+  body.change-list:has(#changelist-filter)
+    .titles-and-tools
+    > .object-tools
+    a:visited {
+    display: block;
+    width: max-content;
+    max-width: 100%;
+    box-sizing: border-box;
+    float: none !important;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  body.change-list:has(#changelist-filter) #changelist > #changelist-filter {
+    margin-top: 0 !important;
+  }
+
+  body.change-list:has(#changelist-filter) #content > .titles-and-tools {
+    position: relative !important;
+    display: block !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    min-height: 46px !important;
+    margin: 0 0 12px !important;
+    padding: 0 !important;
+    box-sizing: border-box;
+    overflow: visible !important;
+  }
+
+  body.change-list:has(#changelist-filter)
+    #content
+    > .titles-and-tools
+    > .titles {
+    display: block;
+    min-width: 0;
+  }
+
+  body.change-list:has(#changelist-filter)
+    #content
+    > .titles-and-tools
+    > .object-tools {
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: auto !important;
+    float: none !important;
+    display: block !important;
+    width: 240px !important;
+    max-width: 240px !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    box-sizing: border-box;
+    z-index: 20;
+    text-align: left;
+  }
+
+  body.change-list:has(#changelist-filter)
+    #content
+    > .titles-and-tools
+    > .object-tools
+    > li {
+    display: block !important;
+    width: 100%;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    float: none !important;
+    box-sizing: border-box;
+    text-align: left;
+  }
+
+  body.change-list:has(#changelist-filter)
+    #content
+    > .titles-and-tools
+    > .object-tools
+    > li
+    + li {
+    margin-top: 6px !important;
+  }
+
+  body.change-list:has(#changelist-filter)
+    #content
+    > .titles-and-tools
+    > .object-tools
+    a,
+  body.change-list:has(#changelist-filter)
+    #content
+    > .titles-and-tools
+    > .object-tools
+    a:link,
+  body.change-list:has(#changelist-filter)
+    #content
+    > .titles-and-tools
+    > .object-tools
+    a:visited {
+    display: inline-block !important;
+    float: none !important;
+    width: max-content;
+    max-width: 100%;
+    box-sizing: border-box;
+    white-space: nowrap;
+    margin: 0 !important;
+  }
+
+  body.change-list:has(#changelist-filter) #content-main {
+    clear: both;
+    position: relative;
+    z-index: 1;
+  }
+
+  body.change-list:has(#changelist-filter) #changelist-filter {
+    margin-top: 0 !important;
+  }
+
+  body.change-list #changelist:has(#changelist-filter) {
+    margin-top: 50px !important;
+  }
+
+  body.change-list
+    #changelist
+    .changelist-form-container:has(> #changelist-filter) {
+    margin-top: 0 !important;
+  }
+}
+
+@media (max-width: 1024px) {
+  @supports selector(body:has(#changelist-filter)) {
+    body.change-list:has(#changelist-filter) .titles-and-tools {
+      grid-template-columns: minmax(0, 1fr) 220px;
+      column-gap: 20px;
+    }
+    body.change-list:has(#changelist-filter) .titles-and-tools > .object-tools {
+      width: 220px !important;
+      max-width: 220px !important;
+    }
+    body.change-list:has(#changelist-filter)
+      #content
+      > .titles-and-tools
+      > .object-tools {
+      width: 220px !important;
+      max-width: 220px !important;
+    }
+  }
+}
+
+body.change-list #changelist {
+  margin-top: 75px !important;
+}
+
+body.change-list #changelist-filter,
+body.change-list #changelist .changelist-form-container > #changelist-filter {
+  margin-top: 0 !important;
+}
+
+/* ============================================================
+   DATETIME WIDGET FIXES (ICONS & PICKERS)
+   ============================================================ */
+
+/* 1. Remove the unnecessary square from Django 6.1 <button> tags.
+   NEVER use the `background` shorthand here, as it deletes the icon image. */
+.datetimeshortcuts > a,
+.datetimeshortcuts > button,
+.datetimeshortcuts > a:link,
+.datetimeshortcuts > a:visited,
+.datetimeshortcuts > button:link,
+.datetimeshortcuts > button:visited {
+  background-color: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  outline: none !important;
+  padding: 0 4px !important;
+  margin: 0 !important;
+  text-decoration: none !important;
+}
+
+/* Ensure the icon image itself remains visible */
+.datetimeshortcuts span.date-icon,
+.datetimeshortcuts span.time-icon,
+.datetimeshortcuts svg {
+  display: inline-block !important;
+  vertical-align: middle !important;
+  background-color: transparent !important;
+}
+
+/* 2 & 3. Fix Datepicker/Timepicker positioning */
+/* Remove position: relative from #content to stop trapping pickers in the top-left */
+#content,
+body.change-form #content {
+  position: static !important;
+}
+
+/* Ensure parent containers do not clip the popups */
+#content,
+#content-main,
+.form-row,
+.datetime,
+fieldset,
+.module {
+  overflow: visible !important;
+}
+
+/* Ensure the pickers float above all other elements */
+.ui-datepicker,
+.ui-timepicker-div,
+.ui-timepicker {
+  z-index: 99999 !important;
+}
+
+/* 4. History Button - Keep it in the top left without breaking the pickers */
+body.change-form #content > .object-tools,
+body.change-form .titles-and-tools > .object-tools {
+  float: left !important;
+  position: static !important;
+  top: auto !important;
+  left: auto !important;
+  right: auto !important;
+  bottom: auto !important;
+  margin-top: -48px !important; /* Pulls the button up to the top left */
+  margin-left: 0 !important;
+  margin-right: 15px !important;
+  margin-bottom: 15px !important;
+  padding: 0 !important;
+  width: auto !important;
+  max-width: none !important;
+  transform: none !important;
+  z-index: 10 !important;
+  text-align: left !important;
+}
+
+body.change-form .object-tools li {
+  display: block !important;
+  float: none !important;
+  width: auto !important;
+  height: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+body.change-form .object-tools a.historylink,
+body.change-form a.historylink {
+  position: static !important;
+  display: inline-block !important;
+  float: none !important;
+  top: auto !important;
+  left: auto !important;
+  right: auto !important;
+  bottom: auto !important;
+  transform: none !important;
+  margin: 0 !important;
+  white-space: nowrap !important;
+}
+
+/* ================================================================
+   Luminous — Django 6.1 filter_horizontal customization
+================================================================ */
+.field-ManyToManyField .selector {
+  width: 100%;
+  max-width: none;
+  box-sizing: border-box;
+  direction: rtl;
+}
+
+.field-ManyToManyField .selector-available,
+.field-ManyToManyField .selector-chosen {
+  min-width: 0;
+}
+
+.field-ManyToManyField .selector select {
+  width: 100%;
+  box-sizing: border-box;
+  font-family: Vazir, sans-serif;
+}
+
+.field-ManyToManyField .selector .selector-filter {
+  direction: rtl;
+  text-align: right;
+}
+
+.field-ManyToManyField .selector .selector-filter input,
+.field-ManyToManyField .selector .selector-chooseall,
+.field-ManyToManyField .selector .selector-clearall,
+.field-ManyToManyField .selector .helptext,
+.field-ManyToManyField .selector .selector-chosen-title label,
+.field-ManyToManyField .selector .selector-available-title label {
+  font-family: Vazir, sans-serif;
+}
+
+.field-ManyToManyField .selector .selector-chooser {
+  direction: ltr;
+}
+
+/* ================================================================
+   Accessibility — respect reduced-motion preference
+================================================================ */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ================================================================ */
+#changelist-search input#searchbar {
+  margin: 5px 10px;
+}
+/* ================================================================ */
+
+/* ─── Branding block (system title + centered company title) ─── */
+
+#header #branding.luminous-branding {
+  display: flex;
+  flex-direction: column;
+  /*align-items: center;
+  text-align: center;*/
+  gap: 4px;
+  flex: 0 1 auto;
+  min-width: 0;
+
+  align-items: flex-start;
+  text-align: start;
+}
+
+#header #branding.luminous-branding #site-name {
+  margin: 0;
+  line-height: 1.25;
+  float: none;
+  /*text-align: center;*/
+  width: 100%;
+}
+
+#header #branding.luminous-branding #site-name a {
+  text-decoration: none;
+}
+
+#header #branding.luminous-branding .luminous-company-title {
+  font-size: 0.95em;
+  line-height: 1.3;
+  opacity: 0.9;
+  /*text-align: center;*/
+  width: 100%;
+}
+
+/* ================================================================ */

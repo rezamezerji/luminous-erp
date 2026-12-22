@@ -1,0 +1,71 @@
+@media (min-width: 1201px) {
+  #loginFormPanel-autogen {
+    width: unset;
+    height: unset;
+    overflow: unset;
+  }
+
+  .temp-row {
+    width: 100%;
+    height: 100vh;
+    flex-direction: row;
+    justify-content: space-around !important;
+    padding: unset;
+    margin: unset;
+    gap: unset;
+  }
+
+  .temp-col {
+    width: max-content;
+  }
+
+  .temp-col-start .temp-Login-region {
+    width: 20vw;
+    margin: auto;
+  }
+
+  .temp-col-end .temp-Login-region {
+    width: max-content;
+    max-width: 45vw;
+    margin: auto;
+  }
+
+  .temp-container {
+    width: 55%;
+  }
+
+  .temp-container hr {
+    margin: 2.5% 0;
+  }
+
+  .temp-services-container-cards {
+    margin: 5% 0;
+  }
+
+  .temp-services-container-thumbnails {
+    width: 90%;
+    padding: 2.5rem;
+  }
+
+  .temp-services-container-slide {
+    width: 80%;
+    height: max-content;
+  }
+
+  .temp-services-container-slide i {
+    font-size: 5rem;
+    height: 10vh;
+  }
+
+  .temp-services-container-slide h3 {
+    text-align: center;
+    font-size: 1.25rem;
+    min-height: 5vh;
+  }
+
+  .temp-services-container-slide p {
+    margin: auto;
+    font-size: 1.1rem;
+    height: 10vh;
+  }
+}

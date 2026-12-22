@@ -1,0 +1,131 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>صفحه پیدا نشد - نرم افزار یکپارچه مدیریت اطلاعات</title>
+        <link rel="shortcut icon" href="{% static 'img/favicon.ico' %}" />
+        {# Preload the local font so it starts downloading before CSS is parsed #}
+        <link rel="preload"
+              href="{% static 'admin/font/irsans.ttf' %}"
+              as="font"
+              type="font/ttf"
+              crossorigin>
+        <style>
+        /* -------- Local IRANSans -------- */
+        @font-face {
+            font-family: 'IRANSans';
+            src: url("{% static 'admin/font/irsans.ttf' %}") format('truetype');
+            font-weight: 400;
+            font-style: normal;
+            font-display: swap;
+        }
+
+        /* -------- Reset & base -------- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'IRANSans', Tahoma, 'Segoe UI', system-ui, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #e9edf5 100%);
+            color: #1e293b;
+            line-height: 1.8;
+            padding: 1rem;
+        }
+
+        /* -------- Container -------- */
+        .error-container {
+            text-align: center;
+            padding: 2rem 1.5rem;
+            max-width: 600px;
+            width: 100%;
+        }
+
+        /* -------- The "404" number -------- */
+        .error-code {
+            font-size: clamp(5rem, 20vw, 10rem);
+            font-weight: 700;               /* browser will synthesize bold from single-weight TTF */
+            line-height: 1;
+            letter-spacing: -0.05em;
+            background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: float 4s ease-in-out infinite;
+            margin-bottom: 0.5rem;
+            direction: ltr;                 /* keep digits visually ۴۰۴, not ۴۰۴ */
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50%      { transform: translateY(-8px); }
+        }
+
+        /* -------- Message -------- */
+        .error-message {
+            font-size: clamp(1.125rem, 3vw, 1.5rem);
+            font-weight: 700;
+            color: #334155;
+            margin-bottom: 0.5rem;
+        }
+
+        .error-description {
+            font-size: clamp(0.95rem, 2.5vw, 1.05rem);
+            color: #64748b;
+            margin-bottom: 2rem;
+        }
+
+        /* -------- Button -------- */
+        .home-button {
+            display: inline-block;
+            padding: 0.75rem 2.25rem;
+            font-family: inherit;
+            font-size: 1rem;
+            font-weight: 700;
+            color: #ffffff;
+            background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+            border: none;
+            border-radius: 9999px;
+            text-decoration: none;
+            box-shadow: 0 4px 14px rgba(59, 130, 246, 0.35);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .home-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(59, 130, 246, 0.45);
+        }
+
+        .home-button:active {
+            transform: translateY(0);
+        }
+
+        .home-button:focus-visible {
+            outline: 2px solid #8b5cf6;
+            outline-offset: 3px;
+        }
+
+        /* -------- Responsive tweaks -------- */
+        @media (max-width: 480px) {
+            .error-container { padding: 1.5rem 1rem; }
+            .home-button { padding: 0.65rem 1.75rem; font-size: 0.95rem; }
+        }
+        </style>
+    </head>
+    <body>
+        <div class="error-container">
+            <div class="error-code">۴۰۴</div>
+            <p class="error-message">صفحه‌ای که دنبالش بودید پیدا نشد</p>
+            <p class="error-description">آدرسی که وارد کردید وجود ندارد یا به مکان دیگری منتقل شده است.</p>
+            <a href="/" class="home-button">بازگشت به صفحه اصلی</a>
+        </div>
+    </body>
+</html>

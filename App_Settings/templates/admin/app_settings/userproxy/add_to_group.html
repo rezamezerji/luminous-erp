@@ -1,0 +1,70 @@
+{% extends "admin/base_site.html" %}
+{% block content %}
+    <style>
+    #content .group-form-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      margin-top: 20px;
+      padding-top: 16px;
+      border-top: 1px solid var(--hairline-color, #e8e8e8);
+    }
+
+    #content .group-form-actions .button,
+    #content .group-form-actions a.button.cancel-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-sizing: border-box;
+      min-width: 160px;
+      height: 40px;
+      padding: 0 20px;
+      margin: 0;
+      font-size: 14px;
+      font-weight: 500;
+      font-family: inherit;
+      line-height: 1;
+      text-decoration: none;
+      text-align: center;
+      white-space: nowrap;
+      border-radius: 4px;
+      cursor: pointer;
+      -webkit-appearance: none;
+      appearance: none;
+      background-color: var(--button-bg, #417690);
+      color: var(--button-fg, #ffffff);
+      border: 1px solid var(--button-bg, #417690);
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    #content .group-form-actions .button:hover,
+    #content .group-form-actions .button:focus,
+    #content .group-form-actions a.button.cancel-link:hover,
+    #content .group-form-actions a.button.cancel-link:focus {
+      background-color: var(--button-hover-bg, #205067);
+      border-color: var(--button-hover-bg, #205067);
+      outline: none;
+      color: var(--button-fg, #ffffff);
+    }
+    </style>
+    <h1>افزودن کاربران به گروه</h1>
+    <hr />
+    <br />
+    <p>{{ user_count }} کاربر انتخاب شده است.</p>
+    <form action="" method="post" novalidate>
+        {% csrf_token %}
+        {{ form.as_p }}
+        {% for uid in user_ids %}
+            <input type="hidden" name="_selected_action" value="{{ uid }}">
+        {% endfor %}
+        <input type="hidden" name="action" value="add_to_group">
+        <div class="group-form-actions">
+            <input type="submit"
+                   name="apply_group"
+                   value="افزودن به گروه"
+                   class="button">
+            <a href="{{ request.path }}" class="button cancel-link">انصراف</a>
+        </div>
+    </form>
+{% endblock %}

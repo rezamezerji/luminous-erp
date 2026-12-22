@@ -1,0 +1,50 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+  <title>نرم افزار یکپارچه مدیریت اطلاعات</title>
+  <link rel="shortcut icon" href="{% static 'img/favicon.ico' %}"/>
+</head>
+<body>
+
+<div class="topnav">
+
+<div class="topnavTitle">
+نرم افزار یکپارچه مدیریت اطلاعات
+</div>
+
+<a href="/">صفحه نخست</a> |
+
+<a href="/">مالی</a> |
+<a href="/">زنجیره تامین</a> |
+<a href="/">تولید</a> |
+
+<a href="/hr/ParvandehPersoneli/List">منابع انسانی</a> | 
+<a href="/">رفاهی</a> |
+<a href="/">فرهنگی</a> |
+
+<a href="/">فناوری اطلاعات</a> |
+<a href="/">تاسیسات</a> |
+<a href="/">ایمنی</a> |
+<a href="/">حراست</a>
+</div>
+
+{% block content %}
+{% endblock %}
+
+<div class="LinksPanel">
+	<div class="LinksPanelDefault">
+		<div class="LinksPanleChild">
+			<span>
+				<a href="/portal" title="ورود به سامانه" target="_blank">ورود به سامانه </a>| 
+				طراحی و توسعه: گروه نرم افزاری خبره فناوری | 
+				<a href="http://www.TechExpert.ir" title="وبسایت گروه نرم افزاری خبره فناوری: www.TechExpert.ir" target="_blank">www.TechExpert.ir</a> | 
+				<a href="mailto:info@TechExpert.ir" title="ایمیل گروه نرم افزاری خبره فناوری: info@TechExpert.ir" target="_blank">info@TechExpert.ir</a>
+			</span>
+		</div>
+	</div>
+</div>
+
+</body>
+</html>

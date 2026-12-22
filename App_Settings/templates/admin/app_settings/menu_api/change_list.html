@@ -1,0 +1,21 @@
+<!-- custom change_list -->
+
+{% extends "admin/base_site.html" %}
+{% load static %}
+{% load i18n admin_urls static %}
+
+{% block extrahead %}
+    {{ block.super }}
+{% endblock %}
+
+{% block sidebar %}
+  <div class="module">
+
+    <a href="/" onclick="event.preventDefault() ; location.replace('/api');" >
+    دریافت عنوان نمایشی از سامانه سکو
+    </a>
+
+  </div>
+  {{ block.super }}  
+{% endblock %}
+
