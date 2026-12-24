@@ -24,7 +24,7 @@ def _env_list(name: str) -> list[str]:
     raw = (os.environ.get(name) or "").strip()
     if not raw:
         return []
-    
+
     if raw.startswith("["):
         try:
             parsed = json.loads(raw)
@@ -32,7 +32,7 @@ def _env_list(name: str) -> list[str]:
                 return [str(x).strip() for x in parsed if str(x).strip()]
         except json.JSONDecodeError:
             pass
-    
+
     return [part.strip() for part in raw.split(",") if part.strip()]
 
 
@@ -100,7 +100,7 @@ TEMPLATES = [
                 "django.contrib.auth.context_processors.auth",
                 "django.contrib.messages.context_processors.messages",
                 "django.template.context_processors.i18n",
-                "App_Settings.context_processors.static_strings", 
+                "App_Settings.context_processors.static_strings",
             ],
         },
     },
@@ -139,7 +139,15 @@ AUTH_PASSWORD_VALIDATORS = [
 STATIC_ROOT = BASE_DIR / "ProductionFiles"
 STATIC_URL = "static/"
 STATICFILES_DIRS = [BASE_DIR / "StaticFiles"]
-STATICFILES_STORAGE = "whitenoise.storage.CompressedManifestStaticFilesStorage"
+
+# STORAGES = {
+#    "default": {
+#        "BACKEND": "django.core.files.storage.FileSystemStorage",
+#    },
+#    "staticfiles": {
+#        "BACKEND": "whitenoise.storage.CompressedManifestStaticFilesStorage",
+#    },
+# }
 
 # --------------------------------------
 
@@ -156,7 +164,7 @@ LOGIN_REDIRECT_URL = "/"
 DATA_UPLOAD_MAX_MEMORY_SIZE = 10 * 1024 * 1024
 FILE_UPLOAD_MAX_MEMORY_SIZE = 10 * 1024 * 1024
 
-#SESSION_EXPIRE_AT_BROWSER_CLOSE = True
+# SESSION_EXPIRE_AT_BROWSER_CLOSE = True
 SESSION_COOKIE_AGE = 3600  # 1 hour = 3600 seconds
 
 # --------------------------------------

@@ -29,7 +29,6 @@ from .models import (
     _validate_sheba,
 )
 
-
 # ============================================================================
 # Helper tests
 # ============================================================================
@@ -151,8 +150,7 @@ class PersonnelMetadataTests(SimpleTestCase):
 
     def test_personnel_national_code_constraint_exists(self):
         constraint_names = {
-            constraint.name
-            for constraint in Personnel._meta.constraints
+            constraint.name for constraint in Personnel._meta.constraints
         }
 
         self.assertIn(
@@ -162,8 +160,7 @@ class PersonnelMetadataTests(SimpleTestCase):
 
     def test_family_member_national_code_constraint_exists(self):
         constraint_names = {
-            constraint.name
-            for constraint in FamilyMember._meta.constraints
+            constraint.name for constraint in FamilyMember._meta.constraints
         }
 
         self.assertIn(
@@ -495,14 +492,12 @@ class PersonnelAdminConfigurationTests(SimpleTestCase):
 
     def test_personnel_admin_uses_expected_javascript(self):
         self.assertIn(
-            "St_Hr/js/personnel/script.js",
+            "st_hr/js/personnel/script.js",
             admin_Personnel.Media.js,
         )
 
     def test_personnel_admin_hides_soft_deleted_records(self):
-        self.assertTrue(
-            hasattr(admin_Personnel, "get_queryset")
-        )
+        self.assertTrue(hasattr(admin_Personnel, "get_queryset"))
 
     def test_personnel_admin_has_three_expected_inlines(self):
         self.assertEqual(
@@ -572,14 +567,8 @@ class InlineQueryOptimizationTests(SimpleTestCase):
 class HistoryAdminConfigurationTests(SimpleTestCase):
 
     def test_family_member_admin_disables_direct_add_and_delete(self):
-        self.assertFalse(
-            admin_FamilyMember.has_add_permission
-            is object
-        )
-        self.assertFalse(
-            admin_FamilyMember.has_delete_permission
-            is object
-        )
+        self.assertFalse(admin_FamilyMember.has_add_permission is object)
+        self.assertFalse(admin_FamilyMember.has_delete_permission is object)
 
     def test_education_history_admin_disables_direct_add_and_delete(self):
         self.assertIn(
