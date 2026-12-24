@@ -50,7 +50,7 @@ several rounds of review comments.
 
 ```powershell
 # 1. Fork the repository on GitHub, then clone your fork
-git clone https://github.com/<your-username>/luminous-erp.git
+git clone https://github.com/rezamezerji/luminous-erp.git
 cd luminous-erp
 
 # 2. Create and activate a virtual environment
