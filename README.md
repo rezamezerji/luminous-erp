@@ -1,4 +1,7 @@
+**English** · [فارسی](README.fa.md)
+
 # Luminous ERP
+
 ## Integrated Enterprise Resource Planning & Information Management System
 
 **Luminous ERP** is an integrated Enterprise Resource Planning (ERP) and Information Management System designed to provide organizations with a centralized platform for managing organizational information, corporate structures, human resources, and administrative operations.
@@ -9,6 +12,48 @@ This documentation is divided into two independent sections:
 
 1. Software overview and user-facing capabilities for managers, employees, and general users.
 2. Technical architecture, implementation details, and development capabilities for software engineers and technical teams.
+
+---
+
+## Screenshots
+
+### Getting Started
+
+| Login | Dashboard |
+| :---: | :---: |
+| <img src="assets/screenshots/01-login-page.jpg" alt="Login Page" width="400" /> | <img src="assets/screenshots/02-homepage.png" alt="Main Dashboard" width="400" /> |
+| Persian RTL login screen | Main dashboard with quick links to each app |
+
+### HR Management
+
+| HR Modules | Personnel List |
+| :---: | :---: |
+| <img src="assets/screenshots/03-hr-modules.png" alt="HR Modules" width="400" /> | <img src="assets/screenshots/04-personnel-list.png" alt="Personnel List" width="400" /> |
+| HR module overview | Personnel changelist with Jalali dates and status badges |
+
+### Personnel Form
+
+| Identification | Bank & Insurance |
+| :---: | :---: |
+| <img src="assets/screenshots/05-personnel-form.png" alt="Personnel Form — Identification" width="400" /> | <img src="assets/screenshots/06-personnel-form.png" alt="Personnel Form — Bank & Insurance" width="400" /> |
+| Identification and contact information | Banking and insurance fields |
+
+| Extras & Audit | Family Members |
+| :---: | :---: |
+| <img src="assets/screenshots/07-personnel-form.png" alt="Personnel Form — Extras & Audit" width="400" /> | <img src="assets/screenshots/08-family-members.png" alt="Family Members Inline" width="400" /> |
+| Images and audit fields | Family members inline |
+
+| Education History | Employment History |
+| :---: | :---: |
+| <img src="assets/screenshots/09-education-history.png" alt="Education History Inline" width="400" /> | <img src="assets/screenshots/10-employment-history.png" alt="Employment History Inline" width="400" /> |
+| Education history inline | Employment history inline |
+
+### Configuration
+
+| Basic Information | Settings |
+| :---: | :---: |
+| <img src="assets/screenshots/11-basic-informations.png" alt="Basic Information" width="400" /> | <img src="assets/screenshots/12-settings.png" alt="Settings" width="400" /> |
+| Lookup tables — jobs, positions, education, insurance | Static strings and system configuration |
 
 ---
 
@@ -196,13 +241,13 @@ The custom dashboard provides an overview of administrative information:
 
 ## 5. Main Applications & Their Responsibilities
 
-| Application | Business Purpose |
-|---|---|
-| `App_Settings` | General settings, users, and shared system functionality |
-| `St_BasicInformation` | Reference data and organizational classifications |
-| `St_Infrastructure` | Legal entities and organizational structures |
-| `St_Hr` | Human resources and personnel records |
-| `admin_override` | Customized administrative navigation structure |
+| Application           | Business Purpose                                         |
+| --------------------- | -------------------------------------------------------- |
+| `App_Settings`        | General settings, users, and shared system functionality |
+| `St_BasicInformation` | Reference data and organizational classifications        |
+| `St_Infrastructure`   | Legal entities and organizational structures             |
+| `St_Hr`               | Human resources and personnel records                    |
+| `admin_override`      | Customized administrative navigation structure           |
 
 ## 6. Future Business Capabilities
 
@@ -232,22 +277,22 @@ This section is intended for software engineers, Django developers, system archi
 
 ## 7. Technology Stack
 
-| Component | Technology |
-|---|---|
-| Programming Language | Python |
-| Backend Framework | Django 6.1 |
-| Current Database | SQLite |
-| Data Access Layer | Django ORM |
-| Administration | Customized Django Admin |
-| Frontend | HTML5, CSS3, JavaScript |
-| JavaScript Library | jQuery |
-| Workflow Foundation | Django Viewflow |
-| Data Import/Export | Django Import-Export |
-| Filtering | django-filter |
-| Change History | django-old-new-history |
-| Image Processing | Pillow |
-| Static File Serving | WhiteNoise |
-| Jalali Calendar | jdatetime, persiantools, django-jalali |
+| Component            | Technology                             |
+| -------------------- | -------------------------------------- |
+| Programming Language | Python                                 |
+| Backend Framework    | Django 6.1                             |
+| Current Database     | SQLite                                 |
+| Data Access Layer    | Django ORM                             |
+| Administration       | Customized Django Admin                |
+| Frontend             | HTML5, CSS3, JavaScript                |
+| JavaScript Library   | jQuery                                 |
+| Workflow Foundation  | Django Viewflow                        |
+| Data Import/Export   | Django Import-Export                   |
+| Filtering            | django-filter                          |
+| Change History       | django-old-new-history                 |
+| Image Processing     | Pillow                                 |
+| Static File Serving  | WhiteNoise                             |
+| Jalali Calendar      | jdatetime, persiantools, django-jalali |
 
 ## 8. Software Architecture
 
@@ -415,14 +460,14 @@ Multiple Django Admin templates have been customized or overridden:
 
 ## 12. Custom JavaScript Components
 
-| File | Responsibility |
-|---|---|
-| `ModalToast.js` | Modal dialogs, confirmation dialogs, and toast notifications |
-| `collapse.js` | Expandable and collapsible administrative sections |
-| `collapse-inline.js` | Inline section collapse functionality |
-| `HoverFocusDoubleClick.js` | Table row interaction, keyboard focus, and double-click navigation |
-| `ImproveSecurity.js` | Client-side restrictions on selected browser shortcuts |
-| `jDateTimeToday.js` | Retrieves the current date from the backend and populates date fields |
+| File                       | Responsibility                                                        |
+| -------------------------- | --------------------------------------------------------------------- |
+| `ModalToast.js`            | Modal dialogs, confirmation dialogs, and toast notifications          |
+| `collapse.js`              | Expandable and collapsible administrative sections                    |
+| `collapse-inline.js`       | Inline section collapse functionality                                 |
+| `HoverFocusDoubleClick.js` | Table row interaction, keyboard focus, and double-click navigation    |
+| `ImproveSecurity.js`       | Client-side restrictions on selected browser shortcuts                |
+| `jDateTimeToday.js`        | Retrieves the current date from the backend and populates date fields |
 
 **Additional frontend capabilities:**
 
@@ -522,8 +567,8 @@ Further development areas include financial management, accounting, procurement,
 
 **Important:** The presence of a library or infrastructure component in the project does not imply that every related business feature has already been implemented.
 
----
-
 ## License
 
-License information will be added.
+Proprietary — Copyright (c) 2026 Reza Mezerji. All rights reserved.
+
+See [LICENSE](LICENSE) for the full text.

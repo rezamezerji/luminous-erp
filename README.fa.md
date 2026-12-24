@@ -1,3 +1,7 @@
+[English](README.md) · **فارسی**
+
+---
+
 # Luminous ERP
 ## سامانه یکپارچه مدیریت منابع، اطلاعات و فرایندهای سازمانی
 
@@ -9,6 +13,48 @@ Luminous ERP یک سامانه یکپارچه مدیریت منابع سازما
 
 1. امکانات نرم‌افزار و راهنمای شناخت قابلیت‌ها برای کاربران و مدیران سازمانی.
 2. مشخصات فنی، معماری و امکانات توسعه برای برنامه‌نویسان و مدیران فنی.
+
+---
+
+## تصاویر
+
+### شروع کار
+
+| صفحه ورود | داشبورد |
+| :---: | :---: |
+| <img src="assets/screenshots/01-login-page.jpg" alt="صفحه ورود" width="400" /> | <img src="assets/screenshots/02-homepage.png" alt="داشبورد اصلی" width="400" /> |
+| صفحه ورود راست‌چین فارسی | داشبورد اصلی با لینک سریع به اپ‌ها |
+
+### مدیریت منابع انسانی
+
+| ماژول‌های منابع انسانی | فهرست پرسنل |
+| :---: | :---: |
+| <img src="assets/screenshots/03-hr-modules.png" alt="ماژول‌های منابع انسانی" width="400" /> | <img src="assets/screenshots/04-personnel-list.png" alt="فهرست پرسنل" width="400" /> |
+| نمای کلی ماژول‌های منابع انسانی | فهرست پرسنل با تاریخ شمسی و برچسب وضعیت |
+
+### فرم پرسنل
+
+| اطلاعات شناسنامه‌ای | بانکی و بیمه |
+| :---: | :---: |
+| <img src="assets/screenshots/05-personnel-form.png" alt="فرم پرسنل — اطلاعات شناسنامه‌ای" width="400" /> | <img src="assets/screenshots/06-personnel-form.png" alt="فرم پرسنل — بانکی و بیمه" width="400" /> |
+| اطلاعات شناسنامه‌ای و تماس | فیلدهای بانکی و بیمه |
+
+| تصاویر و فیلدهای خودکار | اعضای خانواده |
+| :---: | :---: |
+| <img src="assets/screenshots/07-personnel-form.png" alt="فرم پرسنل — تصاویر و فیلدهای خودکار" width="400" /> | <img src="assets/screenshots/08-family-members.png" alt="اعضای خانواده" width="400" /> |
+| تصاویر پرسنل و امضا همراه با فیلدهای خودکار | بخش اینلاین اعضای خانواده |
+
+| سوابق تحصیلی | سوابق شغلی |
+| :---: | :---: |
+| <img src="assets/screenshots/09-education-history.png" alt="سوابق تحصیلی" width="400" /> | <img src="assets/screenshots/10-employment-history.png" alt="سوابق شغلی" width="400" /> |
+| بخش اینلاین سوابق تحصیلی | بخش اینلاین سوابق شغلی |
+
+### پیکربندی
+
+| اطلاعات پایه | تنظیمات |
+| :---: | :---: |
+| <img src="assets/screenshots/11-basic-informations.png" alt="اطلاعات پایه" width="400" /> | <img src="assets/screenshots/12-settings.png" alt="تنظیمات" width="400" /> |
+| جداول مرجع — شغل، سمت، تحصیلات، بیمه | عناوین ثابت و پیکربندی سامانه |
 
 ---
 
