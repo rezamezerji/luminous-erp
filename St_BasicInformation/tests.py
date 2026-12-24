@@ -1,4 +1,3 @@
-
 from django.contrib import admin
 from django.contrib.auth import get_user_model
 from django.test import TestCase
@@ -77,24 +76,33 @@ class GeographicDivisionModelTests(TestCase):
 
 
 class WorkPlacesModelTests(TestCase):
-    def test_depth_without_code(self):
+    def test_depth_without_parent(self):
         workplace = WorkPlaces()
 
         self.assertEqual(workplace.depth, 0)
 
-    def test_depth_with_code(self):
-        test_cases = (
-            ("1", 0),
-            ("12", 1),
-            ("123", 2),
-            ("1234", 3),
-        )
+    def test_depth_with_one_parent(self):
+        parent = WorkPlaces.objects.create(Title="Parent")
+        child = WorkPlaces.objects.create(Title="Child", Parent=parent)
 
-        for code, expected_depth in test_cases:
-            with self.subTest(code=code):
-                workplace = WorkPlaces(Code=code)
+        self.assertEqual(child.depth, 1)
 
-                self.assertEqual(workplace.depth, expected_depth)
+    def test_depth_with_multiple_ancestors(self):
+        root = WorkPlaces.objects.create(Title="Root")
+        child = WorkPlaces.objects.create(Title="Child", Parent=root)
+        grandchild = WorkPlaces.objects.create(Title="Grandchild", Parent=child)
+
+        self.assertEqual(root.depth, 0)
+        self.assertEqual(child.depth, 1)
+        self.assertEqual(grandchild.depth, 2)
+
+    def test_depth_handles_circular_parent_reference(self):
+        workplace = WorkPlaces.objects.create(Title="Circular")
+        workplace.Parent = workplace
+        workplace.save(update_fields=("Parent",))
+        workplace.refresh_from_db()
+
+        self.assertEqual(workplace.depth, 0)
 
 
 class RelatedModelTests(TestCase):

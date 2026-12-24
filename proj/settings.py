@@ -140,14 +140,14 @@ STATIC_ROOT = BASE_DIR / "ProductionFiles"
 STATIC_URL = "static/"
 STATICFILES_DIRS = [BASE_DIR / "StaticFiles"]
 
-STORAGES = {
-    "default": {
-        "BACKEND": "django.core.files.storage.FileSystemStorage",
-    },
-    "staticfiles": {
-        "BACKEND": "whitenoise.storage.CompressedManifestStaticFilesStorage",
-    },
-}
+# STORAGES = {
+#    "default": {
+#        "BACKEND": "django.core.files.storage.FileSystemStorage",
+#    },
+#    "staticfiles": {
+#        "BACKEND": "whitenoise.storage.CompressedManifestStaticFilesStorage",
+#    },
+# }
 
 # --------------------------------------
 
