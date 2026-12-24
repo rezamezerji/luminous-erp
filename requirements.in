@@ -1,0 +1,52 @@
+# =============================================================
+# Luminous ERP — direct runtime dependencies
+# =============================================================
+# Only packages that are *directly imported* (or in INSTALLED_APPS)
+# belong here. Transitive dependencies are resolved by pip-compile
+# into requirements.txt.
+#
+# Workflow:  _clean_venv.bat  (pip-compile + pip-sync)
+# Last sync: 2026-12-22
+# =============================================================
+
+# --- Django core ---------------------------------------------
+Django==6.1.3
+
+# --- Configuration / environment -----------------------------
+# settings.py: from dotenv import load_dotenv
+python-dotenv==1.2.4
+
+# --- Database drivers ----------------------------------------
+# PostgreSQL (production). SQLite needs no driver.
+psycopg2-binary==2.9.13
+
+# --- Jalali / Persian date support ---------------------------
+# models.py: from django_jalali.db import models as jmodels
+# admin.py:  from jalali_date.admin import ModelAdminJalaliMixin
+# admin.py:  import jdatetime
+django-jalali==7.4.0
+django-jalali-date==2.0.0
+jdatetime==6.1.1
+persiantools==6.2.0
+
+# --- Apps in INSTALLED_APPS ----------------------------------
+django-old-new-history==1.0.3
+django-viewflow==2.4.0
+
+# --- Admin extras --------------------------------------------
+# Present in the original freeze; kept here pending verification
+# by apps you have not shared source for.
+django-filter==26.2
+django-import-export==4.4.8
+openpyxl==3.1.5        # xlsx read/write for django-import-export
+xlrd==2.0.2            # xls read
+xlwt==1.3.0            # xls write
+
+# --- Media / static ------------------------------------------
+pillow==13.0.0         # every ImageField needs Pillow
+whitenoise==6.12.0     # WhiteNoiseMiddleware + CompressedManifestStaticFilesStorage
+
+# --- HTTP client ---------------------------------------------
+# Used by apps that call external APIs (e.g. SMS, bank, insurance).
+# Remove if no app in the project imports 'requests'.
+requests==2.34.2

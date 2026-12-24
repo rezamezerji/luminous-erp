@@ -1,0 +1,12 @@
+# =============================================================
+# Luminous ERP — deployment-only dependencies
+# =============================================================
+# Packages needed only on specific production hosts,
+# not by every developer machine or CI runner.
+#
+# Currently: wfastcgi (Windows + IIS only)
+# Linux/Docker deployments do NOT need this file.
+# =============================================================
+
+# Windows IIS deployment (via wfastcgi)
+wfastcgi==3.0.0
