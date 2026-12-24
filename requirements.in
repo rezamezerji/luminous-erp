@@ -50,3 +50,8 @@ whitenoise==6.12.0     # WhiteNoiseMiddleware + CompressedManifestStaticFilesSto
 # Used by apps that call external APIs (e.g. SMS, bank, insurance).
 # Remove if no app in the project imports 'requests'.
 requests==2.34.2
+
+# --- Python 3.12+ runtime shim --------------------------------
+# django-jalali-date 2.0.0 imports 'distutils' (removed from
+# Python stdlib in 3.12). setuptools provides the shim.
+setuptools==84.2.1

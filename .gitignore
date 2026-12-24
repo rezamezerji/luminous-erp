@@ -33,6 +33,7 @@ env/
 *.swp
 .DS_Store
 Thumbs.db
+_clean_venv.bat
 
 # ─── Test / coverage ──────────────────────────────────────
 .coverage
