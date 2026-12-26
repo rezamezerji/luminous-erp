@@ -1,3 +1,8 @@
+[![CI](https://github.com/rezamezerji/luminous-erp/actions/workflows/ci.yml/badge.svg)](https://github.com/rezamezerji/luminous-erp/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/python-3.15-blue)
+![Django](https://img.shields.io/badge/django-6.1-darkgreen)
+[![License: Proprietary](https://img.shields.io/badge/license-Proprietary-red)](LICENSE)
+
 [English](README.md) · **فارسی**
 
 ---
@@ -547,6 +552,8 @@ Django Viewflow نیز به‌عنوان زیرساخت گردش کار در پ�
 
 ---
 
-## مجوز پروژه
+## مجوز
 
-اطلاعات License متعاقباً اضافه خواهد شد.
+Proprietary — Copyright (c) 2026 Reza Mezerji. All rights reserved.
+
+See [LICENSE](LICENSE) for the full text.
