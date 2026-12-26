@@ -1,0 +1,1474 @@
+[
+{
+  "model": "sites.site",
+  "fields": {
+    "domain": "localhost:81",
+    "name": "localhost:81"
+  }
+},
+{
+  "model": "App_Settings.staticstrings",
+  "pk": 1,
+  "fields": {
+    "Title": "عناوین ثابت",
+    "Code": "1",
+    "Order": 1,
+    "Status": true,
+    "IsDeleted": false,
+    "SystemTitle": "نرم افزار یکپارچه مدیریت اطلاعات",
+    "CompanyTitle": "گروه نرم افزاری خبره فناوری",
+    "CompanyTitle_Line1": "گروه نرم افزاری",
+    "CompanyTitle_Line2": "خبـــره فـــنــاوری",
+    "CompanyTitle_Line3": null,
+    "CompanyLogo_Image": "",
+    "LoginPageMessages": "- جهت دریافت نام کاربری و کلمه عبور، با راهبر سامانه در ارتباط باشید. \r\n\r\n\r\n- تمامی فعالیت های کاربران، در سامانه ثبت می شود.",
+    "LetterHeader_Image": "",
+    "LetterHeader_Text": "شعار سال",
+    "LetterFooter_Text": "نشانی: تست | کدپستی: 1234567890 | نمابر: 02133445566",
+    "LetterStaticNumber": "111/",
+    "LetterStaticString": "/الف",
+    "ManagerName": "علی احمدی",
+    "ManagerTitle": "مدیر عامل",
+    "ManagerSign_Image": ""
+  }
+},
+{
+  "model": "St_BasicInformation.geographicdivisiontype",
+  "pk": 1,
+  "fields": {
+    "Title": "قاره",
+    "Code": "1",
+    "Order": 1,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.geographicdivisiontype",
+  "pk": 2,
+  "fields": {
+    "Title": "کشور",
+    "Code": "2",
+    "Order": 2,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.geographicdivisiontype",
+  "pk": 3,
+  "fields": {
+    "Title": "استان/ایالت",
+    "Code": "3",
+    "Order": 3,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.geographicdivisiontype",
+  "pk": 4,
+  "fields": {
+    "Title": "شهرستان",
+    "Code": "4",
+    "Order": 4,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.geographicdivisiontype",
+  "pk": 5,
+  "fields": {
+    "Title": "شهر",
+    "Code": "5",
+    "Order": 5,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.geographicdivisiontype",
+  "pk": 6,
+  "fields": {
+    "Title": "بخش",
+    "Code": "6",
+    "Order": 6,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.geographicdivisiontype",
+  "pk": 7,
+  "fields": {
+    "Title": "دهستان",
+    "Code": "7",
+    "Order": 7,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.geographicdivisiontype",
+  "pk": 8,
+  "fields": {
+    "Title": "ده/روستا",
+    "Code": "8",
+    "Order": 8,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.geographicdivision",
+  "pk": 1,
+  "fields": {
+    "Title": "آسیا",
+    "Code": "1",
+    "Order": null,
+    "Status": true,
+    "IsDeleted": false,
+    "Type": 1,
+    "Parent": null
+  }
+},
+{
+  "model": "St_BasicInformation.geographicdivision",
+  "pk": 2,
+  "fields": {
+    "Title": "ایران",
+    "Code": "11",
+    "Order": null,
+    "Status": true,
+    "IsDeleted": false,
+    "Type": 2,
+    "Parent": 1
+  }
+},
+{
+  "model": "St_BasicInformation.geographicdivision",
+  "pk": 3,
+  "fields": {
+    "Title": "استان تهران",
+    "Code": "111",
+    "Order": null,
+    "Status": true,
+    "IsDeleted": false,
+    "Type": 3,
+    "Parent": 2
+  }
+},
+{
+  "model": "St_BasicInformation.geographicdivision",
+  "pk": 4,
+  "fields": {
+    "Title": "تهران",
+    "Code": "11111",
+    "Order": null,
+    "Status": true,
+    "IsDeleted": false,
+    "Type": 4,
+    "Parent": 3
+  }
+},
+{
+  "model": "St_BasicInformation.geographicdivision",
+  "pk": 5,
+  "fields": {
+    "Title": "پردیس",
+    "Code": "11112",
+    "Order": null,
+    "Status": true,
+    "IsDeleted": false,
+    "Type": 4,
+    "Parent": 3
+  }
+},
+{
+  "model": "St_BasicInformation.geographicdivision",
+  "pk": 6,
+  "fields": {
+    "Title": "پرند",
+    "Code": "11113",
+    "Order": null,
+    "Status": true,
+    "IsDeleted": false,
+    "Type": 4,
+    "Parent": 3
+  }
+},
+{
+  "model": "St_BasicInformation.geographicdivision",
+  "pk": 7,
+  "fields": {
+    "Title": "اروپا",
+    "Code": "2",
+    "Order": null,
+    "Status": true,
+    "IsDeleted": false,
+    "Type": 1,
+    "Parent": null
+  }
+},
+{
+  "model": "St_BasicInformation.geographicdivision",
+  "pk": 8,
+  "fields": {
+    "Title": "انگلستان",
+    "Code": "21",
+    "Order": null,
+    "Status": true,
+    "IsDeleted": false,
+    "Type": 2,
+    "Parent": 7
+  }
+},
+{
+  "model": "St_BasicInformation.geographicdivision",
+  "pk": 9,
+  "fields": {
+    "Title": "لندن",
+    "Code": "211",
+    "Order": null,
+    "Status": true,
+    "IsDeleted": false,
+    "Type": 4,
+    "Parent": 8
+  }
+},
+{
+  "model": "St_BasicInformation.employmentstatus",
+  "pk": 1,
+  "fields": {
+    "Title": "شاغل",
+    "Code": "1",
+    "Order": 1,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.employmentstatus",
+  "pk": 2,
+  "fields": {
+    "Title": "اخراج",
+    "Code": "2",
+    "Order": 2,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.employmentstatus",
+  "pk": 3,
+  "fields": {
+    "Title": "انصراف",
+    "Code": "3",
+    "Order": 3,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.employmentstatus",
+  "pk": 4,
+  "fields": {
+    "Title": "بازنشسته",
+    "Code": "4",
+    "Order": 4,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.employmentstatus",
+  "pk": 5,
+  "fields": {
+    "Title": "فوت",
+    "Code": "5",
+    "Order": 5,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.employmentstatus",
+  "pk": 6,
+  "fields": {
+    "Title": "کارجو",
+    "Code": "6",
+    "Order": 6,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.employmenttype",
+  "pk": 1,
+  "fields": {
+    "Title": "قراردادی",
+    "Code": "1",
+    "Order": 1,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.employmenttype",
+  "pk": 2,
+  "fields": {
+    "Title": "ساعتی",
+    "Code": "2",
+    "Order": 2,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.employmenttype",
+  "pk": 3,
+  "fields": {
+    "Title": "رسمی",
+    "Code": "3",
+    "Order": 3,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.employmenttype",
+  "pk": 4,
+  "fields": {
+    "Title": "پیمانی",
+    "Code": "4",
+    "Order": 4,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.gender",
+  "pk": 1,
+  "fields": {
+    "Title": "مرد",
+    "Code": "1",
+    "Order": 1,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.gender",
+  "pk": 2,
+  "fields": {
+    "Title": "زن",
+    "Code": "2",
+    "Order": 2,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.job",
+  "pk": 1,
+  "fields": {
+    "Title": "آشپز",
+    "Code": "1",
+    "Order": 1,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.job",
+  "pk": 2,
+  "fields": {
+    "Title": "نگهبان",
+    "Code": "2",
+    "Order": 2,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.job",
+  "pk": 3,
+  "fields": {
+    "Title": "برنامه نویس",
+    "Code": "3",
+    "Order": 3,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.job",
+  "pk": 4,
+  "fields": {
+    "Title": "بازاریاب",
+    "Code": "4",
+    "Order": 4,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.job",
+  "pk": 5,
+  "fields": {
+    "Title": "منابع انسانی",
+    "Code": "5",
+    "Order": 5,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.position",
+  "pk": 1,
+  "fields": {
+    "Title": "مدیر",
+    "Code": "1",
+    "Order": 1,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.position",
+  "pk": 2,
+  "fields": {
+    "Title": "کارشناس",
+    "Code": "2",
+    "Order": 2,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.personnelcategory",
+  "pk": 1,
+  "fields": {
+    "Title": "ستادی عمومی",
+    "Code": "1",
+    "Order": 1,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.personnelcategory",
+  "pk": 2,
+  "fields": {
+    "Title": "ستادی تخصصی",
+    "Code": "2",
+    "Order": 2,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.personnelcategory",
+  "pk": 4,
+  "fields": {
+    "Title": "فنی",
+    "Code": "4",
+    "Order": 4,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.personnelcategory",
+  "pk": 5,
+  "fields": {
+    "Title": "متخصص",
+    "Code": "4",
+    "Order": 4,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.workshift",
+  "pk": 1,
+  "fields": {
+    "Title": "بدون نوبت کاری",
+    "Code": "1",
+    "Order": 1,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.workshift",
+  "pk": 2,
+  "fields": {
+    "Title": "صبح و عصر",
+    "Code": "2",
+    "Order": 2,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.workshift",
+  "pk": 3,
+  "fields": {
+    "Title": "صبح و عصر و شب",
+    "Code": "3",
+    "Order": 3,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.workshift",
+  "pk": 4,
+  "fields": {
+    "Title": "صبح و شب",
+    "Code": "4",
+    "Order": 4,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.workshift",
+  "pk": 5,
+  "fields": {
+    "Title": "عصر و شب",
+    "Code": "5",
+    "Order": 5,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.basicinsurancestatus",
+  "pk": 1,
+  "fields": {
+    "Title": "وصل بیمه پایه",
+    "Code": "1",
+    "Order": 1,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.basicinsurancestatus",
+  "pk": 2,
+  "fields": {
+    "Title": "قطع بیمه پایه",
+    "Code": "2",
+    "Order": 2,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.supplementaryinsurancestatus",
+  "pk": 1,
+  "fields": {
+    "Title": "وصل بیمه تکمیلی",
+    "Code": "1",
+    "Order": 1,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.supplementaryinsurancestatus",
+  "pk": 2,
+  "fields": {
+    "Title": "قطع بیمه تکمیلی",
+    "Code": "2",
+    "Order": 2,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.lifeandaccidentinsurancestatus",
+  "pk": 1,
+  "fields": {
+    "Title": "وصل بیمه عمر و حوادث",
+    "Code": "1",
+    "Order": 1,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.lifeandaccidentinsurancestatus",
+  "pk": 2,
+  "fields": {
+    "Title": "قطع بیمه عمر و حوادث",
+    "Code": "2",
+    "Order": 2,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.familyrelationship",
+  "pk": 1,
+  "fields": {
+    "Title": "همسر",
+    "Code": null,
+    "Order": 1,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.familyrelationship",
+  "pk": 2,
+  "fields": {
+    "Title": "فرزند",
+    "Code": null,
+    "Order": 2,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.familyrelationship",
+  "pk": 3,
+  "fields": {
+    "Title": "پدر",
+    "Code": null,
+    "Order": 3,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.familyrelationship",
+  "pk": 4,
+  "fields": {
+    "Title": "مادر",
+    "Code": null,
+    "Order": 4,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.educationlevel",
+  "pk": 1,
+  "fields": {
+    "Title": "زیر دیپلم",
+    "Code": null,
+    "Order": 1,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.educationlevel",
+  "pk": 2,
+  "fields": {
+    "Title": "دیپلم",
+    "Code": null,
+    "Order": 2,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.educationlevel",
+  "pk": 3,
+  "fields": {
+    "Title": "کاردانی",
+    "Code": null,
+    "Order": 3,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.educationlevel",
+  "pk": 4,
+  "fields": {
+    "Title": "کارشناسی",
+    "Code": null,
+    "Order": 4,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.educationlevel",
+  "pk": 5,
+  "fields": {
+    "Title": "کارشناسی ارشد",
+    "Code": null,
+    "Order": 5,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.educationlevel",
+  "pk": 6,
+  "fields": {
+    "Title": "دکتری",
+    "Code": null,
+    "Order": 6,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.educationgroup",
+  "pk": 1,
+  "fields": {
+    "Title": "فنی مهندسی",
+    "Code": null,
+    "Order": null,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.educationgroup",
+  "pk": 2,
+  "fields": {
+    "Title": "علوم تجربی",
+    "Code": null,
+    "Order": null,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.educationgroup",
+  "pk": 3,
+  "fields": {
+    "Title": "علوم انسانی",
+    "Code": null,
+    "Order": null,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.educationgroup",
+  "pk": 4,
+  "fields": {
+    "Title": "علوم پایه",
+    "Code": null,
+    "Order": null,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.educationfield",
+  "pk": 1,
+  "fields": {
+    "Title": "مهندسی کامپیوتر - نرم افزار",
+    "Code": null,
+    "Order": null,
+    "Status": true,
+    "IsDeleted": false,
+    "Group": 1
+  }
+},
+{
+  "model": "St_BasicInformation.educationfield",
+  "pk": 2,
+  "fields": {
+    "Title": "مهندسی کامپیوتر - معماری سیستم های نرم افزاری",
+    "Code": null,
+    "Order": null,
+    "Status": true,
+    "IsDeleted": false,
+    "Group": 1
+  }
+},
+{
+  "model": "St_BasicInformation.educationfield",
+  "pk": 3,
+  "fields": {
+    "Title": "حسابداری",
+    "Code": null,
+    "Order": null,
+    "Status": true,
+    "IsDeleted": false,
+    "Group": 4
+  }
+},
+{
+  "model": "St_BasicInformation.educationfield",
+  "pk": 4,
+  "fields": {
+    "Title": "مدیریت فناوری اطلاعات",
+    "Code": null,
+    "Order": null,
+    "Status": true,
+    "IsDeleted": false,
+    "Group": 3
+  }
+},
+{
+  "model": "St_BasicInformation.educationinstitutiontype",
+  "pk": 1,
+  "fields": {
+    "Title": "دولتی",
+    "Code": "1",
+    "Order": 1,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.educationinstitutiontype",
+  "pk": 2,
+  "fields": {
+    "Title": "آزاد",
+    "Code": "2",
+    "Order": 2,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.educationinstitutiontype",
+  "pk": 3,
+  "fields": {
+    "Title": "غیر انتفاعی",
+    "Code": "3",
+    "Order": 3,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.educationinstitutiontype",
+  "pk": 4,
+  "fields": {
+    "Title": "علمی کاربردی",
+    "Code": "4",
+    "Order": 4,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.educationinstitutiontype",
+  "pk": 5,
+  "fields": {
+    "Title": "پردیس خودگردان",
+    "Code": "5",
+    "Order": 5,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.educationinstitutiontype",
+  "pk": 6,
+  "fields": {
+    "Title": "فنی حرفه ای",
+    "Code": "6",
+    "Order": 6,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.educationinstitution",
+  "pk": 1,
+  "fields": {
+    "Title": "دانشگاه تهران",
+    "Code": null,
+    "Order": null,
+    "Status": true,
+    "IsDeleted": false,
+    "InstitutionType": 1
+  }
+},
+{
+  "model": "St_BasicInformation.educationinstitution",
+  "pk": 2,
+  "fields": {
+    "Title": "دانشگاه آزاد اسلامی واحد علوم و تحقیقات",
+    "Code": null,
+    "Order": null,
+    "Status": true,
+    "IsDeleted": false,
+    "InstitutionType": 2
+  }
+},
+{
+  "model": "St_BasicInformation.educationinstitution",
+  "pk": 3,
+  "fields": {
+    "Title": "دانشگاه جامع علمی کاربردی واحد غرب تهران",
+    "Code": null,
+    "Order": null,
+    "Status": true,
+    "IsDeleted": false,
+    "InstitutionType": 4
+  }
+},
+{
+  "model": "St_BasicInformation.educationinstitution",
+  "pk": 4,
+  "fields": {
+    "Title": "دانشگاه غیرانتفاعی علم و فرهنگ",
+    "Code": null,
+    "Order": null,
+    "Status": true,
+    "IsDeleted": false,
+    "InstitutionType": 3
+  }
+},
+{
+  "model": "St_BasicInformation.graduationstatus",
+  "pk": 1,
+  "fields": {
+    "Title": "فارغ التحصیل",
+    "Code": null,
+    "Order": 1,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_BasicInformation.graduationstatus",
+  "pk": 2,
+  "fields": {
+    "Title": "در حال تحصیل",
+    "Code": null,
+    "Order": 2,
+    "Status": true,
+    "IsDeleted": false
+  }
+},
+{
+  "model": "St_Infrastructure.ashkhashoghoghi",
+  "pk": 11,
+  "fields": {
+    "Title": "شرکت خبره فناوران",
+    "Code": "1",
+    "Order": null,
+    "Status": true,
+    "IsDeleted": false,
+    "Parent": null
+  }
+},
+{
+  "model": "St_Infrastructure.ashkhashoghoghi",
+  "pk": 12,
+  "fields": {
+    "Title": "دفتر مرکزی",
+    "Code": "11",
+    "Order": null,
+    "Status": true,
+    "IsDeleted": false,
+    "Parent": 11
+  }
+},
+{
+  "model": "St_Infrastructure.ashkhashoghoghi",
+  "pk": 13,
+  "fields": {
+    "Title": "دپارتمان منابع انسانی",
+    "Code": "111",
+    "Order": null,
+    "Status": true,
+    "IsDeleted": false,
+    "Parent": 12
+  }
+},
+{
+  "model": "St_Infrastructure.ashkhashoghoghi",
+  "pk": 14,
+  "fields": {
+    "Title": "دپارتمان نرم افزار",
+    "Code": "112",
+    "Order": null,
+    "Status": true,
+    "IsDeleted": false,
+    "Parent": 12
+  }
+},
+{
+  "model": "St_Infrastructure.ashkhashoghoghi",
+  "pk": 15,
+  "fields": {
+    "Title": "فروشگاه تهران",
+    "Code": "12",
+    "Order": null,
+    "Status": true,
+    "IsDeleted": false,
+    "Parent": 11
+  }
+},
+{
+  "model": "St_Infrastructure.ashkhashoghoghi",
+  "pk": 16,
+  "fields": {
+    "Title": "قسمت کارگزینی",
+    "Code": "1111",
+    "Order": null,
+    "Status": true,
+    "IsDeleted": false,
+    "Parent": 13
+  }
+},
+{
+  "model": "St_Infrastructure.ashkhashoghoghi",
+  "pk": 17,
+  "fields": {
+    "Title": "قسمت جذب و استخدام",
+    "Code": "1112",
+    "Order": null,
+    "Status": true,
+    "IsDeleted": false,
+    "Parent": 13
+  }
+},
+{
+  "model": "St_Infrastructure.ashkhashoghoghi",
+  "pk": 18,
+  "fields": {
+    "Title": "واحد تحلیل و معماری نرم افزار",
+    "Code": "1121",
+    "Order": null,
+    "Status": true,
+    "IsDeleted": false,
+    "Parent": 14
+  }
+},
+{
+  "model": "St_Infrastructure.ashkhashoghoghi",
+  "pk": 19,
+  "fields": {
+    "Title": "واحد برنامه نویسی بک اند",
+    "Code": "1122",
+    "Order": null,
+    "Status": true,
+    "IsDeleted": false,
+    "Parent": 14
+  }
+},
+{
+  "model": "St_Infrastructure.ashkhashoghoghi",
+  "pk": 20,
+  "fields": {
+    "Title": "واحد برنامه نویسی فرانت اند",
+    "Code": "1123",
+    "Order": null,
+    "Status": true,
+    "IsDeleted": false,
+    "Parent": 14
+  }
+},
+{
+  "model": "St_Infrastructure.ashkhashoghoghi",
+  "pk": 21,
+  "fields": {
+    "Title": "واحد تست و تضمین کیفیت (QA)",
+    "Code": "1124",
+    "Order": null,
+    "Status": true,
+    "IsDeleted": false,
+    "Parent": 14
+  }
+},
+{
+  "model": "St_Infrastructure.ashkhashoghoghi",
+  "pk": 22,
+  "fields": {
+    "Title": "واحد پشتیبانی",
+    "Code": "1125",
+    "Order": null,
+    "Status": true,
+    "IsDeleted": false,
+    "Parent": 14
+  }
+},
+{
+  "model": "St_Infrastructure.ashkhashoghoghi",
+  "pk": 23,
+  "fields": {
+    "Title": "دپارتمان فروش",
+    "Code": "121",
+    "Order": null,
+    "Status": true,
+    "IsDeleted": false,
+    "Parent": 15
+  }
+},
+{
+  "model": "St_Infrastructure.ashkhashoghoghi",
+  "pk": 24,
+  "fields": {
+    "Title": "شرکت خبره فناوری",
+    "Code": "2",
+    "Order": null,
+    "Status": true,
+    "IsDeleted": false,
+    "Parent": null
+  }
+},
+{
+  "model": "St_Infrastructure.ashkhashoghoghi",
+  "pk": 25,
+  "fields": {
+    "Title": "واحد منابع انسانی",
+    "Code": "21",
+    "Order": null,
+    "Status": true,
+    "IsDeleted": false,
+    "Parent": 24
+  }
+},
+{
+  "model": "St_Infrastructure.ashkhashoghoghi",
+  "pk": 26,
+  "fields": {
+    "Title": "واحد لجستیک",
+    "Code": "22",
+    "Order": null,
+    "Status": true,
+    "IsDeleted": false,
+    "Parent": 24
+  }
+},
+{
+  "model": "St_Infrastructure.ashkhashoghoghi",
+  "pk": 27,
+  "fields": {
+    "Title": "واحد نرم افزار",
+    "Code": "23",
+    "Order": null,
+    "Status": true,
+    "IsDeleted": false,
+    "Parent": 24
+  }
+},
+{
+  "model": "St_Hr.employmenthistory",
+  "pk": "1637476d-0858-4fa5-9848-29e9ba87c38e",
+  "fields": {
+    "IsDeleted": false,
+    "CreationTime": "1405-09-04 16:11:00.888564",
+    "LastModifiedTime": "1405-09-04 16:12:03.978939",
+    "CreatorUser": [
+      "rezamezerji"
+    ],
+    "LastModifierUser": [
+      "rezamezerji"
+    ],
+    "Personnel": "f55bcbb6-dc1e-4014-aca4-9008f7357652",
+    "EmploymentStatus": 1,
+    "EmploymentType": 2,
+    "Job": null,
+    "Workplace": null,
+    "BasicInsuranceStatus": null,
+    "EmploymentStartDate": "2026-11-24",
+    "EmploymentEndDate": null
+  }
+},
+{
+  "model": "St_Hr.employmenthistory",
+  "pk": "6450e42a-364a-4c62-b9d0-eb529d3bea21",
+  "fields": {
+    "IsDeleted": false,
+    "CreationTime": "1405-06-18 14:31:35.38049",
+    "LastModifiedTime": "1405-08-17 12:55:41.835880",
+    "CreatorUser": [
+      "rezamezerji"
+    ],
+    "LastModifierUser": [
+      "rezamezerji"
+    ],
+    "Personnel": "714b71c6-d178-440b-b125-16b6caa4788b",
+    "EmploymentStatus": 3,
+    "EmploymentType": 1,
+    "Job": 3,
+    "Workplace": "شرکت تست",
+    "BasicInsuranceStatus": 1,
+    "EmploymentStartDate": "2026-09-02",
+    "EmploymentEndDate": "2026-09-03"
+  }
+},
+{
+  "model": "St_Hr.educationhistory",
+  "pk": "7b2f3158-66b3-4d5c-b3a5-00c834d1ead6",
+  "fields": {
+    "IsDeleted": false,
+    "CreationTime": "1405-09-04 16:11:00.885392",
+    "LastModifiedTime": "1405-10-01 10:17:28.74039",
+    "CreatorUser": [
+      "rezamezerji"
+    ],
+    "LastModifierUser": [
+      "rezamezerji"
+    ],
+    "Personnel": "f55bcbb6-dc1e-4014-aca4-9008f7357652",
+    "EducationLevel": 2,
+    "EducationField": 3,
+    "EducationInstitution": 3,
+    "GradePointAverage": null,
+    "EducationStartDate": "2026-11-25",
+    "EducationEndDate": null,
+    "ThesisTitle": "",
+    "GraduationStatus": 1
+  }
+},
+{
+  "model": "St_Hr.educationhistory",
+  "pk": "d86be20c-e3d3-4ee0-9484-9ecc9dc4d91d",
+  "fields": {
+    "IsDeleted": false,
+    "CreationTime": "1405-06-18 14:30:18.656430",
+    "LastModifiedTime": "1405-10-01 10:16:48.780706",
+    "CreatorUser": [
+      "rezamezerji"
+    ],
+    "LastModifierUser": [
+      "rezamezerji"
+    ],
+    "Personnel": "714b71c6-d178-440b-b125-16b6caa4788b",
+    "EducationLevel": 5,
+    "EducationField": 1,
+    "EducationInstitution": 1,
+    "GradePointAverage": "19.99",
+    "EducationStartDate": "2026-09-09",
+    "EducationEndDate": "2026-09-10",
+    "ThesisTitle": "",
+    "GraduationStatus": 1
+  }
+},
+{
+  "model": "St_Hr.familymember",
+  "pk": "c0f3cfb1-33db-47c5-94b2-a94dd867f0b9",
+  "fields": {
+    "IsDeleted": false,
+    "CreationTime": "1405-06-18 14:29:52.987959",
+    "LastModifiedTime": "1405-08-17 12:55:41.835880",
+    "CreatorUser": [
+      "rezamezerji"
+    ],
+    "LastModifierUser": [
+      "rezamezerji"
+    ],
+    "Personnel": "714b71c6-d178-440b-b125-16b6caa4788b",
+    "FirstName": "تست",
+    "LastName": "تست فر",
+    "NationalCode": "0000100005",
+    "BirthDate": "2026-09-09",
+    "BirthCity": null,
+    "FatherName": "",
+    "Relationship": 1,
+    "Gender": 2,
+    "SupplementaryInsuranceStatus": 1
+  }
+},
+{
+  "model": "App_Settings.quoteofday",
+  "pk": 7112804040000009789,
+  "fields": {
+    "Code": null,
+    "Order": null,
+    "Status": true,
+    "IsDeleted": false,
+    "CreationTime": "1405-06-09 14:09:12.276477",
+    "LastModifiedTime": "1405-06-09 14:09:12.276477",
+    "CreatorUser": [
+      "rezamezerji"
+    ],
+    "LastModifierUser": [
+      "rezamezerji"
+    ],
+    "Title": "زندگی برای کسانی که فکر می کنند یک کمدی و برای کسانی که احساس می کنند یک تراژدی است (هوراس والپول)"
+  }
+},
+{
+  "model": "App_Settings.quoteofday",
+  "pk": 7112804040000009790,
+  "fields": {
+    "Code": null,
+    "Order": null,
+    "Status": true,
+    "IsDeleted": false,
+    "CreationTime": "1405-06-09 14:10:33.290920",
+    "LastModifiedTime": "1405-06-09 14:10:33.290920",
+    "CreatorUser": [
+      "rezamezerji"
+    ],
+    "LastModifierUser": [
+      "rezamezerji"
+    ],
+    "Title": "ابتدا مورد تمسخر واقع می شوی، سپس با خشونت به مخالفت با تو می پردازند و سرانجام به تو ایمان می آورند (آرتور شوپنهاور)"
+  }
+},
+{
+  "model": "App_Settings.quoteofday",
+  "pk": 7112804040000009791,
+  "fields": {
+    "Code": null,
+    "Order": null,
+    "Status": true,
+    "IsDeleted": false,
+    "CreationTime": "1405-06-09 14:11:25.681823",
+    "LastModifiedTime": "1405-06-09 14:11:25.681823",
+    "CreatorUser": [
+      "rezamezerji"
+    ],
+    "LastModifierUser": [
+      "rezamezerji"
+    ],
+    "Title": "زندگی درباره یافتن خود نیست، درباره ساختن خود است (جورج برنارد شاو)"
+  }
+},
+{
+  "model": "App_Settings.quoteofday",
+  "pk": 7112804040000009792,
+  "fields": {
+    "Code": null,
+    "Order": null,
+    "Status": true,
+    "IsDeleted": false,
+    "CreationTime": "1405-06-09 14:11:50.109384",
+    "LastModifiedTime": "1405-06-09 14:11:50.109384",
+    "CreatorUser": [
+      "rezamezerji"
+    ],
+    "LastModifierUser": [
+      "rezamezerji"
+    ],
+    "Title": "با آنچه به دست می آوریم، زندگی و معیشت خود را می سازیم، اما با آنچه می بخشیم، گوهر زندگی را به دست می آوریم (وینستون چرچیل)"
+  }
+},
+{
+  "model": "App_Settings.quoteofday",
+  "pk": 7112804040000009793,
+  "fields": {
+    "Code": null,
+    "Order": null,
+    "Status": true,
+    "IsDeleted": false,
+    "CreationTime": "1405-06-09 14:12:24.811149",
+    "LastModifiedTime": "1405-06-09 14:12:24.811149",
+    "CreatorUser": [
+      "rezamezerji"
+    ],
+    "LastModifierUser": [
+      "rezamezerji"
+    ],
+    "Title": "اگر ما نتوانیم همچو مردان و زنان آزاد زندگی کنیم باید از مردن خود شادمان باشیم (ماهاتما گاندی)"
+  }
+},
+{
+  "model": "St_Hr.personnel",
+  "pk": "714b71c6-d178-440b-b125-16b6caa4788b",
+  "fields": {
+    "IsDeleted": false,
+    "CreationTime": "1405-06-12 14:40:38.619657",
+    "LastModifiedTime": "1405-10-01 10:16:48.774760",
+    "CreatorUser": [
+      "rezamezerji"
+    ],
+    "LastModifierUser": [
+      "rezamezerji"
+    ],
+    "Name": "رضا",
+    "LastName": "مزرجی",
+    "FatherName": "علی",
+    "Gender": 1,
+    "BirthDate": "1994-03-21",
+    "BirthCity": 4,
+    "NationalCode": "0010000003",
+    "IdNumber": "0010000004",
+    "EmploymentStatus": 1,
+    "EmploymentType": 1,
+    "EmploymentDate": "2026-09-03",
+    "TerminationDate": null,
+    "Workplace": 27,
+    "Job": 3,
+    "Position": 1,
+    "PersonnelCategory": 5,
+    "WorkShift": 1,
+    "PersonnelCode": "111",
+    "HomeCity": 4,
+    "HomeAddress": "تست",
+    "HomePostalCode": "1111111111",
+    "MobilePhone": "09129474161",
+    "HomePhone": "02122334455",
+    "EmergencyPhone": null,
+    "Email": "reza.mezerji@yahoo.com",
+    "BankAccountNumber": "222",
+    "BankCardNumber": "111",
+    "BankShebaNumber": "IR111111111111111111111111",
+    "BasicInsuranceStatus": 1,
+    "SupplementaryInsuranceStatus": 1,
+    "LifeAndAccidentInsuranceStatus": 2,
+    "BasicInsuranceNumber": null,
+    "SupplementaryInsuranceNumber": null,
+    "LifeAndAccidentInsuranceNumber": null,
+    "PersonnelImage": "",
+    "PersonnelSignImage": "",
+    "User": null
+  }
+},
+{
+  "model": "St_Hr.personnel",
+  "pk": "f55bcbb6-dc1e-4014-aca4-9008f7357652",
+  "fields": {
+    "IsDeleted": false,
+    "CreationTime": "1405-09-04 16:11:00.879534",
+    "LastModifiedTime": "1405-10-01 10:17:28.66545",
+    "CreatorUser": [
+      "rezamezerji"
+    ],
+    "LastModifierUser": [
+      "rezamezerji"
+    ],
+    "Name": "تست",
+    "LastName": "تستی",
+    "FatherName": null,
+    "Gender": 1,
+    "BirthDate": "2026-11-22",
+    "BirthCity": 4,
+    "NationalCode": null,
+    "IdNumber": null,
+    "EmploymentStatus": 2,
+    "EmploymentType": 2,
+    "EmploymentDate": "2026-11-24",
+    "TerminationDate": null,
+    "Workplace": 16,
+    "Job": null,
+    "Position": 2,
+    "PersonnelCategory": null,
+    "WorkShift": null,
+    "PersonnelCode": null,
+    "HomeCity": 4,
+    "HomeAddress": "تهران،",
+    "HomePostalCode": null,
+    "MobilePhone": null,
+    "HomePhone": null,
+    "EmergencyPhone": null,
+    "Email": null,
+    "BankAccountNumber": null,
+    "BankCardNumber": null,
+    "BankShebaNumber": null,
+    "BasicInsuranceStatus": 1,
+    "SupplementaryInsuranceStatus": 1,
+    "LifeAndAccidentInsuranceStatus": 1,
+    "BasicInsuranceNumber": null,
+    "SupplementaryInsuranceNumber": null,
+    "LifeAndAccidentInsuranceNumber": null,
+    "PersonnelImage": "",
+    "PersonnelSignImage": "",
+    "User": null
+  }
+}
+]
