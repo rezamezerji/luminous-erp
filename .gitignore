@@ -17,9 +17,10 @@ db.sqlite3-journal
 logs/
 .env
 .env.*
-!.env.example
-media/Attachments/   
-ProductionFiles/                                    
+!.env.example   
+media/Attachments/
+ProductionFiles/ 
+data.json                                 
 
 # ─── Virtualenv ───────────────────────────────────────────
 venv/
@@ -43,6 +44,3 @@ htmlcov/
 
 # ─── Tools / binaries ─────────────────────────────────────
 *.exe
-
-# ─── Compiled translation catalogs (regenerate with manage.py compilemessages) ───
-*.mo
