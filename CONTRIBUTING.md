@@ -56,10 +56,13 @@ cd luminous-erp
 # 2. Create and activate a virtual environment
 python -m venv venv
 .\venv\Scripts\Activate.ps1       # Windows PowerShell
+# venv\Scripts\activate.bat       # Windows cmd.exe
 # source venv/bin/activate         # Linux / macOS
 
 # 3. Install dependencies
-pip install -r requirements-dev.txt
+# Use `python -m pip` — the requirements pin pip itself, and plain `pip`
+# cannot replace itself on Windows.
+python -m pip install -r requirements-dev.txt
 
 # 4. Create your .env from the template and set SECRET_KEY
 copy .env.example .env
@@ -70,11 +73,19 @@ python -c "from django.core.management.utils import get_random_secret_key; print
 python manage.py migrate
 python manage.py createsuperuser
 
-# 6. Run the development server
+# 6. Load sample data (optional — lookups + a few demo records)
+python -X utf8 manage.py loaddata data/sample_data.json --ignorenonexistent
+
+# 7. Run the development server
 python manage.py runserver localhost:81
 ```
 
 Open <http://localhost:81/> in the browser.
+
+
+> **Note:** `MEDIA_ROOT` (`/media/`) is served by Django only when `DEBUG=True`.
+> In production (`DEBUG=False`), configure your web server (nginx / caddy / Apache)
+> to serve `/media/` — this is standard Django behavior, not a limitation of this project.
 
 ### Updating Dependencies
 
