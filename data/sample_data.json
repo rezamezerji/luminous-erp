@@ -1158,14 +1158,10 @@
   "pk": "1637476d-0858-4fa5-9848-29e9ba87c38e",
   "fields": {
     "IsDeleted": false,
-    "CreationTime": "1405-09-04 16:11:00.888564",
-    "LastModifiedTime": "1405-09-04 16:12:03.978939",
-    "CreatorUser": [
-      "rezamezerji"
-    ],
-    "LastModifierUser": [
-      "rezamezerji"
-    ],
+    "CreationTime": null,
+    "LastModifiedTime": null,
+    "CreatorUser": null,
+    "LastModifierUser": null,
     "Personnel": "f55bcbb6-dc1e-4014-aca4-9008f7357652",
     "EmploymentStatus": 1,
     "EmploymentType": 2,
@@ -1181,14 +1177,10 @@
   "pk": "6450e42a-364a-4c62-b9d0-eb529d3bea21",
   "fields": {
     "IsDeleted": false,
-    "CreationTime": "1405-06-18 14:31:35.38049",
-    "LastModifiedTime": "1405-08-17 12:55:41.835880",
-    "CreatorUser": [
-      "rezamezerji"
-    ],
-    "LastModifierUser": [
-      "rezamezerji"
-    ],
+    "CreationTime": null,
+    "LastModifiedTime": null,
+    "CreatorUser": null,
+    "LastModifierUser": null,
     "Personnel": "714b71c6-d178-440b-b125-16b6caa4788b",
     "EmploymentStatus": 3,
     "EmploymentType": 1,
@@ -1204,14 +1196,10 @@
   "pk": "7b2f3158-66b3-4d5c-b3a5-00c834d1ead6",
   "fields": {
     "IsDeleted": false,
-    "CreationTime": "1405-09-04 16:11:00.885392",
-    "LastModifiedTime": "1405-10-01 10:17:28.74039",
-    "CreatorUser": [
-      "rezamezerji"
-    ],
-    "LastModifierUser": [
-      "rezamezerji"
-    ],
+    "CreationTime": null,
+    "LastModifiedTime": null,
+    "CreatorUser": null,
+    "LastModifierUser": null,
     "Personnel": "f55bcbb6-dc1e-4014-aca4-9008f7357652",
     "EducationLevel": 2,
     "EducationField": 3,
@@ -1228,14 +1216,10 @@
   "pk": "d86be20c-e3d3-4ee0-9484-9ecc9dc4d91d",
   "fields": {
     "IsDeleted": false,
-    "CreationTime": "1405-06-18 14:30:18.656430",
-    "LastModifiedTime": "1405-10-01 10:16:48.780706",
-    "CreatorUser": [
-      "rezamezerji"
-    ],
-    "LastModifierUser": [
-      "rezamezerji"
-    ],
+    "CreationTime": null,
+    "LastModifiedTime": null,
+    "CreatorUser": null,
+    "LastModifierUser": null,
     "Personnel": "714b71c6-d178-440b-b125-16b6caa4788b",
     "EducationLevel": 5,
     "EducationField": 1,
@@ -1252,14 +1236,10 @@
   "pk": "c0f3cfb1-33db-47c5-94b2-a94dd867f0b9",
   "fields": {
     "IsDeleted": false,
-    "CreationTime": "1405-06-18 14:29:52.987959",
-    "LastModifiedTime": "1405-08-17 12:55:41.835880",
-    "CreatorUser": [
-      "rezamezerji"
-    ],
-    "LastModifierUser": [
-      "rezamezerji"
-    ],
+    "CreationTime": null,
+    "LastModifiedTime": null,
+    "CreatorUser": null,
+    "LastModifierUser": null,
     "Personnel": "714b71c6-d178-440b-b125-16b6caa4788b",
     "FirstName": "تست",
     "LastName": "تست فر",
@@ -1280,14 +1260,10 @@
     "Order": null,
     "Status": true,
     "IsDeleted": false,
-    "CreationTime": "1405-06-09 14:09:12.276477",
-    "LastModifiedTime": "1405-06-09 14:09:12.276477",
-    "CreatorUser": [
-      "rezamezerji"
-    ],
-    "LastModifierUser": [
-      "rezamezerji"
-    ],
+    "CreationTime": null,
+    "LastModifiedTime": null,
+    "CreatorUser": null,
+    "LastModifierUser": null,
     "Title": "زندگی برای کسانی که فکر می کنند یک کمدی و برای کسانی که احساس می کنند یک تراژدی است (هوراس والپول)"
   }
 },
@@ -1299,14 +1275,10 @@
     "Order": null,
     "Status": true,
     "IsDeleted": false,
-    "CreationTime": "1405-06-09 14:10:33.290920",
-    "LastModifiedTime": "1405-06-09 14:10:33.290920",
-    "CreatorUser": [
-      "rezamezerji"
-    ],
-    "LastModifierUser": [
-      "rezamezerji"
-    ],
+    "CreationTime": null,
+    "LastModifiedTime": null,
+    "CreatorUser": null,
+    "LastModifierUser": null,
     "Title": "ابتدا مورد تمسخر واقع می شوی، سپس با خشونت به مخالفت با تو می پردازند و سرانجام به تو ایمان می آورند (آرتور شوپنهاور)"
   }
 },
@@ -1318,14 +1290,10 @@
     "Order": null,
     "Status": true,
     "IsDeleted": false,
-    "CreationTime": "1405-06-09 14:11:25.681823",
-    "LastModifiedTime": "1405-06-09 14:11:25.681823",
-    "CreatorUser": [
-      "rezamezerji"
-    ],
-    "LastModifierUser": [
-      "rezamezerji"
-    ],
+    "CreationTime": null,
+    "LastModifiedTime": null,
+    "CreatorUser": null,
+    "LastModifierUser": null,
     "Title": "زندگی درباره یافتن خود نیست، درباره ساختن خود است (جورج برنارد شاو)"
   }
 },
@@ -1337,14 +1305,10 @@
     "Order": null,
     "Status": true,
     "IsDeleted": false,
-    "CreationTime": "1405-06-09 14:11:50.109384",
-    "LastModifiedTime": "1405-06-09 14:11:50.109384",
-    "CreatorUser": [
-      "rezamezerji"
-    ],
-    "LastModifierUser": [
-      "rezamezerji"
-    ],
+    "CreationTime": null,
+    "LastModifiedTime": null,
+    "CreatorUser": null,
+    "LastModifierUser": null,
     "Title": "با آنچه به دست می آوریم، زندگی و معیشت خود را می سازیم، اما با آنچه می بخشیم، گوهر زندگی را به دست می آوریم (وینستون چرچیل)"
   }
 },
@@ -1356,14 +1320,10 @@
     "Order": null,
     "Status": true,
     "IsDeleted": false,
-    "CreationTime": "1405-06-09 14:12:24.811149",
-    "LastModifiedTime": "1405-06-09 14:12:24.811149",
-    "CreatorUser": [
-      "rezamezerji"
-    ],
-    "LastModifierUser": [
-      "rezamezerji"
-    ],
+    "CreationTime": null,
+    "LastModifiedTime": null,
+    "CreatorUser": null,
+    "LastModifierUser": null,
     "Title": "اگر ما نتوانیم همچو مردان و زنان آزاد زندگی کنیم باید از مردن خود شادمان باشیم (ماهاتما گاندی)"
   }
 },
@@ -1372,14 +1332,10 @@
   "pk": "714b71c6-d178-440b-b125-16b6caa4788b",
   "fields": {
     "IsDeleted": false,
-    "CreationTime": "1405-06-12 14:40:38.619657",
-    "LastModifiedTime": "1405-10-01 10:16:48.774760",
-    "CreatorUser": [
-      "rezamezerji"
-    ],
-    "LastModifierUser": [
-      "rezamezerji"
-    ],
+    "CreationTime": null,
+    "LastModifiedTime": null,
+    "CreatorUser": null,
+    "LastModifierUser": null,
     "Name": "رضا",
     "LastName": "مزرجی",
     "FatherName": "علی",
@@ -1424,14 +1380,10 @@
   "pk": "f55bcbb6-dc1e-4014-aca4-9008f7357652",
   "fields": {
     "IsDeleted": false,
-    "CreationTime": "1405-09-04 16:11:00.879534",
-    "LastModifiedTime": "1405-10-01 10:17:28.66545",
-    "CreatorUser": [
-      "rezamezerji"
-    ],
-    "LastModifierUser": [
-      "rezamezerji"
-    ],
+    "CreationTime": null,
+    "LastModifiedTime": null,
+    "CreatorUser": null,
+    "LastModifierUser": null,
     "Name": "تست",
     "LastName": "تستی",
     "FatherName": null,
