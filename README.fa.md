@@ -75,7 +75,7 @@ Luminous ERP یک سامانه یکپارچه مدیریت منابع سازما
 
 ### شروع سریع — ویندوز (cmd.exe)
 
-\`\`\`bat
+```bat
 REM ۱. ساخت پوشه پروژه و ورود به آن
 mkdir C:\TechExpert
 cd C:\TechExpert
@@ -109,7 +109,7 @@ python -X utf8 manage.py loaddata data/sample_data.json --ignorenonexistent
 
 REM ۹. اجرای سرور توسعه
 python manage.py runserver localhost:81
-\`\`\`
+```
 
 ### شروع سریع — macOS / Linux
 

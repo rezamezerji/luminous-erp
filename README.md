@@ -72,7 +72,7 @@ This documentation is divided into two independent sections:
 
 ### Quick Start — Windows (cmd.exe)
 
-\`\`\`bat
+```bat
 REM 1. Create the project folder and enter it
 mkdir C:\TechExpert
 cd C:\TechExpert
@@ -106,7 +106,7 @@ python -X utf8 manage.py loaddata data/sample_data.json --ignorenonexistent
 
 REM 9. Run the development server
 python manage.py runserver localhost:81
-\`\`\`
+```
 
 ### Quick Start — macOS / Linux
 
