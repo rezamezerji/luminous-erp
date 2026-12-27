@@ -41,6 +41,7 @@ _clean_venv.bat
 .coverage
 htmlcov/
 .pytest_cache/
+*.bak
 
 # ─── Tools / binaries ─────────────────────────────────────
 *.exe

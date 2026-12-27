@@ -55,3 +55,5 @@ requests==2.34.2
 # django-jalali-date 2.0.0 imports 'distutils' (removed from
 # Python stdlib in 3.12). setuptools provides the shim.
 setuptools==84.2.1
+
+gunicorn

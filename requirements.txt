@@ -37,6 +37,8 @@ django-viewflow==2.4.0
     # via -r requirements.in
 et-xmlfile==2.0.0
     # via openpyxl
+gunicorn==27.0.1
+    # via -r requirements.in
 idna==3.22
     # via requests
 jalali-core==1.0.1
