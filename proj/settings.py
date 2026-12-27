@@ -46,6 +46,19 @@ DEBUG = _env_bool("DEBUG", False)
 ALLOWED_HOSTS = _env_list("ALLOWED_HOSTS")
 SECURE_FRAME_ANCESTORS = _env_list("SECURE_FRAME_ANCESTORS")
 
+import os
+
+CSRF_TRUSTED_ORIGINS = [
+    origin.strip()
+    for origin in os.environ.get("CSRF_TRUSTED_ORIGINS", "").split(",")
+    if origin.strip()
+]
+
+SECURE_PROXY_SSL_HEADER = (
+    "HTTP_X_FORWARDED_PROTO",
+    "https",
+)
+
 # --------------------------------------
 
 INSTALLED_APPS = [
