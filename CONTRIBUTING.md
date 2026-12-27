@@ -46,46 +46,90 @@ several rounds of review comments.
 | SQLite | any     |
 | Git    | 2.40+   |
 
+---
+
 ### Steps
 
-```powershell
-# 1. Fork the repository on GitHub, then clone your fork
+#### Windows (cmd.exe)
+
+\`\`\`bat
+REM 1. Create the project folder and enter it
+mkdir C:\TechExpert
+cd C:\TechExpert
+
+REM 2. Fork the repository on GitHub, then clone your fork
 git clone https://github.com/rezamezerji/luminous-erp.git
 cd luminous-erp
 
-# 2. Create and activate a virtual environment
+REM 3. Create and activate a virtual environment
 python -m venv venv
-.\venv\Scripts\Activate.ps1       # Windows PowerShell
-# venv\Scripts\activate.bat       # Windows cmd.exe
-# source venv/bin/activate         # Linux / macOS
+venv\Scripts\activate.bat
 
-# 3. Install dependencies
-# Use `python -m pip` — the requirements pin pip itself, and plain `pip`
-# cannot replace itself on Windows.
+REM 4. Install dependencies
+REM    Use `python -m pip` — the requirements pin pip itself, and plain `pip`
+REM    cannot replace itself on Windows.
 python -m pip install -r requirements-dev.txt
 
-# 4. Create your .env from the template and set SECRET_KEY
+REM 5. Create your .env from the template and set SECRET_KEY
 copy .env.example .env
+python -c "from django.core.management.utils import get_random_secret_key; print(get_random_secret_key())"
+REM   → paste the result into .env as SECRET_KEY=...
+
+REM 6. Apply migrations
+python manage.py migrate
+
+REM 7. Load minimal lookup data (required — admin dropdowns stay empty otherwise)
+python -X utf8 manage.py loaddata data/sample_data.json --ignorenonexistent
+
+REM 8. Create an admin account
+python manage.py createsuperuser
+
+REM 9. Run the development server
+python manage.py runserver localhost:81
+\`\`\`
+
+#### macOS / Linux
+
+```bash
+# 1. Create the project folder and enter it
+mkdir -p ~/TechExpert
+cd ~/TechExpert
+
+# 2. Fork the repository on GitHub, then clone your fork
+git clone https://github.com/rezamezerji/luminous-erp.git
+cd luminous-erp
+
+# 3. Create and activate a virtual environment
+python3 -m venv venv
+source venv/bin/activate
+
+# 4. Install dependencies
+#    Use `python -m pip` — the requirements pin pip itself.
+python -m pip install -r requirements-dev.txt
+
+# 5. Create your .env from the template and set SECRET_KEY
+cp .env.example .env
 python -c "from django.core.management.utils import get_random_secret_key; print(get_random_secret_key())"
 #   → paste the result into .env as SECRET_KEY=...
 
-# 5. Apply migrations and create an admin account
+# 6. Apply migrations
 python manage.py migrate
+
+# 7. Load minimal lookup data (required — admin dropdowns stay empty otherwise)
+python manage.py loaddata data/sample_data.json --ignorenonexistent
+
+# 8. Create an admin account
 python manage.py createsuperuser
 
-# 6. Load sample data (optional — lookups + a few demo records)
-python -X utf8 manage.py loaddata data/sample_data.json --ignorenonexistent
-
-# 7. Run the development server
+# 9. Run the development server
 python manage.py runserver localhost:81
 ```
 
 Open <http://localhost:81/> in the browser.
 
+> **Note:** `MEDIA_ROOT` (`/media/`) is served by Django only when `DEBUG=True`. In production (`DEBUG=False`), configure your web server (nginx / caddy / Apache) to serve `/media/`. This is standard Django behavior.
 
-> **Note:** `MEDIA_ROOT` (`/media/`) is served by Django only when `DEBUG=True`.
-> In production (`DEBUG=False`), configure your web server (nginx / caddy / Apache)
-> to serve `/media/` — this is standard Django behavior, not a limitation of this project.
+---
 
 ### Updating Dependencies
 
