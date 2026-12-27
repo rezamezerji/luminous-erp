@@ -73,51 +73,86 @@ Luminous ERP یک سامانه یکپارچه مدیریت منابع سازما
 - pip (همراه با Python نصب می‌شود)
 - Git
 
-### شروع سریع
+### شروع سریع — ویندوز (cmd.exe)
 
-```powershell
-# ۱. کلون مخزن
+\`\`\`bat
+REM ۱. ساخت پوشه پروژه و ورود به آن
+mkdir C:\TechExpert
+cd C:\TechExpert
+
+REM ۲. کلون مخزن
 git clone https://github.com/rezamezerji/luminous-erp.git
 cd luminous-erp
 
-# ۲. ساخت و فعال‌سازی محیط مجازی
+REM ۳. ساخت و فعال‌سازی محیط مجازی
 python -m venv venv
-.\venv\Scripts\Activate.ps1       # PowerShell ویندوز
-# venv\Scripts\activate.bat       # cmd.exe ویندوز
-# source venv/bin/activate         # Linux / macOS
+venv\Scripts\activate.bat
 
-# ۳. نصب وابستگی‌ها
-#    از `python -m pip` استفاده کنید — requirements شامل خود pip هست و
-#    pip نمی‌تواند روی ویندوز خودش را جایگزین کند.
+REM ۴. نصب وابستگی‌ها
+REM    از `python -m pip` استفاده کنید — requirements شامل خود pip هست و
+REM    pip نمی‌تواند روی ویندوز خودش را جایگزین کند.
 python -m pip install -r requirements-dev.txt
 
-# ۴. ساخت .env و تنظیم SECRET_KEY
+REM ۵. ساخت .env و تنظیم SECRET_KEY
 copy .env.example .env
+python -c "from django.core.management.utils import get_random_secret_key; print(get_random_secret_key())"
+REM    → خروجی را در .env به عنوان مقدار SECRET_KEY قرار دهید
+
+REM ۶. اجرای مایگریت
+python manage.py migrate
+
+REM ۷. ساخت کاربر ادمین
+python manage.py createsuperuser
+
+REM ۸. (اختیاری) بارگذاری داده‌های نمونه
+python -X utf8 manage.py loaddata data/sample_data.json --ignorenonexistent
+
+REM ۹. اجرای سرور توسعه
+python manage.py runserver localhost:81
+\`\`\`
+
+### شروع سریع — macOS / Linux
+
+```bash
+# ۱. ساخت پوشه پروژه و ورود به آن
+mkdir -p ~/TechExpert
+cd ~/TechExpert
+
+# ۲. کلون مخزن
+git clone https://github.com/rezamezerji/luminous-erp.git
+cd luminous-erp
+
+# ۳. ساخت و فعال‌سازی محیط مجازی
+python3 -m venv venv
+source venv/bin/activate
+
+# ۴. نصب وابستگی‌ها
+#    از `python -m pip` استفاده کنید — requirements شامل خود pip هست.
+python -m pip install -r requirements-dev.txt
+
+# ۵. ساخت .env و تنظیم SECRET_KEY
+cp .env.example .env
 python -c "from django.core.management.utils import get_random_secret_key; print(get_random_secret_key())"
 #    → خروجی را در .env به عنوان مقدار SECRET_KEY قرار دهید
 
-# ۵. اجرای مایگریت
+# ۶. اجرای مایگریت
 python manage.py migrate
 
-# ۶. ساخت کاربر ادمین
+# ۷. ساخت کاربر ادمین
 python manage.py createsuperuser
 
-# ۷. (اختیاری) بارگذاری داده‌های نمونه — اطلاعات پایه و چند رکورد نمونه
-python -X utf8 manage.py loaddata data/sample_data.json --ignorenonexistent
+# ۸. (اختیاری) بارگذاری داده‌های نمونه
+python manage.py loaddata data/sample_data.json --ignorenonexistent
 
-# ۸. اجرای سرور توسعه
+# ۹. اجرای سرور توسعه
 python manage.py runserver localhost:81
 ```
 
-مرورگر خود را باز کنید و به http://localhost:81/ بروید.
+مرورگر خود را باز کنید و به <http://localhost:81/> بروید.
 
-توجه: MEDIA_ROOT (/media/) تنها زمانی توسط Django سرو می‌شود که
-DEBUG=True باشد. در محیط تولید (DEBUG=False)، باید web server
-(nginx / caddy / Apache) مسئول سرو /media/ باشد — این رفتار استاندارد
-Django است، نه محدودیت این پروژه.
+> **توجه:** `MEDIA_ROOT` (`/media/`) تنها زمانی توسط Django سرو می‌شود که `DEBUG=True` باشد. در محیط تولید (`DEBUG=False`)، باید web server (nginx / caddy / Apache) مسئول سرو `/media/` باشد — این رفتار استاندارد Django است.
 
-ببینید: CONTRIBUTING.md برای جزئیات کامل راه‌اندازی،
-روند به‌روزرسانی وابستگی‌ها و قراردادهای کدنویسی.
+**ببینید:** [CONTRIBUTING.md](CONTRIBUTING.md) برای جزئیات کامل راه‌اندازی، روند به‌روزرسانی وابستگی‌ها و قراردادهای کدنویسی.
 
 ---
 

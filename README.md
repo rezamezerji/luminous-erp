@@ -70,49 +70,86 @@ This documentation is divided into two independent sections:
 - pip (bundled with Python)
 - Git
 
-### Quick Start
+### Quick Start — Windows (cmd.exe)
 
-```powershell
-# 1. Clone the repository
+\`\`\`bat
+REM 1. Create the project folder and enter it
+mkdir C:\TechExpert
+cd C:\TechExpert
+
+REM 2. Clone the repository
 git clone https://github.com/rezamezerji/luminous-erp.git
 cd luminous-erp
 
-# 2. Create and activate a virtual environment
+REM 3. Create and activate a virtual environment
 python -m venv venv
-.\venv\Scripts\Activate.ps1       # Windows PowerShell
-# venv\Scripts\activate.bat       # Windows cmd.exe
-# source venv/bin/activate         # Linux / macOS
+venv\Scripts\activate.bat
 
-# 3. Install dependencies
-#    Use `python -m pip` — the requirements pin pip itself, and plain `pip`
-#    cannot replace itself on Windows.
+REM 4. Install dependencies
+REM    Use `python -m pip` — the requirements pin pip itself, and plain `pip`
+REM    cannot replace itself on Windows.
 python -m pip install -r requirements-dev.txt
 
-# 4. Create .env and set SECRET_KEY
+REM 5. Create .env and set SECRET_KEY
 copy .env.example .env
+python -c "from django.core.management.utils import get_random_secret_key; print(get_random_secret_key())"
+REM    → paste the output into .env as the value of SECRET_KEY
+
+REM 6. Apply migrations
+python manage.py migrate
+
+REM 7. Create an admin account
+python manage.py createsuperuser
+
+REM 8. (Optional) Load sample data
+python -X utf8 manage.py loaddata data/sample_data.json --ignorenonexistent
+
+REM 9. Run the development server
+python manage.py runserver localhost:81
+\`\`\`
+
+### Quick Start — macOS / Linux
+
+```bash
+# 1. Create the project folder and enter it
+mkdir -p ~/TechExpert
+cd ~/TechExpert
+
+# 2. Clone the repository
+git clone https://github.com/rezamezerji/luminous-erp.git
+cd luminous-erp
+
+# 3. Create and activate a virtual environment
+python3 -m venv venv
+source venv/bin/activate
+
+# 4. Install dependencies
+#    Use `python -m pip` — the requirements pin pip itself.
+python -m pip install -r requirements-dev.txt
+
+# 5. Create .env and set SECRET_KEY
+cp .env.example .env
 python -c "from django.core.management.utils import get_random_secret_key; print(get_random_secret_key())"
 #    → paste the output into .env as the value of SECRET_KEY
 
-# 5. Apply migrations
+# 6. Apply migrations
 python manage.py migrate
 
-# 6. Create an admin account
+# 7. Create an admin account
 python manage.py createsuperuser
 
-# 7. (Optional) Load sample data — lookups + a few demo records
-python -X utf8 manage.py loaddata data/sample_data.json --ignorenonexistent
+# 8. (Optional) Load sample data
+python manage.py loaddata data/sample_data.json --ignorenonexistent
 
-# 8. Run the development server
+# 9. Run the development server
 python manage.py runserver localhost:81
 ```
 
-Open http://localhost:81/ in your browser.
+Open <http://localhost:81/> in your browser.
 
-Note: MEDIA_ROOT (/media/) is served by Django only when DEBUG=True.
-In production (DEBUG=False), configure your web server (nginx / caddy / Apache)
-to serve /media/ — this is standard Django behavior, not a limitation of this project.
+> **Note:** `MEDIA_ROOT` (`/media/`) is served by Django only when `DEBUG=True`. In production (`DEBUG=False`), configure your web server (nginx / caddy / Apache) to serve `/media/`. This is standard Django behavior.
 
-See also: CONTRIBUTING.md for the full development setup, dependency-update workflow, and coding conventions.
+**See also:** [CONTRIBUTING.md](CONTRIBUTING.md) for the full development setup, dependency-update workflow, and coding conventions.
 
 ---
 
