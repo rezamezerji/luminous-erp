@@ -62,6 +62,60 @@ This documentation is divided into two independent sections:
 
 ---
 
+## Installation
+
+### Prerequisites
+
+- Python 3.15+
+- pip (bundled with Python)
+- Git
+
+### Quick Start
+
+```powershell
+# 1. Clone the repository
+git clone https://github.com/rezamezerji/luminous-erp.git
+cd luminous-erp
+
+# 2. Create and activate a virtual environment
+python -m venv venv
+.\venv\Scripts\Activate.ps1       # Windows PowerShell
+# venv\Scripts\activate.bat       # Windows cmd.exe
+# source venv/bin/activate         # Linux / macOS
+
+# 3. Install dependencies
+#    Use `python -m pip` — the requirements pin pip itself, and plain `pip`
+#    cannot replace itself on Windows.
+python -m pip install -r requirements-dev.txt
+
+# 4. Create .env and set SECRET_KEY
+copy .env.example .env
+python -c "from django.core.management.utils import get_random_secret_key; print(get_random_secret_key())"
+#    → paste the output into .env as the value of SECRET_KEY
+
+# 5. Apply migrations
+python manage.py migrate
+
+# 6. Create an admin account
+python manage.py createsuperuser
+
+# 7. (Optional) Load sample data — lookups + a few demo records
+python -X utf8 manage.py loaddata data/sample_data.json --ignorenonexistent
+
+# 8. Run the development server
+python manage.py runserver localhost:81
+```
+
+Open http://localhost:81/ in your browser.
+
+Note: MEDIA_ROOT (/media/) is served by Django only when DEBUG=True.
+In production (DEBUG=False), configure your web server (nginx / caddy / Apache)
+to serve /media/ — this is standard Django behavior, not a limitation of this project.
+
+See also: CONTRIBUTING.md for the full development setup, dependency-update workflow, and coding conventions.
+
+---
+
 # Part 1: Software Overview & User-Facing Features
 
 This section introduces the system from the perspective of its users and organizations. No programming or technical knowledge is required to understand these features.
