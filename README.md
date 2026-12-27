@@ -62,6 +62,21 @@ This documentation is divided into two independent sections:
 
 ---
 
+## Online Demo
+
+Explore the live Luminous ERP application:
+
+**Demo URL:** https://luminouserp.up.railway.app
+
+**Demo Credentials:**
+
+- **Username:** `user`
+- **Password:** `User@123`
+
+> Note: This is a demonstration environment. The available features and data may differ from a production deployment.
+
+---
+
 ## Installation
 
 ### Prerequisites
