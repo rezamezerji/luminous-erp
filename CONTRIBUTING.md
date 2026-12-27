@@ -52,7 +52,7 @@ several rounds of review comments.
 
 #### Windows (cmd.exe)
 
-\`\`\`bat
+```bat
 REM 1. Create the project folder and enter it
 mkdir C:\TechExpert
 cd C:\TechExpert
@@ -86,7 +86,7 @@ python manage.py createsuperuser
 
 REM 9. Run the development server
 python manage.py runserver localhost:81
-\`\`\`
+```
 
 #### macOS / Linux
 
