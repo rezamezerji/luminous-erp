@@ -117,6 +117,9 @@ DATABASES = {
     }
 }
 
+if os.environ.get("SQLITE_PATH"):
+    DATABASES["default"]["NAME"] = os.environ["SQLITE_PATH"]
+
 # --------------------------------------
 
 AUTH_PASSWORD_VALIDATORS = [
