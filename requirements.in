@@ -31,7 +31,7 @@ persiantools==6.2.0
 
 # --- Apps in INSTALLED_APPS ----------------------------------
 django-old-new-history==1.0.3
-django-viewflow==2.4.0
+django-viewflow==2.5.2
 
 # --- Admin extras --------------------------------------------
 # Present in the original freeze; kept here pending verification

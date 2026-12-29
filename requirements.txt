@@ -19,21 +19,26 @@ django==6.1.3
     #   django-import-export
     #   django-jalali
     #   django-jalali-date
+    #   django-jsonstore
     #   django-old-new-history
     #   django-viewflow
 django-filter==26.2
     # via
     #   -r requirements.in
     #   django-viewflow
+django-fsm==5.1.2
+    # via django-viewflow
 django-import-export==4.4.8
     # via -r requirements.in
 django-jalali==7.4.0
     # via -r requirements.in
 django-jalali-date==2.0.0
     # via -r requirements.in
+django-jsonstore==26.11.0
+    # via django-viewflow
 django-old-new-history==1.0.3
     # via -r requirements.in
-django-viewflow==2.4.0
+django-viewflow==2.5.2
     # via -r requirements.in
 et-xmlfile==2.0.0
     # via openpyxl
@@ -64,10 +69,6 @@ sqlparse==0.6.1
     # via django
 tablib==3.10.0
     # via django-import-export
-tzdata==2026.6
-    # via
-    #   django
-    #   persiantools
 urllib3==2.8.1
     # via requests
 whitenoise==6.12.0
