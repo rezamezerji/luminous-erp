@@ -1,4 +1,5 @@
 import re
+from datetime import datetime
 
 from django import template
 from django.utils import timezone
@@ -17,7 +18,7 @@ def custom_jalali_date(value):
         formats = ["%Y/%m/%d %H:%M:%S", "%Y/%m/%d"]
         for fmt in formats:
             try:
-                dt = timezone.datetime.strptime(value, fmt)
+                dt = datetime.strptime(value, fmt)
                 break
             except ValueError:
                 continue
@@ -47,7 +48,7 @@ def custom_jalali_date(value):
                 month_num = persian_months.get(month_name, 1)
 
                 try:
-                    dt = timezone.datetime(
+                    dt = datetime(
                         int(year), month_num, int(day), int(hour), int(minute)
                     )
                 except ValueError:
@@ -55,7 +56,7 @@ def custom_jalali_date(value):
             else:
                 return value
 
-    elif isinstance(value, timezone.datetime):
+    elif isinstance(value, datetime):
         dt = value
     else:
         return value
