@@ -43,6 +43,8 @@ def App_Settings_QouteOfDay_Get(request):
             )
 
         random_quote = active_quotes[random.randrange(count)]
+        return JsonResponse({"title": random_quote.Title})
+
     except Exception:
         logger.exception("Failed to retrieve daily quote")
         return JsonResponse(

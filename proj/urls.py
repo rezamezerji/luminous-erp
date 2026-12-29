@@ -27,14 +27,9 @@ def custom_page_not_found(request):
     return django.views.defaults.page_not_found(request, None)
 
 
-# order: media, apps, admin
-
 urlpatterns = [
-    path("accounts/", AuthViewset(with_profile_view=False).urls),  # type: ignore
-    path("wf/", site.urls),  # type: ignore
-    path("", include("App_Settings.urls")),
-    path("", admin.site.urls),
-    path("404/", custom_page_not_found),
+    path("accounts/", AuthViewset(with_profile_view=False).urls),
+    path("wf/", site.urls),
 ]
 
 if settings.DEBUG:
@@ -42,6 +37,12 @@ if settings.DEBUG:
         settings.MEDIA_URL,
         document_root=settings.MEDIA_ROOT,
     )
+
+urlpatterns += [
+    path("", include("App_Settings.urls")),
+    path("", admin.site.urls),
+    path("404/", custom_page_not_found),
+]
 
 admin.site.site_title = "گروه نرم افزاری خبره فناوری | نرم افزار یکپارچه مدیریت اطلاعات"
 admin.site.site_header = "نرم افزار یکپارچه مدیریت اطلاعات"
