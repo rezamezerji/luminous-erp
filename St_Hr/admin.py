@@ -852,8 +852,6 @@ class admin_Personnel(ModelAdminJalaliMixin, admin_BaseEntityMixin):
 
         using = router.db_for_write(objects[0]._meta.model)
 
-        # NestedObjects.origin expects a Model or QuerySet,
-        # not a list of models.
         collector = NestedObjects(
             using=using,
             origin=cast(Any, objects),
