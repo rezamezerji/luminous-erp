@@ -503,8 +503,11 @@ class Personnel(BaseEntityMixin, models.Model):
         if self.LastName:
             parts.append(self.LastName)
 
-        if self.Workplace is not None:
-            parts.append(f"({self.Workplace})")
+        if getattr(self, "Workplace_id", None):
+            try:
+                parts.append(f"({self.Workplace})")
+            except WorkPlaces.DoesNotExist:
+                pass
 
         return " ".join(parts) or f"Personnel {self.pk}"
 

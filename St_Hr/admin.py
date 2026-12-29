@@ -1,6 +1,7 @@
 # --- St_Hr\admin.py
 
 import datetime as _dt
+from collections.abc import Sequence
 from typing import Any, cast
 
 import jdatetime
@@ -8,6 +9,7 @@ from django.contrib import admin
 from django.contrib.admin.utils import NestedObjects, display_for_value, quote
 from django.core.cache import cache
 from django.db import router, transaction
+from django.db.models import Model, QuerySet
 from django.urls import NoReverseMatch, reverse
 from django.utils import timezone
 from django.utils.html import format_html
@@ -659,8 +661,6 @@ class admin_Personnel(ModelAdminJalaliMixin, admin_BaseEntityMixin):
         formsets=None,
         add=False,
     ) -> str:
-        # if add:
-        #    return mark_safe("ایجاد")
 
         sections: list[Any] = []
         changed_fields = form.changed_data
@@ -840,26 +840,32 @@ class admin_Personnel(ModelAdminJalaliMixin, admin_BaseEntityMixin):
             "<hr style='margin:20px 0;'>".join(str(section) for section in sections)
         )
 
-    def get_deleted_objects(self, objs, request):
-        objs = list(objs)
+    def get_deleted_objects(
+        self,
+        objs: Sequence[Model] | QuerySet,
+        request,
+    ):
+        objects: list[Model] = list(objs)
 
-        if not objs:
+        if not objects:
             return [], {}, set(), []
 
-        using = router.db_for_write(objs[0]._meta.model)
+        using = router.db_for_write(objects[0]._meta.model)
 
+        # NestedObjects.origin expects a Model or QuerySet,
+        # not a list of models.
         collector = NestedObjects(
             using=using,
-            origin=objs,
+            origin=cast(Any, objects),
         )
 
-        collector.collect(objs)
+        collector.collect(cast(Any, objects))
 
-        root_ids = {(obj._meta.model, obj.pk) for obj in objs}
+        root_ids = {(obj._meta.model, obj.pk) for obj in objects}
 
         perms_needed = set()
 
-        def format_callback(obj):
+        def format_callback(obj: Model) -> str:
             model = obj.__class__
             opts = model._meta
 
@@ -875,8 +881,7 @@ class admin_Personnel(ModelAdminJalaliMixin, admin_BaseEntityMixin):
                 model_admin = self.admin_site._registry.get(model)
 
                 if model_admin is not None and not model_admin.has_delete_permission(
-                    request,
-                    obj,
+                    request, obj
                 ):
                     perms_needed.add(opts.verbose_name)
 
@@ -906,9 +911,10 @@ class admin_Personnel(ModelAdminJalaliMixin, admin_BaseEntityMixin):
             )
 
         def build_filtered_tree(
-            current_obj,
-            seen: set,
+            current_obj: Model,
+            seen: set[tuple[type[Model], Any]],
         ) -> list[Any]:
+
             key = (
                 current_obj._meta.model,
                 current_obj.pk,
@@ -934,18 +940,32 @@ class admin_Personnel(ModelAdminJalaliMixin, admin_BaseEntityMixin):
 
             return result
 
+        # NestedObjects uses None as the root node.
+        # Cast is necessary because Django's type stubs
+        # do not fully describe this internal structure.
+        edges = cast(
+            dict[Model | None, list[Model]],
+            collector.edges,
+        )
+
         deleted_objects: list[Any] = []
 
-        for root in collector.edges.get(None, ()):
+        for root in edges.get(None, ()):
             deleted_objects.extend(build_filtered_tree(root, set()))
 
         model_count = {}
 
-        for model, model_objects in collector.model_objs.items():
+        # Explicitly describe NestedObjects.model_objs
+        # to prevent incorrect Pylance type inference.
+        model_objects = cast(
+            dict[type[Model], set[Model]],
+            collector.model_objs,
+        )
+
+        for model, instances in model_objects.items():
+
             active_count = sum(
-                1
-                for obj in model_objects
-                if getattr(obj, "IsDeleted", False) is not True
+                1 for obj in instances if getattr(obj, "IsDeleted", False) is not True
             )
 
             if active_count:

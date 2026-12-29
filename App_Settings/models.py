@@ -89,7 +89,7 @@ class MainEntityMixin(models.Model):
     )
     CreatorUser = models.ForeignKey(
         User,
-        on_delete=models.DO_NOTHING,
+        on_delete=models.SET_NULL,
         related_name="%(class)s_CreatorUser",
         related_query_name="%(class)s_CreatorUser",
         null=True,
@@ -98,7 +98,7 @@ class MainEntityMixin(models.Model):
     )
     LastModifierUser = models.ForeignKey(
         User,
-        on_delete=models.DO_NOTHING,
+        on_delete=models.SET_NULL,
         related_name="%(class)s_LastModifierUser",
         related_query_name="%(class)s_LastModifierUser",
         null=True,
@@ -186,7 +186,7 @@ class BaseEntityMixin(models.Model):
     )
     CreatorUser = models.ForeignKey(
         User,
-        on_delete=models.DO_NOTHING,
+        on_delete=models.SET_NULL,
         related_name="%(class)s_CreatorUser",
         related_query_name="%(class)s_CreatorUser",
         null=True,
@@ -195,7 +195,7 @@ class BaseEntityMixin(models.Model):
     )
     LastModifierUser = models.ForeignKey(
         User,
-        on_delete=models.DO_NOTHING,
+        on_delete=models.SET_NULL,
         related_name="%(class)s_LastModifierUser",
         related_query_name="%(class)s_LastModifierUser",
         null=True,
@@ -329,7 +329,7 @@ class StaticStrings(ForeignKeyEntityMixin, models.Model):
     def CompanyLogo_Image_Url(self):
         """Return the company logo URL or the configured media fallback."""
         if self.CompanyLogo_Image and self.CompanyLogo_Image.name:
-            return self.CompanyLogo_Image.url
+            return getattr(self.CompanyLogo_Image, "url", "")
 
         media_url = settings.MEDIA_URL or "/media/"
         return urljoin(f"{media_url.rstrip('/')}/", "img.png")
@@ -469,14 +469,19 @@ def StaticStrings_delete_files_on_delete(sender, instance, using=None, **kwargs)
             using=using,
         )
 
+
 @receiver(post_save, sender=StaticStrings)
 def _static_strings_invalidate_cache_on_save(sender, **kwargs):
     cache.delete("app_settings:static_strings")
+    cache.delete("app_settings:staticstrings_api")
 
 
 @receiver(post_delete, sender=StaticStrings)
 def _static_strings_invalidate_cache_on_delete(sender, **kwargs):
     cache.delete("app_settings:static_strings")
+    cache.delete("app_settings:staticstrings_api")
+
+
 # ------------------------------------------------------------------------------------------
 class UserProxy(User):
     class Meta:

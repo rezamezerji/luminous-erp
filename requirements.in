@@ -56,4 +56,4 @@ requests==2.34.2
 # Python stdlib in 3.12). setuptools provides the shim.
 setuptools==84.2.1
 
-gunicorn
+gunicorn==27.0.1

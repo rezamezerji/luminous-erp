@@ -1,16 +1,16 @@
-import json
+import logging
 import random
 
-import requests
-from django.contrib.auth.decorators import login_required
+from django.core.cache import cache
 from django.http import HttpResponse, JsonResponse
 from django.template import loader
 from django.utils import timezone
-from django.views.decorators.csrf import csrf_exempt
 from django.views.decorators.http import require_http_methods
 from jdatetime import datetime as jdatetime
 
 from .models import *
+
+logger = logging.getLogger(__name__)
 
 
 # ----------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -25,39 +25,59 @@ def main(request):
 
 # ----------------------------------------------------------------------------------------------------------------------------------------------------------
 @require_http_methods(["GET"])
-@csrf_exempt
 def App_Settings_QouteOfDay_Get(request):
     try:
-        active_quotes = QuoteOfDay.objects.filter(IsDeleted=False, Status=True)
-        if not active_quotes.exists():
+        active_quotes = QuoteOfDay.objects.filter(
+            IsDeleted=False,
+            Status=True,
+        ).only("Title")
+
+        count = active_quotes.count()
+        if count == 0:
             return JsonResponse(
-                {"success": False, "message": "No active quotes found"}, status=404
+                {
+                    "success": False,
+                    "message": "No active quotes found",
+                },
+                status=404,
             )
 
-        random_quote = random.choice(active_quotes)
+        random_quote = active_quotes[random.randrange(count)]
+    except Exception:
+        logger.exception("Failed to retrieve daily quote")
         return JsonResponse(
-            {
-                "title": random_quote.Title,
-            }
-        )
-    except Exception as e:
-        return JsonResponse(
-            {"success": False, "message": f"Error retrieving quote: {str(e)}"},
+            {"success": False, "message": "Temporary server error"},
             status=500,
         )
 
 
 # ----------------------------------------------------------------------------------------------------------------------------------------------------------
 @require_http_methods(["GET"])
-@csrf_exempt
 def App_Settings_StaticStrings_Get(request):
     try:
-        obj = StaticStrings.objects.filter(IsDeleted=False, Status=True, Code=1).first()
-        if obj:
 
+        data = cache.get("app_settings:staticstrings_api")
+        if data is None:
+            obj = (
+                StaticStrings.objects.filter(IsDeleted=False, Status=True, Code="1")
+                .only(
+                    "CompanyLogo_Image",
+                    "CompanyTitle",
+                    "SystemTitle",
+                    "LoginPageMessages",
+                )
+                .first()
+            )
+            if obj is None:
+                return JsonResponse(
+                    {"success": False, "message": "No active object found!"},
+                    status=404,
+                )
             data = {
                 "CompanyLogo_Image": (
-                    request.build_absolute_uri(obj.CompanyLogo_Image.url)
+                    request.build_absolute_uri(
+                        getattr(obj.CompanyLogo_Image, "url", "")
+                    )
                     if obj.CompanyLogo_Image
                     else None
                 ),
@@ -65,16 +85,14 @@ def App_Settings_StaticStrings_Get(request):
                 "SystemTitle": obj.SystemTitle,
                 "LoginPageMessages": obj.LoginPageMessages,
             }
-            return JsonResponse(data)
-        else:
-            return JsonResponse(
-                {"success": False, "message": "No active object found!"},
-                status=404,
-            )
+            cache.set("app_settings:staticstrings_api", data, 300)
 
-    except Exception as e:
+        return JsonResponse(data)
+
+    except Exception:
+        logger.exception("Failed to retrieve StaticStrings")
         return JsonResponse(
-            {"success": False, "message": f"Error retrieving object: {str(e)}"},
+            {"success": False, "message": "Temporary server error"},
             status=500,
         )
 

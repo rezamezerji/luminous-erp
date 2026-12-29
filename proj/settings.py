@@ -44,9 +44,6 @@ if not SECRET_KEY:
 
 DEBUG = _env_bool("DEBUG", False)
 ALLOWED_HOSTS = _env_list("ALLOWED_HOSTS")
-SECURE_FRAME_ANCESTORS = _env_list("SECURE_FRAME_ANCESTORS")
-
-import os
 
 CSRF_TRUSTED_ORIGINS = [
     origin.strip()
@@ -156,14 +153,14 @@ STATIC_ROOT = BASE_DIR / "ProductionFiles"
 STATIC_URL = "static/"
 STATICFILES_DIRS = [BASE_DIR / "StaticFiles"]
 
-# STORAGES = {
-#    "default": {
-#        "BACKEND": "django.core.files.storage.FileSystemStorage",
-#    },
-#    "staticfiles": {
-#        "BACKEND": "whitenoise.storage.CompressedManifestStaticFilesStorage",
-#    },
-# }
+STORAGES = {
+    "default": {
+        "BACKEND": "django.core.files.storage.FileSystemStorage",
+    },
+    "staticfiles": {
+        "BACKEND": "whitenoise.storage.CompressedStaticFilesStorage",
+    },
+}
 
 # --------------------------------------
 
@@ -224,7 +221,7 @@ LOGGING = {
     "loggers": {
         "": {
             "handlers": ["console"],
-            "level": "DEBUG",
+            "level": "INFO",
         },
     },
 }
