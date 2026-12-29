@@ -27,7 +27,7 @@ psycopg2-binary==2.9.13
 django-jalali==7.4.0
 django-jalali-date==2.0.0
 jdatetime==6.1.1
-persiantools==6.2.0
+persiantools==6.3.0
 
 # --- Apps in INSTALLED_APPS ----------------------------------
 django-old-new-history==1.0.3
