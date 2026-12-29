@@ -28,14 +28,20 @@ def custom_page_not_found(request):
 
 
 # order: media, apps, admin
+
 urlpatterns = [
     path("accounts/", AuthViewset(with_profile_view=False).urls),  # type: ignore
     path("wf/", site.urls),  # type: ignore
-    *static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT),
     path("", include("App_Settings.urls")),
     path("", admin.site.urls),
     path("404/", custom_page_not_found),
 ]
+
+if settings.DEBUG:
+    urlpatterns += static(
+        settings.MEDIA_URL,
+        document_root=settings.MEDIA_ROOT,
+    )
 
 admin.site.site_title = "گروه نرم افزاری خبره فناوری | نرم افزار یکپارچه مدیریت اطلاعات"
 admin.site.site_header = "نرم افزار یکپارچه مدیریت اطلاعات"

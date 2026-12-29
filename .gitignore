@@ -36,6 +36,7 @@ env/
 .DS_Store
 Thumbs.db
 _clean_venv.bat
+desktop.ini
 
 # ─── Test / coverage ──────────────────────────────────────
 .coverage

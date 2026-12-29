@@ -31,6 +31,9 @@ jobs:
       - name: Django system check
         run: python manage.py check
 
+      - name: Check migrations
+        run: python manage.py makemigrations --check --dry-run
+
       - name: Collect static files
         run: python manage.py collectstatic --noinput --clear
 

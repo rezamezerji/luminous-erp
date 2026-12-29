@@ -75,6 +75,8 @@ Explore the live Luminous ERP application:
 
 > Note: This is a demonstration environment. The available features and data may differ from a production deployment.
 
+> This is a public demo with fake data. The demo account is a limited staff user (not superuser). Do not enter real personal data.
+
 ---
 
 ## Installation
