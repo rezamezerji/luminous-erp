@@ -19,9 +19,7 @@ click==8.5.1
     #   -r requirements-dev.in
     #   pip-tools
 colorama==0.4.6
-    # via
-    #   -r requirements-dev.in
-    #   build
+    # via -r requirements-dev.in
 diff-match-patch==20241021
     # via django-import-export
 django==6.1.3
@@ -49,7 +47,7 @@ django-old-new-history==1.0.3
     # via -r requirements.in
 django-stubs==5.2.9
     # via -r requirements-dev.in
-django-stubs-ext==5.2.9
+django-stubs-ext==6.1.4
     # via
     #   -r requirements-dev.in
     #   django-stubs
@@ -105,10 +103,6 @@ typing-extensions==4.16.0
     # via
     #   django-stubs
     #   django-stubs-ext
-tzdata==2026.6
-    # via
-    #   django
-    #   persiantools
 urllib3==2.8.1
     # via requests
 wheel==0.48.0
