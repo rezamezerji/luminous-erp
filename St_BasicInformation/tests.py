@@ -1,3 +1,5 @@
+from typing import Any, cast
+
 from django.contrib import admin
 from django.contrib.auth import get_user_model
 from django.test import TestCase
@@ -115,7 +117,7 @@ class RelatedModelTests(TestCase):
             Group=group,
         )
 
-        self.assertEqual(field.Group_id, group.pk)
+        self.assertEqual(field.Group.pk, group.pk)
         self.assertEqual(field.Group.Title, "Engineering")
 
     def test_education_institution_type_relationship(self):
@@ -128,7 +130,7 @@ class RelatedModelTests(TestCase):
         )
 
         self.assertEqual(
-            institution.InstitutionType_id,
+            institution.InstitutionType.pk,
             institution_type.pk,
         )
         self.assertEqual(
@@ -141,8 +143,9 @@ class BasicInformationAdminTests(TestCase):
     @classmethod
     def setUpTestData(cls):
         user_model = get_user_model()
+        user_manager = cast(Any, user_model.objects)
 
-        cls.admin_user = user_model.objects.create_superuser(
+        cls.admin_user = user_manager.create_superuser(
             username="testadmin",
             password="test-password",
         )
@@ -221,9 +224,23 @@ class BasicInformationAdminTests(TestCase):
         education_field_admin = admin.site._registry[EducationField]
         institution_admin = admin.site._registry[EducationInstitution]
 
-        self.assertIn("Type", geographic_admin.list_select_related)
-        self.assertIn("Group", education_field_admin.list_select_related)
-        self.assertIn(
-            "InstitutionType",
-            institution_admin.list_select_related,
-        )
+        geographic_related = geographic_admin.list_select_related
+        education_related = education_field_admin.list_select_related
+        institution_related = institution_admin.list_select_related
+
+        if isinstance(geographic_related, (list, tuple)):
+            self.assertIn("Type", geographic_related)
+        else:
+            self.fail("geographic_admin.list_select_related must be a list or tuple.")
+
+        if isinstance(education_related, (list, tuple)):
+            self.assertIn("Group", education_related)
+        else:
+            self.fail(
+                "education_field_admin.list_select_related must be a list or tuple."
+            )
+
+        if isinstance(institution_related, (list, tuple)):
+            self.assertIn("InstitutionType", institution_related)
+        else:
+            self.fail("institution_admin.list_select_related must be a list or tuple.")
