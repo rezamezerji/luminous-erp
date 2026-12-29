@@ -773,7 +773,7 @@ class CustomUserAdmin(DefaultUserAdmin):
                     )
                     return None
 
-                through = User.groups.through
+                through = self.model._meta.get_field("groups").remote_field.model
                 through_objs = [through(user_id=u.pk, group_id=group.pk) for u in users]
 
                 ct = ContentType.objects.get_for_model(self.model)

@@ -1,6 +1,6 @@
-
 import tempfile
 from pathlib import Path
+from typing import Any, cast
 from unittest.mock import patch
 
 from django.contrib import admin
@@ -11,6 +11,7 @@ from django.db import transaction
 from django.test import RequestFactory, TestCase, override_settings
 from django.urls import reverse
 
+from .admin import admin_QuoteOfDay, admin_StaticStrings
 from .models import (
     BaseEntityMixin,
     FileSizeValidator,
@@ -18,8 +19,6 @@ from .models import (
     StaticStrings,
     UserProxy,
 )
-from .admin import admin_QuoteOfDay, admin_StaticStrings
-
 
 User = get_user_model()
 
@@ -86,9 +85,7 @@ class StaticStringsFileTests(TestCase):
         self.temp_media = tempfile.TemporaryDirectory()
         self.addCleanup(self.temp_media.cleanup)
 
-        self.media_override = override_settings(
-            MEDIA_ROOT=Path(self.temp_media.name)
-        )
+        self.media_override = override_settings(MEDIA_ROOT=Path(self.temp_media.name))
         self.media_override.enable()
         self.addCleanup(self.media_override.disable)
 
@@ -119,9 +116,7 @@ class StaticStringsFileTests(TestCase):
             item.save(update_fields=["CompanyLogo_Image"])
 
         self.assertFalse(old_path.exists())
-        self.assertTrue(
-            Path(item.CompanyLogo_Image.path).exists()
-        )
+        self.assertTrue(Path(item.CompanyLogo_Image.path).exists())
 
     def test_clear_logo_deletes_old_file_after_commit(self):
         item = self.create_item()
@@ -173,9 +168,7 @@ class StaticStringsFileTests(TestCase):
 
         with self.assertRaises(RuntimeError):
             with transaction.atomic():
-                item.CompanyLogo_Image = self.make_file(
-                    "replacement.png"
-                )
+                item.CompanyLogo_Image = self.make_file("replacement.png")
                 item.save(update_fields=["CompanyLogo_Image"])
 
                 raise RuntimeError("Simulated rollback")
@@ -189,7 +182,10 @@ class StaticStringsFileTests(TestCase):
 class AppSettingsAdminTests(TestCase):
 
     def setUp(self):
-        self.user = User.objects.create_superuser(
+        user_model = get_user_model()
+        manager = cast(Any, user_model.objects)
+
+        self.user = manager.create_superuser(
             username="test_admin",
             email="admin@example.test",
             password="Test-password-12345",
@@ -210,9 +206,7 @@ class AppSettingsAdminTests(TestCase):
         )
 
     def test_quote_admin_hides_deleted_records(self):
-        active = QuoteOfDay.objects.create(
-            Title="Active quote"
-        )
+        active = QuoteOfDay.objects.create(Title="Active quote")
         deleted = QuoteOfDay.objects.create(
             Title="Deleted quote",
             IsDeleted=True,
@@ -220,19 +214,13 @@ class AppSettingsAdminTests(TestCase):
 
         model_admin = admin.site._registry[QuoteOfDay]
 
-        ids = set(
-            model_admin.get_queryset(
-                self.request
-            ).values_list("pk", flat=True)
-        )
+        ids = set(model_admin.get_queryset(self.request).values_list("pk", flat=True))
 
         self.assertIn(active.pk, ids)
         self.assertNotIn(deleted.pk, ids)
 
     def test_staticstrings_admin_hides_deleted_records(self):
-        active = StaticStrings.objects.create(
-            Title="Active configuration"
-        )
+        active = StaticStrings.objects.create(Title="Active configuration")
         deleted = StaticStrings.objects.create(
             Title="Deleted configuration",
             IsDeleted=True,
@@ -240,11 +228,7 @@ class AppSettingsAdminTests(TestCase):
 
         model_admin = admin.site._registry[StaticStrings]
 
-        ids = set(
-            model_admin.get_queryset(
-                self.request
-            ).values_list("pk", flat=True)
-        )
+        ids = set(model_admin.get_queryset(self.request).values_list("pk", flat=True))
 
         self.assertIn(active.pk, ids)
         self.assertNotIn(deleted.pk, ids)
@@ -267,20 +251,18 @@ class AppSettingsAdminTests(TestCase):
         quote.refresh_from_db()
 
         self.assertEqual(
-            quote.CreatorUser_id,
+            quote.CreatorUser.pk,
             self.user.pk,
         )
         self.assertEqual(
-            quote.LastModifierUser_id,
+            quote.LastModifierUser.pk,
             self.user.pk,
         )
         self.assertIsNotNone(quote.CreationTime)
         self.assertIsNotNone(quote.LastModifiedTime)
 
     def test_bulk_soft_delete(self):
-        quote = QuoteOfDay.objects.create(
-            Title="Bulk delete test"
-        )
+        quote = QuoteOfDay.objects.create(Title="Bulk delete test")
 
         model_admin = admin_QuoteOfDay(
             QuoteOfDay,
@@ -296,7 +278,7 @@ class AppSettingsAdminTests(TestCase):
 
         self.assertTrue(quote.IsDeleted)
         self.assertEqual(
-            quote.LastModifierUser_id,
+            quote.LastModifierUser.pk,
             self.user.pk,
         )
 
@@ -334,18 +316,16 @@ class AppSettingsAdminTests(TestCase):
     def test_staticstrings_add_delete_permissions(self):
         model_admin = admin.site._registry[StaticStrings]
 
-        self.assertFalse(
-            model_admin.has_add_permission(self.request)
-        )
-        self.assertFalse(
-            model_admin.has_delete_permission(self.request)
-        )
+        self.assertFalse(model_admin.has_add_permission(self.request))
+        self.assertFalse(model_admin.has_delete_permission(self.request))
 
 
 class AppSettingsAdminPageTests(TestCase):
 
     def setUp(self):
-        self.user = User.objects.create_superuser(
+        user_manager = cast(Any, User.objects)
+
+        self.user = user_manager.create_superuser(
             username="http_test_admin",
             email="http@example.test",
             password="Test-password-12345",

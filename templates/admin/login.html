@@ -235,7 +235,9 @@
 					passwordRow.parentNode.insertBefore(errorDiv, passwordRow.nextSibling);
 				}
 			}
-			errorDiv.innerHTML = '<p>' + message + '</p>';
+			const errorParagraph = document.createElement('p');
+            errorParagraph.textContent = String(message ?? '');
+            errorDiv.replaceChildren(errorParagraph);
 		}
 		
 		document.getElementById('password').addEventListener('keypress', function(event) 

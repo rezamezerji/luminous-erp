@@ -1,10 +1,12 @@
 # St_Hr/tests.py
 
 from datetime import date
+from typing import cast
 from unittest.mock import patch
 
 from django.core.exceptions import ValidationError
 from django.db import IntegrityError, transaction
+from django.db.models import Field
 from django.test import SimpleTestCase, TestCase
 
 from . import models
@@ -197,7 +199,10 @@ class PersonnelMetadataTests(SimpleTestCase):
             "PersonnelImage",
             "PersonnelSignImage",
         ):
-            field = Personnel._meta.get_field(field_name)
+            field = cast(
+                Field,
+                Personnel._meta.get_field(field_name),
+            )
 
             self.assertTrue(field.blank)
             self.assertTrue(field.null)
@@ -219,7 +224,10 @@ class PersonnelMetadataTests(SimpleTestCase):
             "LifeAndAccidentInsuranceStatus",
             "User",
         ):
-            field = Personnel._meta.get_field(field_name)
+            field = cast(
+                Field,
+                Personnel._meta.get_field(field_name),
+            )
             self.assertTrue(field.null, field_name)
 
 
