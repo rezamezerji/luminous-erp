@@ -25,4 +25,4 @@ django-stubs-ext==5.2.*
 # --- Transitive deps (pip-compile will resolve, but explicit is fine)
 click==8.5.1
 colorama==0.4.6
-packaging==26.3
+packaging==26.4
