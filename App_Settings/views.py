@@ -8,7 +8,7 @@ from django.utils import timezone
 from django.views.decorators.http import require_http_methods
 from jdatetime import datetime as jdatetime
 
-from .models import *
+from .models import QuoteOfDay, StaticStrings
 
 logger = logging.getLogger(__name__)
 
@@ -57,11 +57,14 @@ def App_Settings_QouteOfDay_Get(request):
 @require_http_methods(["GET"])
 def App_Settings_StaticStrings_Get(request):
     try:
-
         data = cache.get("app_settings:staticstrings_api")
         if data is None:
             obj = (
-                StaticStrings.objects.filter(IsDeleted=False, Status=True, Code="1")
+                StaticStrings.objects.filter(
+                    IsDeleted=False,
+                    Status=True,
+                    Code="1",
+                )
                 .only(
                     "CompanyLogo_Image",
                     "CompanyTitle",
@@ -75,11 +78,10 @@ def App_Settings_StaticStrings_Get(request):
                     {"success": False, "message": "No active object found!"},
                     status=404,
                 )
+
             data = {
                 "CompanyLogo_Image": (
-                    request.build_absolute_uri(
-                        getattr(obj.CompanyLogo_Image, "url", "")
-                    )
+                    getattr(obj.CompanyLogo_Image, "url", "")
                     if obj.CompanyLogo_Image
                     else None
                 ),
@@ -89,8 +91,13 @@ def App_Settings_StaticStrings_Get(request):
             }
             cache.set("app_settings:staticstrings_api", data, 300)
 
-        return JsonResponse(data)
+        response_data = dict(data)
+        if response_data.get("CompanyLogo_Image"):
+            response_data["CompanyLogo_Image"] = request.build_absolute_uri(
+                response_data["CompanyLogo_Image"]
+            )
 
+        return JsonResponse(response_data)
     except Exception:
         logger.exception("Failed to retrieve StaticStrings")
         return JsonResponse(
@@ -100,11 +107,13 @@ def App_Settings_StaticStrings_Get(request):
 
 
 # ----------------------------------------------------------------------------------------------------------------------------------------------------------
+@require_http_methods(["GET"])
 def App_Settings_Now_Date_Get(request):
     return JsonResponse({"Now_Date": jdatetime.now().strftime("%Y-%m-%d")})
 
 
 # ----------------------------------------------------------------------------------------------------------------------------------------------------------
+@require_http_methods(["GET"])
 def App_Settings_Now_DateTime_Get(request):
     return JsonResponse({"Now_DateTime": jdatetime.now().strftime("%Y/%m/%d %H:%M:%S")})
 

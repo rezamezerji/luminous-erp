@@ -45,11 +45,7 @@ if not SECRET_KEY:
 DEBUG = _env_bool("DEBUG", False)
 ALLOWED_HOSTS = _env_list("ALLOWED_HOSTS")
 
-CSRF_TRUSTED_ORIGINS = [
-    origin.strip()
-    for origin in os.environ.get("CSRF_TRUSTED_ORIGINS", "").split(",")
-    if origin.strip()
-]
+CSRF_TRUSTED_ORIGINS = _env_list("CSRF_TRUSTED_ORIGINS")
 
 SECURE_PROXY_SSL_HEADER = (
     "HTTP_X_FORWARDED_PROTO",
@@ -122,8 +118,6 @@ DATABASES = {
     "default": {
         "ENGINE": "django.db.backends.sqlite3",
         "NAME": BASE_DIR / "db.sqlite3",
-        "charset": "utf8",
-        "collation": "utf8_unicode_ci",
     }
 }
 
@@ -150,7 +144,7 @@ AUTH_PASSWORD_VALIDATORS = [
 # --------------------------------------
 
 STATIC_ROOT = BASE_DIR / "ProductionFiles"
-STATIC_URL = "static/"
+STATIC_URL = "/static/"
 STATICFILES_DIRS = [BASE_DIR / "StaticFiles"]
 
 STORAGES = {

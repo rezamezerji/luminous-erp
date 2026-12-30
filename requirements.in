@@ -44,7 +44,7 @@ xlwt==1.3.0            # xls write
 
 # --- Media / static ------------------------------------------
 pillow==13.0.0         # every ImageField needs Pillow
-whitenoise==6.12.0     # WhiteNoiseMiddleware + CompressedManifestStaticFilesStorage
+whitenoise==6.12.0     # WhiteNoiseMiddleware + CompressedStaticFilesStorage
 
 # --- HTTP client ---------------------------------------------
 # Used by apps that call external APIs (e.g. SMS, bank, insurance).
