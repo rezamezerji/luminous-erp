@@ -985,3 +985,7 @@ ul.temp-Login-row li {
   background-color: #6758b0;
   border-color: #6758b0;
 }
+
+.section-has-hover {
+  text-decoration: none;
+}
