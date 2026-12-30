@@ -18,7 +18,7 @@ def static_strings(request):
         from App_Settings.models import StaticStrings
 
         row = (
-            StaticStrings.objects.filter(IsDeleted=False)
+            StaticStrings.objects.filter(IsDeleted=False, Status=True)
             .only("SystemTitle", "CompanyTitle")
             .first()
         )

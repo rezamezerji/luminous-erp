@@ -14,12 +14,11 @@ jobs:
       SECRET_KEY: "ci-dummy-secret-key-not-used-in-production"
       DEBUG: "True"
       ALLOWED_HOSTS: "localhost,127.0.0.1"
-      SECURE_FRAME_ANCESTORS: '["self", "http://localhost:81"]'
 
     steps:
       - uses: actions/checkout@v7
 
-      - uses: actions/setup-python@v7 
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.15"
 
