@@ -1,146 +1,149 @@
-{% load static %}
-{% load i18n static %}
+{% load static i18n %}
 <!DOCTYPE html>
-<html dir="rtl">
+<html lang="fa" dir="rtl">
     <head>
-        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-        <meta http-equiv="Program" content="no-cache">
+        <meta charset="utf-8">
         <meta http-equiv="Cache-Control" content="no-cache">
-        <meta name="viewport"
-              content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-        <link rel="shortcut icon" href="{% static 'img/favicon.ico' %}" />
+        <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>نرم افزار یکپارچه مدیریت اطلاعات</title>
-        <link rel="stylesheet"
-              type="text/css"
-              href="{% static 'css/font-awesome.min.css' %}" />
-        <link rel="stylesheet"
-              type="text/css"
-              href="{% static 'css/icon/all.css' %}" />
-        <link rel="stylesheet"
-              type="text/css"
-              href="{% static 'css/mystyle.css' %}" />
-        <link rel="stylesheet"
-              type="text/css"
-              href="{% static 'css/mystyle_large_screen.css' %}" />
-        <link rel="stylesheet"
-              type="text/css"
-              href="{% static 'css/mystyle_medium_screen.css' %}" />
-        <link rel="stylesheet"
-              type="text/css"
-              href="{% static 'css/mystyle_small_screen.css' %}" />
+        <link rel="shortcut icon" href="{% static 'img/favicon.ico' %}">
+        <link rel="stylesheet" href="{% static 'css/font-awesome.min.css' %}">
+        <link rel="stylesheet" href="{% static 'css/icon/all.css' %}">
+        <link rel="stylesheet" href="{% static 'css/mystyle.css' %}">
+        <link rel="stylesheet" href="{% static 'css/mystyle_large_screen.css' %}">
+        <link rel="stylesheet" href="{% static 'css/mystyle_medium_screen.css' %}">
+        <link rel="stylesheet" href="{% static 'css/mystyle_small_screen.css' %}">
         {{ form.media }}
-        <script src="{% static 'Scripts/jquery-3.6.0.min.js' %}"></script>
-        <script src="{% static 'admin/js/ImproveSecurity.js' %}"></script>
+        <script src="{% static 'Scripts/jquery-3.6.0.min.js' %}" defer></script>
+        <script src="{% static 'admin/js/ImproveSecurity.js' %}" defer></script>
     </head>
-    {% block content %}
-        <body id="mainbodyx" class="mainOutter a-mainpage-body">
+    <body id="mainbodyx" class="mainOutter a-mainpage-body">
+        {% block content %}
             <div id="LoginPanelZone">
                 <div class="defaultFirstPagePanel">
                     <div class="loginFormPanel">
                         <div class="loginFormPanelChild">
                             <div class="loginPanel">
+                                <!-- Background Slider -->
                                 <ul class="temp-slides-container">
                                     <li class="temp-slide temp-slide-selected"
                                         id="TechExpert_Slider_BG_Img_1"
-                                        style="background-image: url('{% static "img/slide1.jpg" %}')"></li>
+                                        data-background="{% static 'img/slide1.jpg' %}"></li>
                                     <li class="temp-slide"
                                         id="TechExpert_Slider_BG_Img_2"
-                                        style="background-image: url('{% static "img/slide2.jpg" %}')"></li>
+                                        data-background="{% static 'img/slide2.jpg' %}"></li>
                                     <li class="temp-slide"
                                         id="TechExpert_Slider_BG_Img_3"
-                                        style="background-image: url('{% static "img/slide3.jpg" %}')"></li>
+                                        data-background="{% static 'img/slide3.jpg' %}"></li>
                                     <li class="temp-slide"
                                         id="TechExpert_Slider_BG_Img_4"
-                                        style="background-image: url('{% static "img/slide4.jpg" %}')"></li>
+                                        data-background="{% static 'img/slide4.jpg' %}"></li>
                                     <li class="temp-slide"
                                         id="TechExpert_Slider_BG_Img_5"
-                                        style="background-image: url('{% static "img/slide5.jpg" %}')"></li>
+                                        data-background="{% static 'img/slide5.jpg' %}"></li>
                                 </ul>
                                 <div class="defaultLoginPanel temp-row">
+                                    <!-- Login Section -->
                                     <div class="temp-col temp-col-start">
-                                        <table class="temp-Login-region">
-                                            <tr class="temp-trow">
-                                                <td class="temp-tdata temp-tdata-display-img">
-                                                    <img id="TechExpert_Company_Logo"
-                                                         src="{% static 'img/logo.png' %}"
-                                                         loading="lazy">
-                                                </td>
-                                            </tr>
-                                            <tr class="temp-trow temp-trow-columns">
-                                                <td class="temp-tdata">
-                                                    <h4 id="TechExpert_System_Name">گروه نرم افزاری خبره فناوری</h4>
-                                                </td>
-                                                <td class="temp-tdata">
-                                                    <h5 id="TechExpert_Software_Name">نرم افزار یکپارچه مدیریت اطلاعات</h5>
-                                                </td>
-                                            </tr>
-                                            <tr class="temp-trow">
-                                                <td class="temp-tdata">
-                                                    <input type="text"
-                                                           id="username"
-                                                           tabindex="1"
-                                                           placeholder="نام کاربری"
-                                                           class="temp-item-text apex-item-has-icon"
-                                                           autocomplete="username"
-                                                           value=""
-                                                           maxlength="20"
-                                                           required
-                                                           autofocus />
-                                                    <span class="temp-item-icon fa fa-user" aria-hidden="true"></span>
-                                                </td>
-                                            </tr>
-                                            <tr class="temp-trow">
-                                                <td class="temp-tdata temp-imput-container">
-                                                    <input type="password"
-                                                           tabindex="2"
-                                                           maxlength="32"
-                                                           value=""
-                                                           id="password"
-                                                           placeholder="کلمه عبور"
-                                                           class="temp-item-text apex-item-has-icon"
-                                                           autocomplete="current-password"
-                                                           required
-                                                           autofocus />
-                                                    <span class="temp-item-icon fa fa-key" aria-hidden="true"></span>
-                                                </td>
-                                            </tr>
-                                            <tr class="temp-trow">
-                                                <td class="temp-tdata">
-                                                    {% if form.errors %}
+                                        <form id="loginForm"
+                                              method="post"
+                                              action="{% url 'admin:login' %}"
+                                              novalidate>
+                                            {% csrf_token %}
+                                            <table class="temp-Login-region">
+                                                <tr class="temp-trow">
+                                                    <td class="temp-tdata temp-tdata-display-img">
+                                                        <img id="TechExpert_Company_Logo"
+                                                             src="{% static 'img/logo.png' %}"
+                                                             alt="لوگوی شرکت"
+                                                             loading="eager">
+                                                    </td>
+                                                </tr>
+                                                <tr class="temp-trow temp-trow-columns">
+                                                    <td class="temp-tdata">
+                                                        <h4 id="TechExpert_System_Name">
+                                                            گروه نرم افزاری خبره فناوری
+                                                        </h4>
+                                                    </td>
+                                                    <td class="temp-tdata">
+                                                        <h5 id="TechExpert_Software_Name">
+                                                            نرم افزار یکپارچه مدیریت اطلاعات
+                                                        </h5>
+                                                    </td>
+                                                </tr>
+                                                <!-- Username -->
+                                                <tr class="temp-trow">
+                                                    <td class="temp-tdata">
+                                                        <input type="text"
+                                                               id="username"
+                                                               name="username"
+                                                               placeholder="نام کاربری"
+                                                               class="temp-item-text apex-item-has-icon"
+                                                               autocomplete="username"
+                                                               maxlength="20"
+                                                               required
+                                                               autofocus>
+                                                        <span class="temp-item-icon fa fa-user" aria-hidden="true">
+                                                        </span>
+                                                    </td>
+                                                </tr>
+                                                <!-- Password -->
+                                                <tr class="temp-trow">
+                                                    <td class="temp-tdata temp-imput-container">
+                                                        <input type="password"
+                                                               id="password"
+                                                               name="password"
+                                                               placeholder="کلمه عبور"
+                                                               class="temp-item-text apex-item-has-icon"
+                                                               autocomplete="current-password"
+                                                               maxlength="32"
+                                                               required>
+                                                        <span class="temp-item-icon fa fa-key" aria-hidden="true">
+                                                        </span>
+                                                    </td>
+                                                </tr>
+                                                <!-- Login Errors -->
+                                                <tr class="temp-trow">
+                                                    <td class="temp-tdata">
                                                         <div id="error-messages"
-                                                             style="color: red;
-                                                                    margin-top: 10px;
-                                                                    text-align: center">
-                                                            {% for error in form.non_field_errors %}
-                                                                <p>{{ error }}</p>
-                                                            {% endfor %}
-                                                            {% for field_name, field_errors in form.errors.items %}
-                                                                {% for error in field_errors %}
-                                                                    {% if field_name == 'username' %}
-                                                                        <p><strong>نام کاربری:</strong> {{ error }}</p>
-                                                                    {% elif field_name == 'password' %}
-                                                                        <p><strong>کلمه عبور:</strong> {{ error }}</p>
-                                                                    {% else %}
-                                                                        <!--<p><strong>{{ field_name }}:</strong> {{ error }}</p>-->
-                                                                    {% endif %}
+                                                             class="login-error-messages"
+                                                             role="alert"
+                                                             aria-live="polite">
+                                                            {% if form.errors %}
+                                                                {% for error in form.non_field_errors %}
+                                                                    <p>{{ error }}</p>
                                                                 {% endfor %}
-                                                            {% endfor %}
+                                                                {% for field_name, field_errors in form.errors.items %}
+                                                                    {% for error in field_errors %}
+                                                                        {% if field_name == "username" %}
+                                                                            <p>
+                                                                                <strong>نام کاربری:</strong>
+                                                                                {{ error }}
+                                                                            </p>
+                                                                        {% elif field_name == "password" %}
+                                                                            <p>
+                                                                                <strong>کلمه عبور:</strong>
+                                                                                {{ error }}
+                                                                            </p>
+                                                                        {% endif %}
+                                                                    {% endfor %}
+                                                                {% endfor %}
+                                                            {% endif %}
                                                         </div>
-                                                    {% endif %}
-                                                </td>
-                                            </tr>
-                                            <tr class="temp-trow">
-                                                <td class="temp-tdata t-Login-buttons">
-                                                    <button type="button"
-                                                            id="btnSubmit"
-                                                            class="temp-Button temp-Button--hot"
-                                                            style="cursor: pointer"
-                                                            tabindex="6"
-                                                            onclick="login()">ورود</button>
-                                                </td>
-                                            </tr>
-                                        </table>
+                                                    </td>
+                                                </tr>
+                                                <!-- Login Button -->
+                                                <tr class="temp-trow">
+                                                    <td class="temp-tdata t-Login-buttons">
+                                                        <button type="submit"
+                                                                id="btnSubmit"
+                                                                class="temp-Button temp-Button--hot">ورود</button>
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </form>
                                     </div>
+                                    <!-- Information Section -->
                                     <div class="temp-col temp-col-end">
                                         <div class="temp-Login-region temp-transparent-background">
                                             <div class="temp-Login-body temp-Login-body-gap">
@@ -148,24 +151,27 @@
                                                     <h2 id="MessagePanel"></h2>
                                                 </div>
                                                 <ul class="temp-Login-row section">
-                                                    <li id="LoginPageMessages">
-                                                    </ul>
-                                                    <div class="temp-Login-row temp-Login-body-grid">
-                                                        <a class="section section-has-hover"
-                                                           href="https://www.TechExpert.ir"
-                                                           target="_blank"
-                                                           style="text-decoration: none">
-                                                            <div class="section-title">
-                                                                <i class="icon-code"></i>
-                                                                <div id="TechExpert_CopyRight">طراحی و توسعه: خبره فناوری (www.TechExpert.ir)</div>
+                                                    <li id="LoginPageMessages" />
+                                                </ul>
+                                                <div class="temp-Login-row temp-Login-body-grid">
+                                                    <a class="section section-has-hover"
+                                                       href="https://www.TechExpert.ir"
+                                                       target="_blank"
+                                                       rel="noopener noreferrer">
+                                                        <div class="section-title">
+                                                            <i class="icon-code" aria-hidden="true">
+                                                            </i>
+                                                            <div id="TechExpert_CopyRight">
+                                                                طراحی و توسعه: خبره فناوری (www.TechExpert.ir)
                                                             </div>
-                                                        </a>
-                                                        <div class="section">
-                                                            <div class="section-title">
-                                                                <i class="icon-calendar"></i>
-                                                                <div>
-                                                                    <strong id="TechExpert_Calender">تقویم</strong>
-                                                                </div>
+                                                        </div>
+                                                    </a>
+                                                    <div class="section">
+                                                        <div class="section-title">
+                                                            <i class="icon-calendar" aria-hidden="true">
+                                                            </i>
+                                                            <div>
+                                                                <strong id="TechExpert_Calender">تقویم</strong>
                                                             </div>
                                                         </div>
                                                     </div>
@@ -176,198 +182,288 @@
                                 </div>
                             </div>
                         </div>
-                        <script>
-		function login() 
-		{
-			var username = document.getElementById('username').value.trim();
-			var password = document.getElementById('password').value.trim();
-			
-			if (username === '' && password === '') 
-			{
-				showLoginError('لطفاً نام کاربری و کلمه عبور را وارد نمایید! ');
-				return;
-			} else if (username === '') 
-			{
-				showLoginError('لطفاً نام کاربری را وارد نمایید! ');
-				document.getElementById('username').focus();
-				return;
-			} else if (password === '') 
-			{
-				showLoginError('لطفاً کلمه عبور را وارد نمایید! ');
-				document.getElementById('password').focus();
-				return;
-			}
-			
-			var form = document.createElement('form');
-			form.method = 'POST';
-			form.action = '{% url "admin:login" %}';
-			var csrfInput = document.createElement('input');
-			csrfInput.type = 'hidden';
-			csrfInput.name = 'csrfmiddlewaretoken';
-			csrfInput.value = '{{ csrf_token }}';
-			form.appendChild(csrfInput);
-			var usernameInput = document.createElement('input');
-			usernameInput.type = 'hidden';
-			usernameInput.name = 'username';
-			usernameInput.value = username;
-			form.appendChild(usernameInput);
-			var passwordInput = document.createElement('input');
-			passwordInput.type = 'hidden';
-			passwordInput.name = 'password';
-			passwordInput.value = password;
-			form.appendChild(passwordInput);
-			document.body.appendChild(form);
-			form.submit();
-		}
-		
-		function showLoginError(message) 
-		{
-			var errorDiv = document.getElementById('error-messages');
-			if (!errorDiv) 
-			{
-				errorDiv = document.createElement('div');
-				errorDiv.id = 'error-messages';
-				errorDiv.style.color = 'red';
-				errorDiv.style.marginTop = '10px';
-				errorDiv.style.textAlign = 'center';
-				var passwordRow = document.querySelector('.temp-trow:nth-child(4)'); 
-				if (passwordRow) {
-					passwordRow.parentNode.insertBefore(errorDiv, passwordRow.nextSibling);
-				}
-			}
-			const errorParagraph = document.createElement('p');
-            errorParagraph.textContent = String(message ?? '');
-            errorDiv.replaceChildren(errorParagraph);
-		}
-		
-		document.getElementById('password').addEventListener('keypress', function(event) 
-		{
-			if (event.key === 'Enter') 
-			{
-				event.preventDefault(); 
-				login();
-			}
-		});
-		
-		document.getElementById('username').addEventListener('keypress', function(event) 
-		{
-			if (event.key === 'Enter') 
-			{
-				event.preventDefault();
-				document.getElementById('password').focus();
-			}
-		});
-                        </script>
-                        <script>
-		let ICounterBK = 0;
-		$(document).ready(() => {
-			slider_img();
-			$("#TechExpert_Calender").text(calender_lite());
-		});
-	
-		function calender_lite() {
-				const now = new Date();
-				const options1 = {
-					day: 'numeric',
-					month: 'long',
-					year: 'numeric',
-					timeZone: 'Asia/Tehran'
-				};
-				const formatted1 = now.toLocaleString('fa-IR', options1);
-				const options2 = {
-					weekday: 'long',
-					timeZone: 'Asia/Tehran'
-				};
-				const formatted2 = now.toLocaleString('fa-IR', options2);
-				return (formatted2 + ' ' + formatted1);
-		}
-	
-		function slider_img() {
-			//console.log(ICounterBK);
-			let imgsLi = $(".temp-slide");
-			if ($(".temp-slide-selected").length > 0) $($(".temp-slide-selected")[0]).removeClass("temp-slide-selected");
-			$(imgsLi[ICounterBK]).addClass("temp-slide-selected");
-			if (++ICounterBK > 4) ICounterBK = 0;
-			setTimeout(slider_img, 3000);
-		}
-	
-		//function changeMessage(e) {
-		//		$("#MessagePanel").css("color", "red");
-		//}
-                        </script>
-                        <script>
-		async function fetchAndDisplayTitle() 
-		{
-			//------------------------------------------------------------------------------------
-			try 
-			{
-				const response = await fetch('{% url "App_Settings_QouteOfDay_Get" %}');
-				if (!response.ok) {
-					throw new Error(`HTTP error! status: ${response.status}`);
-				}
-				
-				const contentType = response.headers.get('content-type');
-				if (!contentType || !contentType.includes('application/json')) {
-					throw new Error('Response is not JSON');
-				}
-				
-				const data = await response.json();
-				document.getElementById('MessagePanel').innerHTML = `
-					${data.title || 'No title available'}
-				`;
-			} catch (error) 
-			{
-				console.error('Error fetching data:', error);
-				//document.getElementById('MessagePanel').innerHTML = `
-				//	خطا دریافت اطلاعات: ${error.message}
-				//`;
-			}
-			//------------------------------------------------------------------------------------
-			try 
-			{
-				const response = await fetch('{% url "App_Settings_StaticStrings_Get" %}');
-				if (!response.ok) {
-					throw new Error(`HTTP error! status: ${response.status}`);
-				}
-				
-				const contentType = response.headers.get('content-type');
-				if (!contentType || !contentType.includes('application/json')) {
-					throw new Error('Response is not JSON');
-				}
-				
-				const data = await response.json();
+                    </div>
+                </div>
+            </div>
+        {% endblock %}
+        <script>
+"use strict";
 
-				const messageWithBreaks = data.LoginPageMessages?.replace(/\n/g, '<br>') || 'Not founddd';
-				document.getElementById('LoginPageMessages').innerHTML = `
-					${messageWithBreaks || 'Not founddd'}
-				`;
+/* --------------------------------------------------
+   Login Validation
+-------------------------------------------------- */
 
-				document.getElementById('TechExpert_System_Name').innerHTML = `
-					${data.CompanyTitle || 'Not founddd'}
-				`;
+function showLoginError(message) {
 
-				document.getElementById('TechExpert_Software_Name').innerHTML = `
-					${data.SystemTitle || 'Not founddd'}
-				`;
+    const errorDiv = document.getElementById("error-messages");
 
-    			const imageUrl = data.CompanyLogo_Image;
-    			if (imageUrl) {
-    			  document.getElementById('TechExpert_Company_Logo').src = imageUrl;
-    			} else {
-    			  console.warn('Image URL not found in API response.');
-    			}
+    if (!errorDiv) {
+        return;
+    }
 
-			} catch (error) 
-			{
-				console.error('Error fetching data:', error);
-				//document.getElementById('LoginPageMessages').innerHTML = `
-				//	errorrr: ${error.message}
-				//`;
-			}
-			//------------------------------------------------------------------------------------
-		}
-		window.addEventListener('load', fetchAndDisplayTitle);
-                        </script>
-                    </body>
-    {% endblock %}
+    const errorParagraph = document.createElement("p");
+
+    errorParagraph.textContent = String(message ?? "");
+
+    errorDiv.replaceChildren(errorParagraph);
+}
+
+function login() {
+
+    const usernameInput = document.getElementById("username");
+    const passwordInput = document.getElementById("password");
+
+    const username = usernameInput.value.trim();
+    const password = passwordInput.value;
+
+    if (!username && !password) {
+
+        showLoginError("لطفاً نام کاربری و کلمه عبور را وارد نمایید!");
+
+        usernameInput.focus();
+
+        return;
+
+    }
+
+    if (!username) {
+
+        showLoginError("لطفاً نام کاربری را وارد نمایید!");
+
+        usernameInput.focus();
+
+        return;
+
+    }
+
+    if (!password) {
+
+        showLoginError("لطفاً کلمه عبور را وارد نمایید!");
+
+        passwordInput.focus();
+
+        return;
+
+    }
+
+    document.getElementById("loginForm").requestSubmit();
+
+}
+
+/* --------------------------------------------------
+   Login Form Events
+-------------------------------------------------- */
+
+document.getElementById("loginForm").addEventListener("submit", function(event) {
+
+    const usernameInput = document.getElementById("username");
+    const passwordInput = document.getElementById("password");
+
+    if (!usernameInput.value.trim()) {
+
+        event.preventDefault();
+
+        showLoginError("لطفاً نام کاربری را وارد نمایید!");
+
+        usernameInput.focus();
+
+        return;
+
+    }
+
+    if (!passwordInput.value) {
+
+        event.preventDefault();
+
+        showLoginError("لطفاً کلمه عبور را وارد نمایید!");
+
+        passwordInput.focus();
+
+    }
+
+});
+
+/* --------------------------------------------------
+   Calendar
+-------------------------------------------------- */
+
+function calender_lite() {
+
+    const now = new Date();
+
+    const options = {
+        day: "numeric",
+        month: "long",
+        year: "numeric",
+        timeZone: "Asia/Tehran"
+    };
+
+    const weekdayOptions = {
+        weekday: "long",
+        timeZone: "Asia/Tehran"
+    };
+
+    const formattedDate = now.toLocaleString("fa-IR", options);
+
+    const formattedWeekday = now.toLocaleString("fa-IR", weekdayOptions);
+
+    return formattedWeekday + " " + formattedDate;
+
+}
+
+/* --------------------------------------------------
+   Background Slider
+-------------------------------------------------- */
+
+let ICounterBK = 0;
+
+function slider_img() {
+
+    const slides = document.querySelectorAll(".temp-slide");
+
+    if (!slides.length) {
+        return;
+    }
+
+    slides.forEach(function(slide) {
+
+        slide.classList.remove("temp-slide-selected");
+
+    });
+
+    const currentSlide = slides[ICounterBK];
+
+    currentSlide.style.backgroundImage =
+        'url("' + currentSlide.dataset.background + '")';
+
+    currentSlide.classList.add("temp-slide-selected");
+
+    ICounterBK = (ICounterBK + 1) % slides.length;
+
+    window.setTimeout(slider_img, 3000);
+
+}
+
+/* --------------------------------------------------
+   API Requests
+-------------------------------------------------- */
+
+async function fetchAndDisplayTitle() {
+
+    // -----------------------------------------------
+    // Daily Quote
+    // -----------------------------------------------
+
+    try {
+
+        const response = await fetch(
+            '{% url "App_Settings_QouteOfDay_Get" %}',
+            {
+                credentials: "same-origin"
+            }
+        );
+
+        if (!response.ok) {
+            throw new Error("HTTP error: " + response.status);
+        }
+
+        const contentType = response.headers.get("content-type");
+
+        if (!contentType || !contentType.includes("application/json")) {
+            throw new Error("Response is not JSON");
+        }
+
+        const data = await response.json();
+
+        const messagePanel = document.getElementById("MessagePanel");
+
+        messagePanel.textContent = data.title || "No title available";
+
+    } catch (error) {
+
+        console.error("Error fetching daily quote:", error);
+
+    }
+
+    // -----------------------------------------------
+    // Static Strings and Company Information
+    // -----------------------------------------------
+
+    try {
+
+        const response = await fetch(
+            '{% url "App_Settings_StaticStrings_Get" %}',
+            {
+                credentials: "same-origin"
+            }
+        );
+
+        if (!response.ok) {
+            throw new Error("HTTP error: " + response.status);
+        }
+
+        const contentType = response.headers.get("content-type");
+
+        if (!contentType || !contentType.includes("application/json")) {
+            throw new Error("Response is not JSON");
+        }
+
+        const data = await response.json();
+
+        // Login Page Messages
+
+        const messageWithBreaks = data.LoginPageMessages?.replace(/\r?\n/g, '<br>') || 'Not founddd';
+
+        document.getElementById('LoginPageMessages').innerHTML = `
+            ${messageWithBreaks}
+        `;
+
+        // Company Name
+        document.getElementById("TechExpert_System_Name").textContent =
+            data.CompanyTitle || "Not found";
+
+        // Software Name
+        document.getElementById("TechExpert_Software_Name").textContent =
+            data.SystemTitle || "Not found";
+
+        // Company Logo
+        const imageUrl = data.CompanyLogo_Image;
+
+        if (imageUrl) {
+
+            document.getElementById("TechExpert_Company_Logo").src = imageUrl;
+
+        } else {
+
+            console.warn("Company logo URL not found.");
+
+        }
+
+    } catch (error) {
+
+        console.error("Error fetching static strings:", error);
+
+    }
+
+}
+
+/* --------------------------------------------------
+   Initialize Page
+-------------------------------------------------- */
+
+document.addEventListener("DOMContentLoaded", function() {
+
+    // Calendar
+    document.getElementById("TechExpert_Calender").textContent =
+        calender_lite();
+
+    // Background Slider
+    slider_img();
+
+    // Company Information and Daily Quote
+    fetchAndDisplayTitle();
+
+});
+        </script>
+    </body>
 </html>
